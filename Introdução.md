@@ -3,5 +3,5 @@ O plugin DSG Tools foi desenvolvido pela Diretoria de Serviço Geográfico (DSG)
 No vídeo abaixo mostramos o processo de instalação e a visão geral do plugin.
 
 <p align="center">
-  <img width="460" height="300" src=[![Visão Geral](https://img.youtube.com/vi/nrR3AQWPWWs/0.jpg)](https://www.youtube.com/watch?v=nrR3AQWPWWs)>
+  <img width="460" height="300" src=https://img.youtube.com/vi/nrR3AQWPWWs/0.jpg>
 </p>
