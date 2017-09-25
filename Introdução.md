@@ -2,4 +2,4 @@ O plugin DSG Tools foi desenvolvido pela Diretoria de Serviço Geográfico (DSG)
 
 No vídeo abaixo mostramos o processo de instalação e a visão geral do plugin.
 
-[![Visão Geral](https://img.youtube.com/vi/nrR3AQWPWWs/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![Visão Geral](https://img.youtube.com/vi/nrR3AQWPWWs/0.jpg)](https://www.youtube.com/watch?v=nrR3AQWPWWs)
