@@ -2,7 +2,7 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 
 O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, além de permitir gerenciamento de usuários dos bancos PostGIS criados.
 
-![bd1](https://github.com/jpesperidiao/PFC16/blob/master/imagens/1-catalogo_de_servidores.png)
+![bd1](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/1-catalogo_de_servidores.png)
 ```diff
 - Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
 ```
@@ -17,7 +17,7 @@ A criação de bancos de dados em Spatialite é feita a partir da seleção de:
 - seleção da versão da versão da ET-EDGV ( Versão EDGV ) que será usada para a criação do banco de dados.
 
 
-![bd2](https://github.com/jpesperidiao/PFC16/blob/master/imagens/2-catalogo_de_servidores.png)
+![bd2](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/2-catalogo_de_servidores.png)
 
 ### Criar PostGIS
 
@@ -32,13 +32,13 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 - seleção da versão da ET-EDGV ( `Versão da EDGV:` ) que será usada para a criação do banco de dados.
 
 
-![bd3](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-catalogo_de_servidores.png)
+![bd3](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/3-catalogo_de_servidores.png)
 
-## Criação de banco de dados
+## Criação de Banco de Dados em Lote
 
 Visando os grandes produtores de geoinformação o DSGTools permite agora a criação de bancos de dados em lote, como se pode ver na figura abaixo, facilitando a criação de bancos para grandes projetos.
 
-![bd4](https://github.com/jpesperidiao/PFC16/blob/master/imagens/4-catalogo_de_servidores.png)
+![bd4](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/4-catalogo_de_servidores.png)
 
 Existem duas opções para criação de bancos em lote, elas são abordadas nos itens a seguir.
 
@@ -46,4 +46,30 @@ Existem duas opções para criação de bancos em lote, elas são abordadas nos 
 
 A criação de bancos com esta opção é feita com a seleção de um arquivo csv com os nomes dos bancos que serão criados, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo e prefixo. A figura abaixo mostra o estado inicial do diálogo.
 
-![bd5](https://github.com/jpesperidiao/PFC16/blob/master/imagens/5-catalogo_de_servidores.png)
+![bd5](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/5-catalogo_de_servidores.png)
+
+O arquivo com os nomes dos bancos deve ser possuir um nome de banco por linha, como no exemplo abaixo:
+
+2215
+
+2216
+
+2217
+
+.
+
+.
+
+A figura abaixo mostra um exemplo de seleção de parâmetros para criação de bancos. Vale lembrar que caso os nomes dos bancos sejam MI's (como no exemplo acima) as molduras serão automaticamente criadas para agilizar o processo de criação de áreas de trabalho.
+
+![bd6](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/6-catalogo_de_servidores.png)
+
+### Criar bancos de dados baseados em um padrão autoincrementado
+
+A criação de bancos com esta opção é feita com a seleção do número de bancos que se deseja criar, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo, nome base e prefixo. A figura abaixo mostra o estado inicial do diálogo.
+
+![bd7](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/7-catalogo_de_servidores.png)
+
+A figura abaixo mostra um exemplo de seleção de parâmetros para a criação dos bancos de dados.
+
+![bd8](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/8-catalogo_de_servidores.png)
