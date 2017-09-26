@@ -65,3 +65,35 @@ Nesta aba é possível Importar estilos para o banco selecionado e Deletar estil
 O sistema de gerenciamento de permissões do DSGTools evoluiu na versão 3.0, ficando mais amigável ao usuário. Vejamos as diferenças implementadas. A figura 9 mostra a situação inicial da aba de permissões.
 
 ![9 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/9-catalogo_de_servidores.png)
+
+
+Nos itens seguintes serão abordadas cada uma das ferramentas desta aba.
+
+**Gerenciar usuários**
+
+No botão gerenciar usuários é possível criar, remover e mudar senha de usuários no PostgreSQL. Ao se clicar no botão se obtém o diálogo mostrado na figura 10.
+
+![10 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/10-catalogo_de_servidores.png)
+
+Ao se clicar em Criar Usuário se obtém o seguinte:
+
+![11 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/11-catalogo_de_servidores.png)
+
+A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em Criar Usuário.
+Ao se clicar em Alterar Senha se obtém o seguinte:
+
+![12 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/12-catalogo_de_servidores.png)
+
+Basta entrar com a senha nova e repetir a mesma para garantir que os dados foram entrados corretamente e clicar em Alterar Senha.
+
+Finalizando, para se remover usuários basta selecionar pelo menos um e clicar em Remover Usuário.
+
+**Gerenciar Perfis**
+
+Ao se clicar em Gerenciar Perfis se obtém o seguinte:
+
+![13 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/13-catalogo_de_servidores.png)
+
+Neste diálogo é possível criar e apagar modelos de permissões e salvar mudanças ou reverter tudo ao estado original. Para se criar um perfil deve-se clicar em Criar Perfil e posteriormente deve-se selecionar o banco que será usado como base para a criação do modelo de permissões. Preencha o campo Nome da Propriedade com o nome desejado para o modelo de permissões. No exemplo abaixo é mostrado a criação de um modelo de permissões para hidrografia.
+
+![14 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/14-catalogo_de_servidores.png)
