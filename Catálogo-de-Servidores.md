@@ -41,4 +41,19 @@ Os botões em destaque no meio do diálogo acima permitem respectivamente, geren
 
 Após a seleção é possível acessar abas com funcionalidades específicas, cada uma delas será abordada nos itens a seguir.
 
+### Administração do Banco de Dados
+
+A figura 7 mostra o que se obtem ao se entrar nesta aba.
+
 ![7 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/7-catalogo_de_servidores.png)
+
+Nela é possível:
++ Apagar os bancos selecionados
++ Atualizar versão do PostGIS: Esta ferramenta permite que bancos criados com versões antigas do PostGIS (menores que a versão atualmente instalada) sejam atualizados de maneira automática.
++ Criar Visões com domínios resolvidos: Permite que sejam criadas visões das tabelas dos bancos selecionados com os domínios resolvidos, ou seja, ao invés de se ver os números dos code lists da EDGV é possível ver diretamente o texto dos domínios.
+
+Gerenciamento de estilos
+
+A figura 8 mostra o que se obtem ao se clicar nesta aba.
+
+![8 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/8-catalogo_de_servidores.png)
