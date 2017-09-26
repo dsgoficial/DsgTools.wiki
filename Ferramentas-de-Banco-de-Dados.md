@@ -7,9 +7,9 @@ O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, a
 - Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
 ```
 
-### Criar Spatialite
+### Criar SpatiaLite
 
-A criação de bancos de dados em Spatialite é feita a partir da seleção de:
+A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 
 - uma pasta de destino para o arquivo SQLite ( `Selecionar Pasta` );
 - um sistema de referência espacial ( `Sistema de Coordenadas` );
