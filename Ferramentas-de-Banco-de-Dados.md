@@ -4,5 +4,5 @@ O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, a
 
 ![bd1](https://github.com/jpesperidiao/PFC16/blob/master/imagens/1-catalogo_de_servidores.png)
 ```diff
-**_Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas._**
+- Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
 ```
