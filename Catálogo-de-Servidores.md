@@ -24,3 +24,21 @@ A janela a seguir é aberta quando se clica em `Adiciona` ou `Edita` . Deve-se p
 Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em Testa.
 
 ![4 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/4-catalogo_de_servidores.png)
+
+## Gerenciar DBs de Servidor
+
+Um administrador de bancos de dados pode desejar gerenciar bancos de dados criados ou não pelo DsgTools. A figura 5 mostra o estado inicial da ferramenta.
+
+![5 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/5-catalogo_de_servidores.png)
+
+O primeiro passo para iniciar o gerenciamento é selecionar um servidor. Após isso deve-se selecionar os bancos que serão gerenciados, múltiplos bancos podem ser selecionados (Para facilitar este manual, apenas um banco será usado).
+
+Após selecionar um servidor deve ser selecionado uma versão de banco de dados. O DSTools permite trabalhar com bancos ET-EDGV 2.1.3, ET-EDGV Fter 2ª Edição e bancos não ET-EDGV. A partir da versão 3.0 o DSGTools permite acesso a qualquer banco PostGIS, tornando o DSGTools uma ferramenta genérica no que diz respeito a bancos PostGIS. A figura mostra o caso da seleção de bancos EDGV 2.1.3.
+
+![6 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-catalogo_de_servidores.png)
+
+Os botões em destaque no meio do diálogo acima permitem respectivamente, gerenciar tudo, gerenciar somente os bancos selecionados, remover somente os selecionados da gestão, remover todos os bancos da gestão.
+
+Após a seleção é possível acessar abas com funcionalidades específicas, cada uma delas será abordada nos itens a seguir.
+
+![7 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/7-catalogo_de_servidores.png)
