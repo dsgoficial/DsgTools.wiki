@@ -229,7 +229,7 @@ Finalizando a criação da configuração de reclassificação basta ao usuário
 
 ![Acessando o ajuste de reclassificação](https://github.com/jpesperidiao/PFC16/blob/master/imagens/34-catalogo_de_servidores.png)
 
-Apagar ajuste
+**Apagar ajuste**
 
 A opção de apagar ajuste permite apagar os ajustes já criados, basta selecionar os ajustes que se deseja apagar e clicar em OK.
 
