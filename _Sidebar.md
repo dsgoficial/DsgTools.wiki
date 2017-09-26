@@ -2,5 +2,5 @@
 ### [2-Introdução](https://github.com/lcoandrade/DsgTools/wiki/Introdu%C3%A7%C3%A3o)  
 ### [3-Catálogo de Servidores](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores)
    [3.1-Configurar Servidor](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#confirgurar-servidor)  
-   [3.2-Gerenciar DBs de Servidor](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#gerenciar-dbs-de-servidor)
-   [3.2-Cobertura Terrrestre](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#cobertura-terrestre)
+   [3.2-Gerenciar DBs de Servidor](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#gerenciar-dbs-de-servidor)  
+   [3.3-Cobertura Terrrestre](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#cobertura-terrestre)  
