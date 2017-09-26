@@ -1,9 +1,9 @@
 Abaixo podem ser acessadas as informações acerca das ferramentas de servidores existentes no DsgTools
 
-![Cat. Servidores](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
+![Cat. Servidores](https://github.com/jpesperidiao/PFC16/blob/master/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
 
 
-## Confirgurar Servidor
+## Configurar Servidor
 
 Aqui é possível ver um vídeo mostrando como realizar a configuração de servidores. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
