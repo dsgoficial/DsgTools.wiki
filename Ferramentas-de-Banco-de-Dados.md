@@ -11,10 +11,10 @@ O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, a
 
 A criação de bancos de dados em Spatialite é feita a partir da seleção de:
 
-- uma pasta de destino para o arquivo SQLite ( Selecionar Pasta );
-- um sistema de referência espacial ( Sistema de Coordenadas );
-- definição de um nome do arquivo SQLite( Nome do Arquivo ); e
-- seleção da versão da versão da ET-EDGV ( Versão EDGV ) que será usada para a criação do banco de dados.
+- uma pasta de destino para o arquivo SQLite ( `Selecionar Pasta` );
+- um sistema de referência espacial ( `Sistema de Coordenadas` );
+- definição de um nome do arquivo SQLite( `Nome do Arquivo` ); e
+- seleção da versão da versão da ET-EDGV ( `Versão EDGV` ) que será usada para a criação do banco de dados.
 
 
 ![bd2](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/2-catalogo_de_servidores.png)
