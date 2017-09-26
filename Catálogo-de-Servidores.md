@@ -143,3 +143,125 @@ Esta aba permite que sejam criados ajustes de cobertura terrestre que possibilit
 Os ajustes de cobertura terrestre dependem da seleção de um banco de dados que será utilizado como base conforme visto na figura 13. Supondo que o nome do ajuste em questão tenha sido definido como linha_centroide, se obtém o seguinte:
 
 ![Criando ajuste de cobertura terrestre](https://github.com/jpesperidiao/PFC16/blob/master/imagens/24-catalogo_de_servidores.png)
+
+Vamos supor que se deseja iniciar um ajuste do zero, para tanto se deve clicar em Cancelar, isso mostrará a seguinte janela:
+
+![Criando o ajuste](https://github.com/jpesperidiao/PFC16/blob/master/imagens/25-catalogo_de_servidores.png)
+
+Agora se inicia o ajuste propriamente dito, para tanto deve se escolher a classe de moldura. Ao se escrever o nome as camadas possíveis são filtradas. Para bancos EDGV basta escrever moldura, selecionar a classe public.aux_moldura_a e clicar em Avançar para ter acesso ao seguinte:
+
+![Classes do tipo área que compõem a cobertura terrestre](https://github.com/jpesperidiao/PFC16/blob/master/imagens/26-catalogo_de_servidores.png)
+
+As classes que formam a cobertura terrestre devem ser selecionadas nesta janela com o uso dos botões presentes no meio da janela como já visto anteriormente.
+
+![Seleção de classes](https://github.com/jpesperidiao/PFC16/blob/master/imagens/27-catalogo_de_servidores.png)
+
+Clicando em Avançar passamos para o próximo passo como se pode ver abaixo.
+
+![Seleção de linhas de cobertura terrestre](https://github.com/jpesperidiao/PFC16/blob/master/imagens/28-catalogo_de_servidores.png)
+
+Da mesma forma, selecione as linhas que fecham a cobertura terrestre e clique em Avançar para ter acesso ao mostrado abaixo.
+
+![Terminando o ajuste de cobertura terrestre](https://github.com/jpesperidiao/PFC16/blob/master/imagens/29-catalogo_de_servidores.png)
+
+Para finalizar selecione quais delimitadores de fato fecham as áreas da cobertura terrestre clicando nas caixa de seleção mostradas na figura 28. Para finalizar clique em Terminar para voltar.
+
+**Apagar ajuste**
+
+A opção de apagar ajuste permite apagar os ajustes já criados, basta selecionar os ajustes que se deseja apagar e clicar em OK.
+
+**Instalar ajustes nos bancos selecionados**
+
+Permite instalar os ajustes já criados nos bancos selecionados.
+
+**Desinstalar ajustes nos bancos selecionados**
+
+Permite desinstalar os ajustes já criados nos bancos selecionados.
+
+**Manipulando ajustes de permissão nos bancos de maneira individual**
+
+É possível remover todas os ajustes de cobertura terrestre de um dado banco com por meio do menu que aparece ao se clicar com o botão direito no banco desejado, basta clicar em Uninstall all settings from selected database e confirmar a escolha. Isto pode ser visto na figura abaixo.
+
+![Opções de cobertura terrestre para o banco selecionado](https://github.com/jpesperidiao/PFC16/blob/master/imagens/30-catalogo_de_servidores.png)
+
+Ao se clicar em Manage settings from selected database é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
+
+**Menu dos ajustes instalados**
+
+Para se acessar o menu dos ajustes de cobertura terrestre é necessário clicar com o botão direito no ajuste instalado. O menu pode ser visto na figura a seguir.
+
+![Menu de contexto dos ajustes de cobertura instalados](https://github.com/jpesperidiao/PFC16/blob/master/imagens/31-catalogo_de_servidores.png)
+
+O menu contém as seguintes opções:
+1. update selected setting: Permite modificar o ajuste de cobertura terrestre;
+2. clone selected setting: Cria uma cópia do ajuste de cobertura terrestre. Funciona como uma criação, porém partindo de um ajuste já criado;
+3. uninstall selected setting: Desinstala o ajuste do banco em que está instalado; e
+4. delete selected setting: Faz o mesmo que a opção 3, porém remove o ajuste não sendo mais possível utilizá-lo.
+
+**Importação/Exportação**
+
+Funciona como já explicado em Importação/Exportação.
+
+### Ajustes de Reclassificação
+
+Esta aba permite que sejam criados ajustes de reclassificação de feições que permitem que feições de uma camada sejam reclassificadas (movidas) para outra camada de acordo com atributos já pré-estabelecidos pelo usuário. Estes ajsutes são muito úteis durante a etapa de reambulação, onde o operador pode, de maneira automatizada, reclassificar feições desconhecidas com apenas um clique de um botão. Para se criar um ajuste deve-se primeiramente clicar em Criar Ajuste e selecionar um banco para ser usado como base. Com o banco base selecionado se tem acesso ao diálogo mostrado abaixo.
+
+![Ajustes de reclassificação](https://github.com/jpesperidiao/PFC16/blob/master/imagens/32-catalogo_de_servidores.png)
+
+A janela de configuração é dividida em partes (figura 31), quais sejam:
+
+1. **Carregar arquivo**: Carrega um arquivo de configuração de reclassificação já existente
+2. **Filtro**: Utilização de um filtro para rápida localização de uma feição na EDGV
+3. **Classes da EDGV**: Classes da EDGV selecionada
+4. **Atributos da classe**: Onde o usuário ajusta e define os valores dos atributos usados na reclassificação. Atributos marcados em vermelho são atributos obrigatórios
+5. **Nome do botão**: Nome do botão de reclassificação para os ajustes efetuados
+6. **Configuração de reclassificação**: Estrutura de botões criada pelo usuário.
+7. **Tamanho do botão**: Seleciona o tamanho do botão que aparecerá na próxima janela, visa identificar melhor cada botão.
+8. **Criar botões agrupados por categoria**: Permite que o usuário crie os botões agrupados por categorias para melhorar a organização dos mesmos.
+
+Para iniciar uma nova configuração o usuário deve inicialmente selecionar as classes que se quer definir na configuração de reclassificação, para tanto, podemos usar o `Filtro` e buscar, por exemplo, a classe trecho rodoviário para que possamos criar botões para reclassificar rodovias federais (botão com nome BR) e rodovias estaduais (botão com nome RJ). Na figura abaixo vemos o caso da criação do botão BR. Após definir os valores dos atributos, basta ao usuário clicar no botão `Adicionar/Atualizar` logo abaixo dos atributos para chegar ao resultado da figura 32.
+
+![Ajustes para rodovia federal](https://github.com/jpesperidiao/PFC16/blob/master/imagens/33-catalogo_de_servidores.png)
+
+Seguindo em frente, podemos fazer o mesmo para rodovias estaduais para o Estado do Rio de Janeiro.
+
+Finalizando a criação da configuração de reclassificação basta ao usuário clicar em OK. Agora o ajuste de reclassificação está disponível e pode ser visto clicando-se no botão em destaque na figura abaixo.
+
+![Acessando o ajuste de reclassificação](https://github.com/jpesperidiao/PFC16/blob/master/imagens/34-catalogo_de_servidores.png)
+
+Apagar ajuste
+
+A opção de apagar ajuste permite apagar os ajustes já criados, basta selecionar os ajustes que se deseja apagar e clicar em OK.
+
+**Instalar ajustes nos bancos selecionados**
+
+Permite instalar os ajustes já criados nos bancos selecionados.
+
+**Desinstalar ajustes nos bancos selecionados**
+
+Permite desinstalar os ajustes já criados nos bancos selecionados.
+
+**Manipulando ajustes de reclassificação nos bancos de maneira individual**
+
+É possível remover todas os ajustes de cobertura terrestre de um dado banco com por meio do menu que aparece ao se clicar com o botão direito no banco desejado, basta clicar em Uninstall all settings from selected database e confirmar a escolha. Isto pode ser visto na figura abaixo.
+
+![Opções de cobertura terrestre para o banco selecionado](https://github.com/jpesperidiao/PFC16/blob/master/imagens/35-catalogo_de_servidores.png)
+
+Ao se clicar em Manage settings from selected database é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
+
+**Menu dos ajustes instalados**
+
+Para se acessar o menu dos ajustes de cobertura terrestre é necessário clicar com o botão direito no ajuste instalado. O menu pode ser visto na figura a seguir.
+
+![Menu de contexto dos ajustes de cobertura instalados](https://github.com/jpesperidiao/PFC16/blob/master/imagens/36-catalogo_de_servidores.png)
+
+O menu contém as seguintes opções:
+
+1. update selected setting: Permite modificar o ajuste de cobertura terrestre;
+2. clone selected setting: Cria uma cópia do ajuste de cobertura terrestre. Funciona como uma criação, porém partindo de um ajuste já criado.
+3. uninstall selected setting: Desinstala o ajuste do banco em que está instalado; e
+4. delete selected setting: Faz o mesmo que a opção 3, porém remove o ajuste não sendo mais possível utilizá-lo.
+
+**Importação/Exportação**
+
+Funciona como já explicado em Importação/Exportação.
