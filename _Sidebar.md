@@ -9,8 +9,8 @@
    [3.5-Permissões](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#permiss%C3%B5es)  
    [3.6-Cobertura Terrrestre](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#cobertura-terrestre)  
    [3.7-Ajustes de Reclassificação](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#ajustes-de-reclassifica%C3%A7%C3%A3o)  
-### [4-Ferramentas de Banco de Dados](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados)
-   [4.1-Criar Spatialite](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#criar-spatialite)
-   [4.2-Criar PostGIS](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#criar-postgis)
+### [4-Ferramentas de Banco de Dados](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados)  
+   [4.1-Criar Spatialite](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#criar-spatialite)  
+   [4.2-Criar PostGIS](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#criar-postgis)  
    [4.3-Criação de Bancos de Dados em Lote](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#cria%C3%A7%C3%A3o-de-banco-de-dados-em-lote)
 
