@@ -35,7 +35,7 @@ O primeiro passo para iniciar o gerenciamento é selecionar um servidor. Após i
 
 Após selecionar um servidor deve ser selecionado uma versão de banco de dados. O DSTools permite trabalhar com bancos ET-EDGV 2.1.3, ET-EDGV Fter 2ª Edição e bancos não ET-EDGV. A partir da versão 3.0 o DSGTools permite acesso a qualquer banco PostGIS, tornando o DSGTools uma ferramenta genérica no que diz respeito a bancos PostGIS. A figura mostra o caso da seleção de bancos EDGV 2.1.3.
 
-![6 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-catalogo_de_servidores.png)
+![Seleção de bancos EDGV 2.1.3](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-catalogo_de_servidores.png)
 
 Os botões em destaque no meio do diálogo acima permitem respectivamente, gerenciar tudo, gerenciar somente os bancos selecionados, remover somente os selecionados da gestão, remover todos os bancos da gestão.
 
@@ -45,7 +45,7 @@ Após a seleção é possível acessar abas com funcionalidades específicas, ca
 
 A figura 7 mostra o que se obtem ao se entrar nesta aba.
 
-![7 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/7-catalogo_de_servidores.png)
+![Administração de banco de dados](https://github.com/jpesperidiao/PFC16/blob/master/imagens/7-catalogo_de_servidores.png)
 
 Nela é possível:
 + Apagar os bancos selecionados
@@ -56,7 +56,7 @@ Nela é possível:
 
 A figura 8 mostra o que se obtem ao se clicar nesta aba.
 
-![8 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/8-catalogo_de_servidores.png)
+![Gerenciamento de estilos](https://github.com/jpesperidiao/PFC16/blob/master/imagens/8-catalogo_de_servidores.png)
 
 Nesta aba é possível Importar estilos para o banco selecionado e Deletar estilos do banco selecionado.
 
@@ -64,7 +64,7 @@ Nesta aba é possível Importar estilos para o banco selecionado e Deletar estil
 
 O sistema de gerenciamento de permissões do DSGTools evoluiu na versão 3.0, ficando mais amigável ao usuário. Vejamos as diferenças implementadas. A figura 9 mostra a situação inicial da aba de permissões.
 
-![9 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/9-catalogo_de_servidores.png)
+![Gerenciamento de permissões](https://github.com/jpesperidiao/PFC16/blob/master/imagens/9-catalogo_de_servidores.png)
 
 
 Nos itens seguintes serão abordadas cada uma das ferramentas desta aba.
@@ -73,7 +73,7 @@ Nos itens seguintes serão abordadas cada uma das ferramentas desta aba.
 
 No botão gerenciar usuários é possível criar, remover e mudar senha de usuários no PostgreSQL. Ao se clicar no botão se obtém o diálogo mostrado na figura 10.
 
-![10 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/10-catalogo_de_servidores.png)
+![Gerenciando usuários](https://github.com/jpesperidiao/PFC16/blob/master/imagens/10-catalogo_de_servidores.png)
 
 Ao se clicar em Criar Usuário se obtém o seguinte:
 
@@ -82,7 +82,7 @@ Ao se clicar em Criar Usuário se obtém o seguinte:
 A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em Criar Usuário.
 Ao se clicar em Alterar Senha se obtém o seguinte:
 
-![12 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/12-catalogo_de_servidores.png)
+![Alterarando Senha de Usuários](https://github.com/jpesperidiao/PFC16/blob/master/imagens/12-catalogo_de_servidores.png)
 
 Basta entrar com a senha nova e repetir a mesma para garantir que os dados foram entrados corretamente e clicar em Alterar Senha.
 
@@ -92,8 +92,54 @@ Finalizando, para se remover usuários basta selecionar pelo menos um e clicar e
 
 Ao se clicar em Gerenciar Perfis se obtém o seguinte:
 
-![13 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/13-catalogo_de_servidores.png)
+![Editando permissões](https://github.com/jpesperidiao/PFC16/blob/master/imagens/13-catalogo_de_servidores.png)
 
 Neste diálogo é possível criar e apagar modelos de permissões e salvar mudanças ou reverter tudo ao estado original. Para se criar um perfil deve-se clicar em Criar Perfil e posteriormente deve-se selecionar o banco que será usado como base para a criação do modelo de permissões. Preencha o campo Nome da Propriedade com o nome desejado para o modelo de permissões. No exemplo abaixo é mostrado a criação de um modelo de permissões para hidrografia.
 
-![14 Cat. Serv.](https://github.com/jpesperidiao/PFC16/blob/master/imagens/14-catalogo_de_servidores.png)
+![Modelo de permissão para hidrografia](https://github.com/jpesperidiao/PFC16/blob/master/imagens/14-catalogo_de_servidores.png)
+
+Ao se confirmar a escolha é possível ver a seguinte figura onde é possível definir que partes do banco terão permissões de leitura e/ou escrita. No caso em questão se deseja que seja possível ler tudo e somente escrever na categoria hidrografia. A figura 14 mostra o resultado esperado.
+
+![Permissões de leitura total e escrita em hidrografia](https://github.com/jpesperidiao/PFC16/blob/master/imagens/15-catalogo_de_servidores.png)
+
+Após terminar de editar o modelo basta clicar em Salvar mudanças no perfil para terminar a edição. Agora a permissão está disponível para ser aplicada aos usuários do banco, isso pode ser visto na figura 15.
+
+![Modelo de permissão disponível](https://github.com/jpesperidiao/PFC16/blob/master/imagens/16-catalogo_de_servidores.png)
+
+Para seguir, resta aplicar o modelo de permissões criado a algum usuário, para tanto deve se clicar com o botão direito do mouse no modelo criado para ter acesso ao seguinte menu.
+
+![Gerenciando permissões de usuário](https://github.com/jpesperidiao/PFC16/blob/master/imagens/17-catalogo_de_servidores.png)
+
+Ao se clicar no menu mostrado se obtém o seguinte:
+
+![Gerenciando permissões de usuário](https://github.com/jpesperidiao/PFC16/blob/master/imagens/18-catalogo_de_servidores.png)
+
+Os botões centrais funcionam conforme já mencionado anteriormente. Basta selecionar os usuários aos quais se deseja atribuir o modelo de permissão selecionado e clicar em Aplicar Mudanças para concluir, como se pode ver na figura abaixo. Neste diálogo é possível atribuir e desatribuir usuários de maneira unificada.
+
+![Atribuindo permissões](https://github.com/jpesperidiao/PFC16/blob/master/imagens/19-catalogo_de_servidores.png)
+
+Agora é possível ver na figura 19 que o usuário user_a possui a permissão para ler todo o banco real1, porém só possui permissão para escrever nas classes da categoria de hidrografia.
+
+![Permissão atribuida](https://github.com/jpesperidiao/PFC16/blob/master/imagens/20-catalogo_de_servidores.png)
+
+Na janela da figura 17 é possível gerenciar permissões de usuários de maneira unificada, porém caso se deseje revogar permissões de um usuário específico é possível clicar com o botão direito nele e clicar Revogar usuário como se pode ver na figura abaixo.
+
+![Revogando usuário específico](https://github.com/jpesperidiao/PFC16/blob/master/imagens/21-catalogo_de_servidores.png)
+
+**Importação/Exportação**
+
+Esta aba também permite que modelos de permissões sejam importados e exportados, essas opções são acessadas pelos botões presentes ao lado como se pode ver na figura abaixo.
+
+![Botões de importação/exportação](https://github.com/jpesperidiao/PFC16/blob/master/imagens/22-catalogo_de_servidores.png)
+
+### Cobertura Terrestre
+
+Esta aba permite que sejam criados ajustes de cobertura terrestre que possibilitam a aquisição de feições por meio da abordagem de linha/centróide. A situação inicial desta aba pode ser vista na figura abaixo.
+
+![Ajustes de cobertura terrestre](https://github.com/jpesperidiao/PFC16/blob/master/imagens/23-catalogo_de_servidores.png)
+
+**Criar ajuste**
+
+Os ajustes de cobertura terrestre dependem da seleção de um banco de dados que será utilizado como base conforme visto na figura 13. Supondo que o nome do ajuste em questão tenha sido definido como linha_centroide, se obtém o seguinte:
+
+![Criando ajuste de cobertura terrestre](https://github.com/jpesperidiao/PFC16/blob/master/imagens/24-catalogo_de_servidores.png)
