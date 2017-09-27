@@ -3,6 +3,7 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, além de permitir gerenciamento de usuários dos bancos PostGIS criados.
 
 <img src="https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png" width="640">
+
 ```diff
 - Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
 ```
