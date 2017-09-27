@@ -34,6 +34,8 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 
 ![bd3](https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
 
+<img src="https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png" width="480">
+
 ## Criação de Banco de Dados em Lote
 
 Visando os grandes produtores de geoinformação o DSGTools permite agora a criação de bancos de dados em lote, como se pode ver na figura abaixo, facilitando a criação de bancos para grandes projetos.
