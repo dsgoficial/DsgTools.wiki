@@ -12,5 +12,8 @@
 ### [4-Ferramentas de Banco de Dados](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados)  
    [4.1-Criar SpatiaLite](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#criar-spatialite)  
    [4.2-Criar PostGIS](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#criar-postgis)  
-   [4.3-Criação de Bancos de Dados em Lote](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#cria%C3%A7%C3%A3o-de-banco-de-dados-em-lote)
-
+   [4.3-Criação de Bancos de Dados em Lote](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#cria%C3%A7%C3%A3o-de-banco-de-dados-em-lote)  
+### [5-Ferramentas de Camadas](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Camadas)  
+   [5.1-Carregar Camadas](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Camadas#carregar-camadas)  
+   [5.2-Carregar Estrutura Auxiliar](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Camadas#carregar-estrutura-auxiliar)  
+### [6-BDGEx](https://github.com/lcoandrade/DsgTools/wiki/BDGEx)  
