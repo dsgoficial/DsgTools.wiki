@@ -249,6 +249,49 @@ O histórico permite ao operador verificar todas as execuções de processos de 
 
 ## Ferramenta de (Re)Classificação de Feições
 
+### Criando uma configuração de reclassificação
+
+<VIDEO DO YOUTUBE AQUI!   http://www.geoportal.eb.mil.br/images/dsgtools/help/gerenciar_dbs_servidor.html#ajustereclas>
+
+### Utilizando um ajuste de reclassificação
+
+Ao se iniciar a ferramenta se tem acesso ao seguinte diálogo.
+
+![janela inicial do reclassificador](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao34.png)
+
+O primeiro passo é selecionar o banco de dados para se usar o reclassificador. Com isso feito é possível ter acesso ao diálogo abaixo. Clicando-se na área em destaque é possível minimizar o seletor de bancos de dados.
+
+![banco selecionado](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao35.png)
+
+O pŕoximo passo é selecionar ou criar um ajuste de reclassificação. O Botão Ajustar permite que se crie um ajuste conforme já abordado neste manual. Sendo assim, partiremos para a seleção de um ajuste. Para tanto, basta clicar em Selecionar configuração gravada (opcional). No caso vamos selecionar o ajuste previamente criado neste manual. Com isso temos acesso ao seguinte:
+
+![ajuste de reclassificação selecionado](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao36.png)
+
+### Usando os botões criados
+
+Vamos agora usar a configuração de reclassificação que criamos. Vamos supor que já tenhamos uma camada no QGIS de rodovias desconhecidas como se pode ver na figura 87. Agora é necessário selecionar o tipo de reclassificação:
+
+* Modo de aquisição de feições: permite que feições sejam adquiridas em tempo real com atributação automática de acordo com o botão selecionado; e
+* Modo de Reclassificação de Feições: permite que feições previamente criadas em outras camadas sejam reclassificadas (movidas) para outra classe conforme as configurações do botão clicado.
+
+Inicialmente vamos usar o Modo de Reclassificação de Feições.
+
+![exemplo do Modo de Reclassificação de Feições](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao37.png)
+
+Vamos supor que a BR-116 e a RJ-145 são as rodovias presentes na camada. Sendo assim, para reclassificar a BR-116, devemos inicialmente selecionar sua feição, como se pode ver na figura 88.
+
+![selecionando a feição a ser reclassificada](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao38.png)
+
+Ao se clicar no botão BR a classe correspondente da EDGV será automaticamente carregada no QGIS mostrando a feição já reclassificada como se pode ver na figura 89.
+
+![resultado da reclassificação](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao39.png)
+
+Repetindo o processo para a RJ-145 chega-se ao resultado visto na figura .Finalizando, é possível ver a tabela de atributos das feições reclassificadas como se pode ver na figura 90.
+
+![reclassificando a RJ-145](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao40.png)
+
+O Modo de Aquisição de Feições inicia a ferramenta "Adicionar feição" e suprime a janela de atributação da feição pois tudo já está definido conforme o botão selecionado. Sendo assim, é possível se adiquirir feições com mais velocidade.
+
 ## Criar Moldura
 
 ## Construir Estruturas Complexas
