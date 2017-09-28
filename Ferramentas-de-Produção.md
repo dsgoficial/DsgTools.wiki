@@ -337,18 +337,31 @@ O resultado de uma associação feita com sucesso pode ser visto na figura abaix
 
 ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao44.png)
 
- De forma correlata é possível desassociar feições de um complexo clicando-se no botão Desassociar .
+ De forma correlata é possível desassociar feições de um complexo clicando-se no botão  `Desassociar` .
 
 Como funcionalidade de inspeção é possível se utilizar o botão  `Aproximar`  para realizar o zoom na feição complexa levando em consideração o retângulo envolvente de todas as feições associadas ao complexo em questão. 
 
 ## Linha Cotadora
 
+A linha cotadora permite que sejam atribuídos valores de cota para curvas de nível de maneira simples e eficiente. Para usar a ferramenta ser utilizada o usuário deve clicar no botão  `Linha Cotadora`  diretamente na barra de ferramentas pelo menu  `Ferrametas DSG-Ferramentas Vetoriais-Linha Cotadora` . Também é possível acessar a ferramenta pelo ícone apresentado na figura abaixo.
 
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao45.png)
 
+Ao se clicar no botão da ferramenta uma nova janela aparecerá na parte inferior da área de desenho do QGIS. Nesta janela o usuário deverá definir qual a camada de curva de nível, qual o campo que deverá ser atualizado e definir o espaçamento das cotas.
 
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao46.png)
 
+Abaixo pode-se ver um exemplo de ajustes para camadas de curvas de nível criadas em bancos pelo DsgTools.
 
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao47.png)
 
+Ao se clicar no botão, a ferramenta de linha cotadora estará ativa. Ela funciona de maneira similiar a ferramentas de medição de distâncias. O usuário deve clicar na tela e criar uma linha. A linha é encerrada com o botão direito do mouse. Deve-se ter em consideração que a primeira curva de nível utilizada já deve ter a sua cota definida pelo usuário. Isso ocorre pois a primeira linha é usada como referência para a atualização das outras curvas de nível.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao48.png)
+
+Havendo sucesso a seguinte mensagem aparecerá na tela.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao49.png)
 
 ## Visualizador de Codelist e Valores
 
