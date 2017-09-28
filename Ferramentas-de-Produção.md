@@ -4,7 +4,7 @@ O DsgTools está construindo um conjunto de ferramentas de produção que possam
 
 ## Realizar Validação de Banco de Dados
 
-As ferramentas de validação atualmente disponíveis são capazes de identificar e resolver diversos problemas geométricos que ocorrem no processo de produção de geoinformação vetorial. Essas ferramentas são um primeiro passo na garantia da qualidade geométrica. Elas podem ser acessadas pelo menu principal ou pelo botão ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao.png).Nos itens seguintes será mostrado o objetivo de cada ferramenta e como usá-las.
+As ferramentas de validação atualmente disponíveis são capazes de identificar e resolver diversos problemas geométricos que ocorrem no processo de produção de geoinformação vetorial. Essas ferramentas são um primeiro passo na garantia da qualidade geométrica. Elas podem ser acessadas pelo menu principal ou pelo botão ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao.png). Nos itens seguintes será mostrado o objetivo de cada ferramenta e como usá-las.
 
 ### Visão Geral
 
@@ -142,7 +142,112 @@ Este processo funciona identificando vértices de feições do tipo linha e áre
 
 Considere que as feições analisadas são conforme a figura 74.
 
-## Ferramenta de (Re)Classificação de feições
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao21.png)
+
+Quando finalizado, o processo levantará flags para posterior intervenção do operador marcando os vértices mostrados na figura 75.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao22.png)
+
+__Limpar geometrias__
+
+Este processo funciona com o uso do GRASS, executando os seguintes passos:
+
+- carregamento na estrutura do GRASS com o uso do snap conforme os parêmetros informados pelo operador;
+- quebra de linhas/limites em interseções e também quebra de linhas/limites que formam um loop colapsado;
+- remoção de pequenos ângulos (tão pequenos que são medidos como 0°); e
+- remoção de pontas soltas.
+
+Resumindo, problemas como os presentes na figura 76 são resolvidos automaticamente gerando os resultados presentes na figura 77.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao23.png)
+
+__Limpeza Topológica__
+
+Este processo é muito semelhante ao processo Limpar geometrias, porém este processo funciona com a criação de uma camada unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo Limpar geometrias.
+
+Os efeitos do processo podem ser vistos na figura a seguir, que representa o estado inicial das camadas selecionadas.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao24.png)
+
+Abaixo pode-se ver os parâmetros usados neste exemplo.
+
+![parâmetros do processo](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao25.png)
+
+Sendo assim, se constata que este processo é muito útil a valioso para se trabalhar com o conceito de cobertura terrestre.
+
+__Remover feições duplicadas__
+
+Processo de remoção que funciona usando as flags levantadas pelo processo "Identificar geometrias duplicadas".
+
+__Remover geometrias vazias__
+
+Este processo é simples, ele funciona removendo feições cuja as geometrias são nulas. Ao término do processo é possível ver em detalhes quantas feições foram removidas abrindo-se o log de mensagens do QGIS.
+
+__Remover linhas pequenas__
+
+Este processo funciona removendo feições a partir das flags levantadas pelo processo "Identificar linhas pequenas".
+
+__Remover áreas pequenas__
+
+Este processo funciona removendo feições a partir das flags levantadas pelo processo "Identificar áreas pequenas".
+
+__Simplificação Douglas Peucker Topológica__
+
+Este processo permite que o algoritmo de simplificação Douglas Peucker seja executado de maneira topólogica em múltiplas camadas. Todas as camadas selecionadas são unificadas para formarem uma única estrutura topológica antes da execução do algoritmo. Esta unificação permite que a simplificação não gere problemas de sobreposição ou vazios entre as camadas selecionadas. Na figura abaixo é possível ver um exemplo de camadas antes da execução do algoritmo.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao26.png)
+
+Os parâmetros para a execução desse processo são os presentes mostrados na figura abaixo.
+
+![parâmetros do processo](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao27.png)
+
+No caso da figura mostrada anteriormente, o resultado é o visto na figura a seguir.
+
+![resultado do processo](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao28.png)
+
+__Verificador de regras espaciais__
+
+Este processo necessita de uma configuração de regras topológicas para funcionar. Essa definição de regras é feita por meio da aba "Regras" na Caixa de ferramentas de validação. O acesso ao editor de regras é feito por meio do botão "Mostrar editor de regras espaciais". Ao se clicar nesse botão o diálogo presente na figura 78 será mostrado.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao28.png)
+
+A edição de regras é bem simples, tudo é feito a partir de seleções nos campos mostrados na figura 79.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao29.png)
+
+Ao fim da seleção dos valores de "Camada #1", "Necessidade", "Predicado espacial", "Camada #2" e "Cardinalidade" deve-se clicar em "Inserir Regra" para adicioná-la a lista de regras já existentes. Da mesma forma, é possível remover regras clicando-se em uma já existente e posteriormente clicando em "Remover Regra". Ao término do processo deve-se clicar em "Ok" para salvar a configuração de regras.
+
+Agora resta ao operador rodar o processo para que sejam levantadas flags para cada erro levantado no verificação das regras.
+
+__Reforçador de Regras Espaciais__
+
+O reforçador de regras espaciais roda em tempo real testando as regras de relacionamento topológico para a camada corrente que está em modo edição no QGIS. Este processo funciona como o "Verificador de regras espaciais", porém gera flags em tempo real. O reforçador foi implementado tendo em vista que existe ferramenta semelhante no Gothic e, segundo os operadores entrevistados, este processo é muito útil na validação de uma carta.
+
+A ativação do reforçador é feita por meio da aba "Regras" ao clicar-se em "Iniciar/Parar Reforçador de Regras Espaciais" como se pode ver na figura 80.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao30.png)
+
+A partir da ativação do reforçador, cada evento de edição na camada executado pelo operador vai disparar os testes topológicos e, caso haja erros, serão levantadas flags.
+
+### Verificando as flags levantadas pelos processos
+
+A aba "Flags" possui a tabela de flags levantada por cada processo de validação para o banco de dados selecionado. Na figura 81 vemos um exemplo de flags levantadas para o processo "Identificador de vértices próximos a arestas"
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao31.png)
+
+Na tabela de flags é possível ver a classe onde foi levantada a flag, o id da feição que deu origem a flag, a motivo da flag ter sido levantada, uma coluna que futuramente será usada para marcar se a flag já foi corrigida pelo operador e a dimensão da flag (ponto – 0, linha – 1, área – 2).
+
+Para visitar a flag para inspeção do operador basta que seja clicado o botão direito do mouse em uma das flags para ver um menu com a opção "Zoom para a flag" como se pode ver na figura 82. Isso irá carregar a camada de flags e centralizará a visualização do QGIS na flag selecionada exatamente como se pode ver na figura 82.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao32.png)
+
+### Histórico de Validação
+
+O histórico permite ao operador verificar todas as execuções de processos de validação informando nome do processo, o log do processo, o estado do processo ao término da execução e a data/hora do processo. O histórico é acessado pelo botão "Abrir Histórico" presenta na aba "Processos". A figura 83 mostra um exemplo de histórico.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao33.png)
+
+## Ferramenta de (Re)Classificação de Feições
 
 ## Criar Moldura
 
@@ -150,7 +255,7 @@ Considere que as feições analisadas são conforme a figura 74.
 
 ## Linha Cotadora
 
-## Visualizador de Code List e Valores
+## Visualizador de Codelist e Valores
 
 ## Ferramenta de Área Mínima
 
