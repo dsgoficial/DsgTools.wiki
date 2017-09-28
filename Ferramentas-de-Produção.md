@@ -251,7 +251,7 @@ O histórico permite ao operador verificar todas as execuções de processos de 
 
 ### Criando uma configuração de reclassificação
 
-<VIDEO DO YOUTUBE AQUI!   http://www.geoportal.eb.mil.br/images/dsgtools/help/gerenciar_dbs_servidor.html#ajustereclas>
+[Vide Criar Ajuste](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#ajustes-de-reclassifica%C3%A7%C3%A3o)
 
 ### Utilizando um ajuste de reclassificação
 
@@ -293,6 +293,24 @@ Repetindo o processo para a RJ-145 chega-se ao resultado visto na figura .Finali
 O Modo de Aquisição de Feições inicia a ferramenta "Adicionar feição" e suprime a janela de atributação da feição pois tudo já está definido conforme o botão selecionado. Sendo assim, é possível se adiquirir feições com mais velocidade.
 
 ## Criar Moldura
+
+``` diff
+- Observação: Em caso de se usar BD Spatialite, em vez de selecionar a conexão, é feita a seleção do arquivo SQLite.
+```
+
+Aqui é possível ver um vídeo mostrando como realizar a criação de molduras. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
+
+[![criando moldura pelo DSG Tools](http://img.youtube.com/vi/sVZNHka-r2g/0.jpg)](http://www.youtube.com/watch?v=sVZNHka-r2g)
+
+A funcionalidade de criar moldura permite a criação de uma área de trabalho para a carta que será trabalhada de acordo com o índice de nomenclatura informado pelo usuário (INOM). É possível ainda utilizar o campo MI (mapa índice) ou MIR (mapa índice reduzido). Da mesma forma é possível utilizar o campo MIR (mapa índice reduzido) para que automaticamente o campo INOM seja ajustado.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao41.png)
+
+O banco de dados selecionado será utilizado para a criação da moldura. No caso do PostGIS a moldura fica presente na camada aux_moldura_a presente no schema público ( public ). No caso do Spatialite a moldura fica salva diretamente na camada aux_moldura_a . 
+
+
+
+
 
 ## Construir Estruturas Complexas
 
