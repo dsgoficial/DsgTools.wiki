@@ -306,13 +306,18 @@ A funcionalidade de criar moldura permite a criação de uma área de trabalho p
 
 ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao41.png)
 
-O banco de dados selecionado será utilizado para a criação da moldura. No caso do PostGIS a moldura fica presente na camada aux_moldura_a presente no schema público ( public ). No caso do Spatialite a moldura fica salva diretamente na camada aux_moldura_a . 
-
-
-
-
+O banco de dados selecionado será utilizado para a criação da moldura. No caso do PostGIS a moldura fica presente na camada `aux_moldura_a` presente no schema público ( `public` ). No caso do Spatialite a moldura fica salva diretamente na camada `aux_moldura_a` . 
 
 ## Construir Estruturas Complexas
+
+``` diff
+- Observação: Esta ferramenta não é acessada pela aba "DSG Tools" no QGIS. Caso este menu não esteja aberto, marcar a caixa `Complexo` no menu _ `Exibir` _ -> _ `Painéis` _ . 
+```
+
+
+
+
+
 
 ## Linha Cotadora
 
