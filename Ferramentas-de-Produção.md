@@ -311,15 +311,44 @@ O banco de dados selecionado será utilizado para a criação da moldura. No cas
 ## Construir Estruturas Complexas
 
 ``` diff
-- Observação: Esta ferramenta não é acessada pela aba "DSG Tools" no QGIS. Caso este menu não esteja aberto, marcar a caixa `Complexo` no menu _ `Exibir` _ -> _ `Painéis` _ . 
+- Observação: Esta ferramenta não é acessada pela aba "DSG Tools" no QGIS. Caso este menu não esteja aberto, marcar a caixa `Complexo` no menu `Exibir` -> `Painéis`. 
 ```
 
+Aqui é possível ver um vídeo mostrando como realizar a manipulação de feições complexas. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
+[![criando de feições complexas pelo DSG Tools](http://img.youtube.com/vi/8TqNY5XYg_Q/0.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
 
+O plugin DSG Tools permite a manipulação de feições complexas. Todo o procedimento é feito pelo uso da janela presente no canto inferior esquerdo da janela principal do QGIS. Para que esta funcionalidade seja melhor aproveitada é recomendado que seja instalado o plugin Multiple Layer Selection que permite que feições presentes em diversas camadas sejam selecionadas caso estejam sendo desenhadas no canvas do QGIS independente de seleção de camadas. 
 
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao42.png)
 
+< REVISÃO!!! >
+Inicialmente as camadas que serão trabalhadas devem ser carregadas no QGIS com o uso do Carrega por Classe ou do Carrega por Categoria. Os bancos de dados referentes às camadas carregadas serão listados no campo  `Banco de Dados`  ao se clicar no botão  `Carrega Bancos` . Um dos bancos de dados listados deve ser selecionado, este banco de dados será utilizado para criar/gerenciar os complexos. Posteriormente uma classe de complexos deve ser selecionada no campo `Classe Complexa` .
+
+Com o banco e a classe complexa selecionados é possível gerenciar (botão  `Gerenciar` ) os complexos. Neste diálogo é possível criar, remover e atualizar os complexos existentes como se pode ver na figura abaixo.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao42.png)
+
+Com a criação/atualização com sucesso de um complexo é possível que feições sejam associadas a ele. Primeiramente as feições que se deseja associar devem ser selecionadas. O complexo que se deseja associar deve ser selecionado na árvore de complexos presente no diálogo. Posteriormente é necessário clicar o botão  `Associar` . 
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao43.png)
+
+O resultado de uma associação feita com sucesso pode ser visto na figura abaixo.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao44.png)
+
+ De forma correlata é possível desassociar feições de um complexo clicando-se no botão Desassociar .
+
+Como funcionalidade de inspeção é possível se utilizar o botão  `Aproximar`  para realizar o zoom na feição complexa levando em consideração o retângulo envolvente de todas as feições associadas ao complexo em questão. 
 
 ## Linha Cotadora
+
+
+
+
+
+
+
 
 ## Visualizador de Codelist e Valores
 
