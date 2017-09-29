@@ -385,4 +385,24 @@ Na figura vemos um exemplo de uso ao se medir se a construção em questão deve
 
 ## Ferramenta de Inspeção de Feições
 
+ Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é simples e apenas necessita que o operador clique no botão ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DSGTools.
+
+Ao clicar no botão será possível ver o seguintes botões: 
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao53.png)
+
+Ao se definir os parâmetros e clicando-se em ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) ou ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) é possível iterar sobre as feições. Também é possível definir a escala de trabalho e o ID da feição manualmente, assim como iterar somente sobre as feções selecionadas da camada atual. 
+
 ## Ferramenta de Gerência de Estilo
+
+ Esta ferramenta é útil para alterar os estilos que estão em uso em um dado banco de dados. Funciona de maneira simples e pode ser inicialmente acessada por meio do botão ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao_gerencia_estilo.png) . Ao clicar no botão será possível ver o seguinte:
+
+Ao clicar no botão será possível ver o seguintes botões:
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao54.png)
+
+Inicialmente o usuário deve selecionar o banco de dados no qual deseja gerenciar estilos por meio do botão Selecione o Banco de Dados. Caso seja necessário, é possível atualizar a lista de bancos por meio do botão ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao_gerencia_estilo2.png). Após a seleção do banco estar concluída resta selecionar o estilo desejado ao se clicar no botão Selecionar estilo. Isto pode ser visto na figura seguinte.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao55.png)
+
+Posteriormente, para finalizar, basta clicar em ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao_gerencia_estilo3.png) para atualizar a renderização dos novos estilos no QGIS. 
