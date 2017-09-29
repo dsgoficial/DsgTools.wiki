@@ -8,7 +8,7 @@ O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, a
 - Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
 ```
 
-### Criar SpatiaLite
+## Criar SpatiaLite
 
 A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 
@@ -20,7 +20,7 @@ A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 
 <img src="https://github.com/jpesperidiao/PFC16/blob/master/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png" width="640">
 
-### Criar PostGIS
+## Criar PostGIS
 
 _Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSG Tools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não poderão ser acessadas normalmente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu 
 "Ferramentas de Camadas"._
