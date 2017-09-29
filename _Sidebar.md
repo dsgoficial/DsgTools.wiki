@@ -29,3 +29,7 @@
    [7.9-Ferramenta de Gerência de Estilo](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#ferramenta-de-ger%C3%AAncia-de-estilo)  
 ### [7.10-Ferramentas Militares do DSG Tools](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-Militares-do-DSG-Tools)  
 ### [7.11-Ferramentas para Imagens](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-para-Imagens)  
+### [7.12-Ferramentas de Inventário](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Invent%C3%A1rio)  
+### [7.13-Instalador de Modelos e Scripts](https://github.com/lcoandrade/DsgTools/wiki/Instalador-de-Modelos-e-Scripts)
+### [7.14-Converter Banco de Dados](https://github.com/lcoandrade/DsgTools/wiki/Converter-Banco-de-Dados)
+### [7.15-Requisitos Mínimos do Plugin DSG Tools](https://github.com/lcoandrade/DsgTools/wiki/Requisitos-M%C3%ADnimos-do-Plugin-DSG-Tools)  
