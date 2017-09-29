@@ -365,7 +365,23 @@ Havendo sucesso a seguinte mensagem aparecerá na tela.
 
 ## Visualizador de Codelist e Valores
 
+< PÁGINA AUSENTE >
+
 ## Ferramenta de Área Mínima
+
+Esta é uma ferramenta voltada para a aquisição vetorial de acordo com a ET-ADGV. Ela permite que o operador defina a escala do produto e defina a área mínima a ser adquirida. Também é possível escolher a forma geométrica que auxiliará o operador (círculo ou quadrado). A ferramenta pode ser acessada pelo seguinte botão ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao_area_minima.png) a imagem presente na barra de ferramentas do DSGTools.
+
+Ao clicar no botão será possível ver o seguintes botões:
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao50.png)
+
+Ao se definir os parâmetros e clicando-se em ![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/botao_area_minima.png) é possível ver a forma selecionada sendo desenhada sobre a área de desenho do QGIS. Qualquer feição completamente dentro da forma deve ser adquirida como ponto, caso contrário, deve ser adquirida como área. Na figura é possivel ver um exemplo de parâmetros. 
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao51.png)
+
+Na figura vemos um exemplo de uso ao se medir se a construção em questão deve ser adquirida como área ou ponto.
+
+![](https://github.com/jpesperidiao/PFC16/blob/master/imagens/6-ferramenta_de_producao/producao52.png)
 
 ## Ferramenta de Inspeção de Feições
 
