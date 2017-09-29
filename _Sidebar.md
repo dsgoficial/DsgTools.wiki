@@ -28,4 +28,4 @@
    [7.8-Ferramenta de Inspeção de Feições](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#ferramenta-de-inspe%C3%A7%C3%A3o-de-fei%C3%A7%C3%B5es)  
    [7.9-Ferramenta de Gerência de Estilo](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#ferramenta-de-ger%C3%AAncia-de-estilo)  
 ### [7.10-Ferramentas Militares do DSG Tools](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-Militares-do-DSG-Tools)  
-### [7.11-Ferramentas para Imagens]()(https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-para-Imagens)  
+### [7.11-Ferramentas para Imagens](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-para-Imagens)  
