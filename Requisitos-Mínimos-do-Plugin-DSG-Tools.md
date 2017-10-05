@@ -1,6 +1,6 @@
 São necessários ao funcionamento adequado do plugin os seguintes programas:
 
-- [ <img src="https://github.com/jpesperidiao/PFC16/blob/master/imagens/12-requisitos/qgis.png" width="32"> QGIS (2.14.1 ou superior) ](http://plugins.qgis.org/plugins/MultipleLayerSelection/)
+- [ <img src="https://github.com/jpesperidiao/PFC16/blob/master/imagens/12-requisitos/qgis.png" width="32"> QGIS (2.14.1 ou superior) ](http://www.qgis.org/en/site/)
 - [ <img src="https://github.com/jpesperidiao/PFC16/blob/master/imagens/12-requisitos/postgresql.png" width="32"> PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
 - [ <img src="https://github.com/jpesperidiao/PFC16/blob/master/imagens/12-requisitos/postgis.png" width="32"> PostGIS (2.0 ou superior) ](http://postgis.net/)
 - [ <img src="https://github.com/jpesperidiao/PFC16/blob/master/imagens/12-requisitos/spatialite.png" width="32"> SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
