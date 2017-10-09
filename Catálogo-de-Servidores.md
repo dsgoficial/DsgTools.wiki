@@ -1,6 +1,6 @@
 Abaixo podem ser acessadas as informações acerca das ferramentas de servidores existentes no DsgTools
 
-![Cat. Servidores](https://github.com/lcoandrade/DsgTools.wiki/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
+![Cat. Servidores](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
 
 
 ## Configurar Servidor
@@ -15,27 +15,27 @@ Ferramentas DSG – Catálogo de Servidores – Visualizar Servidor
 
 A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar uma nova conexão ( `Adiciona` ), remover ( `Remover` ), editar ( `Edita` ) e testar ( `Testa` )
 
-![2 Cat. Serv.](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png)
+![2 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png)
 
 A janela a seguir é aberta quando se clica em `Adiciona` ou `Edita` . Deve-se preencher um nome para a identificação do servidor (a critério do usuário), o endereço do servidor (endereço IP ou localhost em caso de servido local), a porta de acesso, além de usuário e senha de acesso.
 
-![3 Cat. Serv.](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
+![3 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
 
 Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em Testa.
 
-![4 Cat. Serv.](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
+![4 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
 
 ## Gerenciar DBs de Servidor
 
 Um administrador de bancos de dados pode desejar gerenciar bancos de dados criados ou não pelo DsgTools. A figura 5 mostra o estado inicial da ferramenta.
 
-![5 Cat. Serv.](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
+![5 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
 
 O primeiro passo para iniciar o gerenciamento é selecionar um servidor. Após isso deve-se selecionar os bancos que serão gerenciados, múltiplos bancos podem ser selecionados (Para facilitar este manual, apenas um banco será usado).
 
 Após selecionar um servidor deve ser selecionado uma versão de banco de dados. O DSTools permite trabalhar com bancos ET-EDGV 2.1.3, ET-EDGV Fter 2ª Edição e bancos não ET-EDGV. A partir da versão 3.0 o DSGTools permite acesso a qualquer banco PostGIS, tornando o DSGTools uma ferramenta genérica no que diz respeito a bancos PostGIS. A figura mostra o caso da seleção de bancos EDGV 2.1.3.
 
-![Seleção de bancos EDGV 2.1.3](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/6-catalogo_de_servidores.png)
+![Seleção de bancos EDGV 2.1.3](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/6-catalogo_de_servidores.png)
 
 Os botões em destaque no meio do diálogo acima permitem respectivamente, gerenciar tudo, gerenciar somente os bancos selecionados, remover somente os selecionados da gestão, remover todos os bancos da gestão.
 
@@ -45,7 +45,7 @@ Após a seleção é possível acessar abas com funcionalidades específicas, ca
 
 A figura 7 mostra o que se obtem ao se entrar nesta aba.
 
-![Administração de banco de dados](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/7-catalogo_de_servidores.png)
+![Administração de banco de dados](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/7-catalogo_de_servidores.png)
 
 Nela é possível:
 + Apagar os bancos selecionados
@@ -56,7 +56,7 @@ Nela é possível:
 
 A figura 8 mostra o que se obtem ao se clicar nesta aba.
 
-![Gerenciamento de estilos](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/8-catalogo_de_servidores.png)
+![Gerenciamento de estilos](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/8-catalogo_de_servidores.png)
 
 Nesta aba é possível Importar estilos para o banco selecionado e Deletar estilos do banco selecionado.
 
@@ -64,7 +64,7 @@ Nesta aba é possível Importar estilos para o banco selecionado e Deletar estil
 
 O sistema de gerenciamento de permissões do DSGTools evoluiu na versão 3.0, ficando mais amigável ao usuário. Vejamos as diferenças implementadas. A figura 9 mostra a situação inicial da aba de permissões.
 
-![Gerenciamento de permissões](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/9-catalogo_de_servidores.png)
+![Gerenciamento de permissões](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/9-catalogo_de_servidores.png)
 
 
 Nos itens seguintes serão abordadas cada uma das ferramentas desta aba.
@@ -73,16 +73,16 @@ Nos itens seguintes serão abordadas cada uma das ferramentas desta aba.
 
 No botão gerenciar usuários é possível criar, remover e mudar senha de usuários no PostgreSQL. Ao se clicar no botão se obtém o diálogo mostrado na figura 10.
 
-![Gerenciando usuários](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/10-catalogo_de_servidores.png)
+![Gerenciando usuários](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/10-catalogo_de_servidores.png)
 
 Ao se clicar em Criar Usuário se obtém o seguinte:
 
-![11 Cat. Serv.](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/11-catalogo_de_servidores.png)
+![11 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/11-catalogo_de_servidores.png)
 
 A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em Criar Usuário.
 Ao se clicar em Alterar Senha se obtém o seguinte:
 
-![Alterarando Senha de Usuários](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/12-catalogo_de_servidores.png)
+![Alterarando Senha de Usuários](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/12-catalogo_de_servidores.png)
 
 Basta entrar com a senha nova e repetir a mesma para garantir que os dados foram entrados corretamente e clicar em Alterar Senha.
 
@@ -92,77 +92,77 @@ Finalizando, para se remover usuários basta selecionar pelo menos um e clicar e
 
 Ao se clicar em Gerenciar Perfis se obtém o seguinte:
 
-![Editando permissões](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/13-catalogo_de_servidores.png)
+![Editando permissões](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/13-catalogo_de_servidores.png)
 
 Neste diálogo é possível criar e apagar modelos de permissões e salvar mudanças ou reverter tudo ao estado original. Para se criar um perfil deve-se clicar em Criar Perfil e posteriormente deve-se selecionar o banco que será usado como base para a criação do modelo de permissões. Preencha o campo Nome da Propriedade com o nome desejado para o modelo de permissões. No exemplo abaixo é mostrado a criação de um modelo de permissões para hidrografia.
 
-![Modelo de permissão para hidrografia](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/14-catalogo_de_servidores.png)
+![Modelo de permissão para hidrografia](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/14-catalogo_de_servidores.png)
 
 Ao se confirmar a escolha é possível ver a seguinte figura onde é possível definir que partes do banco terão permissões de leitura e/ou escrita. No caso em questão se deseja que seja possível ler tudo e somente escrever na categoria hidrografia. A figura 14 mostra o resultado esperado.
 
-![Permissões de leitura total e escrita em hidrografia](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/15-catalogo_de_servidores.png)
+![Permissões de leitura total e escrita em hidrografia](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/15-catalogo_de_servidores.png)
 
 Após terminar de editar o modelo basta clicar em Salvar mudanças no perfil para terminar a edição. Agora a permissão está disponível para ser aplicada aos usuários do banco, isso pode ser visto na figura 15.
 
-![Modelo de permissão disponível](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/16-catalogo_de_servidores.png)
+![Modelo de permissão disponível](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/16-catalogo_de_servidores.png)
 
 Para seguir, resta aplicar o modelo de permissões criado a algum usuário, para tanto deve se clicar com o botão direito do mouse no modelo criado para ter acesso ao seguinte menu.
 
-![Gerenciando permissões de usuário](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/17-catalogo_de_servidores.png)
+![Gerenciando permissões de usuário](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/17-catalogo_de_servidores.png)
 
 Ao se clicar no menu mostrado se obtém o seguinte:
 
-![Gerenciando permissões de usuário](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/18-catalogo_de_servidores.png)
+![Gerenciando permissões de usuário](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/18-catalogo_de_servidores.png)
 
 Os botões centrais funcionam conforme já mencionado anteriormente. Basta selecionar os usuários aos quais se deseja atribuir o modelo de permissão selecionado e clicar em Aplicar Mudanças para concluir, como se pode ver na figura abaixo. Neste diálogo é possível atribuir e desatribuir usuários de maneira unificada.
 
-![Atribuindo permissões](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/19-catalogo_de_servidores.png)
+![Atribuindo permissões](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/19-catalogo_de_servidores.png)
 
 Agora é possível ver na figura 19 que o usuário user_a possui a permissão para ler todo o banco real1, porém só possui permissão para escrever nas classes da categoria de hidrografia.
 
-![Permissão atribuida](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/20-catalogo_de_servidores.png)
+![Permissão atribuida](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/20-catalogo_de_servidores.png)
 
 Na janela da figura 17 é possível gerenciar permissões de usuários de maneira unificada, porém caso se deseje revogar permissões de um usuário específico é possível clicar com o botão direito nele e clicar Revogar usuário como se pode ver na figura abaixo.
 
-![Revogando usuário específico](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/21-catalogo_de_servidores.png)
+![Revogando usuário específico](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/21-catalogo_de_servidores.png)
 
 **Importação/Exportação**
 
 Esta aba também permite que modelos de permissões sejam importados e exportados, essas opções são acessadas pelos botões presentes ao lado como se pode ver na figura abaixo.
 
-![Botões de importação/exportação](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/22-catalogo_de_servidores.png)
+![Botões de importação/exportação](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/22-catalogo_de_servidores.png)
 
 ### Cobertura Terrestre
 
 Esta aba permite que sejam criados ajustes de cobertura terrestre que possibilitam a aquisição de feições por meio da abordagem de linha/centróide. A situação inicial desta aba pode ser vista na figura abaixo.
 
-![Ajustes de cobertura terrestre](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/23-catalogo_de_servidores.png)
+![Ajustes de cobertura terrestre](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/23-catalogo_de_servidores.png)
 
 **Criar ajuste**
 
 Os ajustes de cobertura terrestre dependem da seleção de um banco de dados que será utilizado como base conforme visto na figura 13. Supondo que o nome do ajuste em questão tenha sido definido como linha_centroide, se obtém o seguinte:
 
-![Criando ajuste de cobertura terrestre](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/24-catalogo_de_servidores.png)
+![Criando ajuste de cobertura terrestre](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/24-catalogo_de_servidores.png)
 
 Vamos supor que se deseja iniciar um ajuste do zero, para tanto se deve clicar em Cancelar, isso mostrará a seguinte janela:
 
-![Criando o ajuste](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/25-catalogo_de_servidores.png)
+![Criando o ajuste](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/25-catalogo_de_servidores.png)
 
 Agora se inicia o ajuste propriamente dito, para tanto deve se escolher a classe de moldura. Ao se escrever o nome as camadas possíveis são filtradas. Para bancos EDGV basta escrever moldura, selecionar a classe public.aux_moldura_a e clicar em Avançar para ter acesso ao seguinte:
 
-![Classes do tipo área que compõem a cobertura terrestre](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/26-catalogo_de_servidores.png)
+![Classes do tipo área que compõem a cobertura terrestre](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/26-catalogo_de_servidores.png)
 
 As classes que formam a cobertura terrestre devem ser selecionadas nesta janela com o uso dos botões presentes no meio da janela como já visto anteriormente.
 
-![Seleção de classes](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/27-catalogo_de_servidores.png)
+![Seleção de classes](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/27-catalogo_de_servidores.png)
 
 Clicando em Avançar passamos para o próximo passo como se pode ver abaixo.
 
-![Seleção de linhas de cobertura terrestre](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/28-catalogo_de_servidores.png)
+![Seleção de linhas de cobertura terrestre](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/28-catalogo_de_servidores.png)
 
 Da mesma forma, selecione as linhas que fecham a cobertura terrestre e clique em Avançar para ter acesso ao mostrado abaixo.
 
-![Terminando o ajuste de cobertura terrestre](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/29-catalogo_de_servidores.png)
+![Terminando o ajuste de cobertura terrestre](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/29-catalogo_de_servidores.png)
 
 Para finalizar selecione quais delimitadores de fato fecham as áreas da cobertura terrestre clicando nas caixa de seleção mostradas na figura 28. Para finalizar clique em Terminar para voltar.
 
@@ -182,7 +182,7 @@ Permite desinstalar os ajustes já criados nos bancos selecionados.
 
 É possível remover todas os ajustes de cobertura terrestre de um dado banco com por meio do menu que aparece ao se clicar com o botão direito no banco desejado, basta clicar em Uninstall all settings from selected database e confirmar a escolha. Isto pode ser visto na figura abaixo.
 
-![Opções de cobertura terrestre para o banco selecionado](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/30-catalogo_de_servidores.png)
+![Opções de cobertura terrestre para o banco selecionado](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/30-catalogo_de_servidores.png)
 
 Ao se clicar em Manage settings from selected database é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
 
@@ -190,7 +190,7 @@ Ao se clicar em Manage settings from selected database é possível fazer a esco
 
 Para se acessar o menu dos ajustes de cobertura terrestre é necessário clicar com o botão direito no ajuste instalado. O menu pode ser visto na figura a seguir.
 
-![Menu de contexto dos ajustes de cobertura instalados](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/31-catalogo_de_servidores.png)
+![Menu de contexto dos ajustes de cobertura instalados](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/31-catalogo_de_servidores.png)
 
 O menu contém as seguintes opções:
 1. update selected setting: Permite modificar o ajuste de cobertura terrestre;
@@ -206,7 +206,7 @@ Funciona como já explicado em Importação/Exportação.
 
 Esta aba permite que sejam criados ajustes de reclassificação de feições que permitem que feições de uma camada sejam reclassificadas (movidas) para outra camada de acordo com atributos já pré-estabelecidos pelo usuário. Estes ajsutes são muito úteis durante a etapa de reambulação, onde o operador pode, de maneira automatizada, reclassificar feições desconhecidas com apenas um clique de um botão. Para se criar um ajuste deve-se primeiramente clicar em Criar Ajuste e selecionar um banco para ser usado como base. Com o banco base selecionado se tem acesso ao diálogo mostrado abaixo.
 
-![Ajustes de reclassificação](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/32-catalogo_de_servidores.png)
+![Ajustes de reclassificação](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/32-catalogo_de_servidores.png)
 
 A janela de configuração é dividida em partes (figura 31), quais sejam:
 
@@ -221,13 +221,13 @@ A janela de configuração é dividida em partes (figura 31), quais sejam:
 
 Para iniciar uma nova configuração o usuário deve inicialmente selecionar as classes que se quer definir na configuração de reclassificação, para tanto, podemos usar o `Filtro` e buscar, por exemplo, a classe trecho rodoviário para que possamos criar botões para reclassificar rodovias federais (botão com nome BR) e rodovias estaduais (botão com nome RJ). Na figura abaixo vemos o caso da criação do botão BR. Após definir os valores dos atributos, basta ao usuário clicar no botão `Adicionar/Atualizar` logo abaixo dos atributos para chegar ao resultado da figura 32.
 
-![Ajustes para rodovia federal](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/33-catalogo_de_servidores.png)
+![Ajustes para rodovia federal](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/33-catalogo_de_servidores.png)
 
 Seguindo em frente, podemos fazer o mesmo para rodovias estaduais para o Estado do Rio de Janeiro.
 
 Finalizando a criação da configuração de reclassificação basta ao usuário clicar em OK. Agora o ajuste de reclassificação está disponível e pode ser visto clicando-se no botão em destaque na figura abaixo.
 
-![Acessando o ajuste de reclassificação](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/34-catalogo_de_servidores.png)
+![Acessando o ajuste de reclassificação](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/34-catalogo_de_servidores.png)
 
 **Apagar ajuste**
 
@@ -245,7 +245,7 @@ Permite desinstalar os ajustes já criados nos bancos selecionados.
 
 É possível remover todas os ajustes de cobertura terrestre de um dado banco com por meio do menu que aparece ao se clicar com o botão direito no banco desejado, basta clicar em Uninstall all settings from selected database e confirmar a escolha. Isto pode ser visto na figura abaixo.
 
-![Opções de cobertura terrestre para o banco selecionado](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/35-catalogo_de_servidores.png)
+![Opções de cobertura terrestre para o banco selecionado](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/35-catalogo_de_servidores.png)
 
 Ao se clicar em Manage settings from selected database é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
 
@@ -253,7 +253,7 @@ Ao se clicar em Manage settings from selected database é possível fazer a esco
 
 Para se acessar o menu dos ajustes de cobertura terrestre é necessário clicar com o botão direito no ajuste instalado. O menu pode ser visto na figura a seguir.
 
-![Menu de contexto dos ajustes de cobertura instalados](https://github.com/jpesperidiao/PFC16/tree/master/imagens/2-catalogo_de_servidores/36-catalogo_de_servidores.png)
+![Menu de contexto dos ajustes de cobertura instalados](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/36-catalogo_de_servidores.png)
 
 O menu contém as seguintes opções:
 

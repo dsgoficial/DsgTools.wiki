@@ -6,4 +6,4 @@ O plugin permite a visualização de:
 * __Camadas de cobertura__: Estão disponíveis as coberturas terrestres Landsat 7 e RapidEye; e
 * __Índices de Produtos__: Arquivos raster ilustrando as cartas topográficas e vetoriais disponíveis no BDGEx do território brasileiro nas escalas 1:25.000 a 1:250.000.
 
-![acesso ao BDGEx pelo DSG Tools](https://github.com/jpesperidiao/PFC16/blob/master/imagens/5-bdgex/bdgex1.png)
+![acesso ao BDGEx pelo DSG Tools](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/5-bdgex/bdgex1.png)

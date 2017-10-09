@@ -1,0 +1,63 @@
+# -*- coding: utf-8 -*-
+
+import os, sys
+
+markdown_name = sys.argv[1]
+name = markdown_name.split(".")[0]
+latex_name = name + ".tex"
+dir_cover = './cover-template.tex'
+
+os.system("pandoc -f markdown -t latex %s -o %s" % (markdown_name, latex_name))
+
+with open(latex_name, "r") as latex_file:
+        latex_content = latex_file.read()
+
+with open(dir_cover, 'r') as f:
+        cover = f.read()
+
+latex_content = """                
+                \documentclass[a4paper,12pt,parskip=full]{scrartcl}
+                \usepackage{setspace}
+                \usepackage{graphicx}
+                \usepackage{float}
+                \usepackage[utf8]{inputenc}
+                \usepackage{bookmark}
+                \usepackage[export]{adjustbox}
+                \usepackage{hyperref}
+                \hypersetup{
+                        colorlinks,
+                        citecolor=red,
+                        filecolor=green,
+                        linkcolor=black,
+                        urlcolor=blue
+}
+                \doublespacing
+                \\renewcommand{\contentsname}{Conteúdo}
+                \\renewcommand{\\figurename}{Fig.}
+                \\begin{document}
+                %s
+                \\tableofcontents
+                \\newpage
+                %s
+                \end{document}
+                """ % (cover, latex_content)
+
+
+# abaixo, o código serve para limitar o tamanho da imagem na página
+# de modo que evite que fiquem imagens ocupando páginas. As imagens
+# são tornadas estáticas, ou seja, a posição delas não mais varia de
+# acordo com o texto. Um dos replace é pra garantir que as imagens 
+# da capa mantenham os temanhos desejados.
+with open(latex_name, "w") as latex_file: 
+        latex_file.write(latex_content.replace('\includegraphics', \
+        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]').replace(\
+        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/dsg.png}', \
+        r'\includegraphics[width=0.15\textwidth, keepaspectratio]{/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/dsg.png}').replace(\
+        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/brasao.png}', \
+        r'\includegraphics[width=0.17\textwidth, keepaspectratio]{/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/brasao.png}').replace(\
+        r'\begin{figure}[htbp]',
+        r'\begin{figure}[H]'))
+
+os.system("pdflatex %s" % (latex_name))
+
+
