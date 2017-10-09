@@ -1,6 +1,6 @@
 Abaixo podem ser acessadas as informações acerca das ferramentas de servidores existentes no DsgTools
 
-![Cat. Servidores](https://github.com/jpesperidiao/PFC16/blob/master/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
+![Cat. Servidores](https://github.com/lcoandrade/DsgTools.wiki/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
 
 
 ## Configurar Servidor
