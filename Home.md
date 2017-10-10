@@ -1,3 +1,3 @@
 Welcome to the DsgTools wiki!
 
-[Versão em PDF do manual (em desenvolvimento).](https://github.com/jpesperidiao/PFC16/blob/master/teste.pdf)
+[Versão em PDF do manual (em desenvolvimento).](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/scripts_conversao_pdf/DsgTools.pdf)
