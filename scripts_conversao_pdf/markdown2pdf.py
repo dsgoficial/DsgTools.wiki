@@ -6,6 +6,10 @@ markdown_name = sys.argv[1]
 name = markdown_name.split(".")[0]
 latex_name = name + ".tex"
 dir_cover = './cover-template.tex'
+# local base directory for images
+dirImg = '/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/'
+# local base directory for images as is on cover template file
+dirImgCover = '/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/'
 
 os.system("pandoc -f markdown -t latex %s -o %s" % (markdown_name, latex_name))
 
@@ -51,10 +55,10 @@ latex_content = """
 with open(latex_name, "w") as latex_file: 
         latex_file.write(latex_content.replace('\includegraphics', \
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]').replace(\
-        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/dsg.png}', \
-        r'\includegraphics[width=0.15\textwidth, keepaspectratio]{/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/dsg.png}').replace(\
-        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/brasao.png}', \
-        r'\includegraphics[width=0.17\textwidth, keepaspectratio]{/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/brasao.png}').replace(\
+        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImgCover +r'dsg.png}', \
+        r'\includegraphics[width=0.15\textwidth, keepaspectratio]{'+ dirImg +r'dsg.png}').replace(\
+        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImgCover +r'brasao.png}', \
+        r'\includegraphics[width=0.17\textwidth, keepaspectratio]{'+ dirImg +r'brasao.png}').replace(\
         r'\begin{figure}[htbp]',
         r'\begin{figure}[H]'))
 
