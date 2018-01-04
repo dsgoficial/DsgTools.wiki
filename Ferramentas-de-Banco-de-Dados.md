@@ -2,11 +2,9 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 
 O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, além de permitir gerenciamento de usuários dos bancos PostGIS criados.
 
-<img src="https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png" width="640">
+![1-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
 
-```diff
-- Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
-```
+ _Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas._ 
 
 ## Criar SpatiaLite
 
@@ -17,13 +15,11 @@ A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 - definição de um nome do arquivo SQLite( `Nome do Arquivo` ); e
 - seleção da versão da versão da ET-EDGV ( `Versão EDGV` ) que será usada para a criação do banco de dados.
 
-
-<img src="https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png" width="640">
+![2-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png)
 
 ## Criar PostGIS
 
-_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSG Tools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não poderão ser acessadas normalmente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu 
-"Ferramentas de Camadas"._
+_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSG Tools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não poderão ser acessadas normalmente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
 
 A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 
@@ -32,13 +28,13 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 - escolha de um sistema de referência espacial ( `SRS:` ); e
 - seleção da versão da ET-EDGV ( `Versão da EDGV:` ) que será usada para a criação do banco de dados.
 
-<img src="https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png" width="640">
+![3-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
 
 ## Criação de Banco de Dados em Lote
 
 Visando os grandes produtores de geoinformação o DSGTools permite agora a criação de bancos de dados em lote, como se pode ver na figura abaixo, facilitando a criação de bancos para grandes projetos.
 
-<img src="https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/4-ferramentas_de_bd.png" width="640">
+![4-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/4-ferramentas_de_bd.png)
 
 Existem duas opções para criação de bancos em lote, elas são abordadas nos itens a seguir.
 
@@ -46,30 +42,38 @@ Existem duas opções para criação de bancos em lote, elas são abordadas nos 
 
 A criação de bancos com esta opção é feita com a seleção de um arquivo csv com os nomes dos bancos que serão criados, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo e prefixo. A figura abaixo mostra o estado inicial do diálogo.
 
-<img src="https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/5-ferramentas_de_bd.png" width="640">
+![5-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/5-ferramentas_de_bd.png)
 
-O arquivo com os nomes dos bancos deve ser possuir um nome de banco por linha, como no exemplo abaixo:
+O arquivo __.csv__ com os nomes dos bancos deve possuir um nome de banco por linha, como no exemplo abaixo:
 
-2215
+                mi_2215_pcad
 
-2216
+                mi_2216_pcad
 
-2217
+                mi_2217_pcad
 
-.
+                    .
 
-.
+                    .
 
 A figura abaixo mostra um exemplo de seleção de parâmetros para criação de bancos. Vale lembrar que caso os nomes dos bancos sejam MI's (como no exemplo acima) as molduras serão automaticamente criadas para agilizar o processo de criação de áreas de trabalho.
 
-<img src="https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png" width="640">
+![6-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png)
 
 ### Criar bancos de dados baseados em um padrão autoincrementado
 
-A criação de bancos com esta opção é feita com a seleção do número de bancos que se deseja criar, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo, nome base e prefixo. A figura abaixo mostra o estado inicial do diálogo.
+A criação de bancos com esta opção é feita com a seleção do número de bancos que se deseja criar, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo, nome base e prefixo. A incrementação dos bancos será feita inserindo, no nome do banco de dados, o número do banco que está sendo criado. A figura abaixo mostra o estado inicial do diálogo.
 
-<img src="https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/7-ferramentas_de_bd.png" width="640">
+![7-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/7-ferramentas_de_bd.png)
+
+Como resultado do exemplo da figura será criado os seguintes bancos de dados:
+	    
+                    projeto_ram1_2016
+
+                    projeto_ram2_2016
+	    
+                    projeto_ram3_2016
 
 A figura abaixo mostra um exemplo de seleção de parâmetros para a criação dos bancos de dados.
 
-<img src="https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/8-ferramentas_de_bd.png" width="640">
+![8-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/8-ferramentas_de_bd.png)

@@ -13,21 +13,21 @@ Para se iniciar o uso do plugin os servidores de banco de dados devem ser catalo
 
 Ferramentas DSG – Catálogo de Servidores – Visualizar Servidor
 
-A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar uma nova conexão ( `Adiciona` ), remover ( `Remover` ), editar ( `Edita` ) e testar ( `Testa` )
+A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar uma nova conexão ( `Adicionar` ), remover ( `Remover` ), editar ( `Editar` ) e testar ( `Testar` )
 
 ![2 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png)
 
-A janela a seguir é aberta quando se clica em `Adiciona` ou `Edita` . Deve-se preencher um nome para a identificação do servidor (a critério do usuário), o endereço do servidor (endereço IP ou localhost em caso de servido local), a porta de acesso, além de usuário e senha de acesso.
+A janela a seguir é aberta quando se clica em `Adicionar` ou `Editar` . Deve-se preencher um nome para a identificação do servidor (a critério do usuário), o endereço do servidor (endereço IP ou localhost em caso de servido local), a porta de acesso, além de usuário e senha de acesso.
 
 ![3 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
 
-Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em Testa.
+Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em `Testar` .
 
 ![4 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
 
-## Gerenciar DBs de Servidor
+## Gerenciar os Bancos de Dados de Servidor
 
-Um administrador de bancos de dados pode desejar gerenciar bancos de dados criados ou não pelo DsgTools. A figura 5 mostra o estado inicial da ferramenta.
+Um administrador de bancos de dados pode desejar gerenciar bancos de dados criados ou não pelo DsgTools, clicando em `Ferramentas DSG` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
 
 ![5 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
 
@@ -48,9 +48,10 @@ A figura 7 mostra o que se obtem ao se entrar nesta aba.
 ![Administração de banco de dados](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/7-catalogo_de_servidores.png)
 
 Nela é possível:
-+ Apagar os bancos selecionados
-+ Atualizar versão do PostGIS: Esta ferramenta permite que bancos criados com versões antigas do PostGIS (menores que a versão atualmente instalada) sejam atualizados de maneira automática.
-+ Criar Visões com domínios resolvidos: Permite que sejam criadas visões das tabelas dos bancos selecionados com os domínios resolvidos, ou seja, ao invés de se ver os números dos code lists da EDGV é possível ver diretamente o texto dos domínios.
+
+- Apagar os bancos selecionados
+- Atualizar versão do PostGIS: Esta ferramenta permite que bancos criados com versões antigas do PostGIS (menores que a versão atualmente instalada) sejam atualizados de maneira automática.
+- Criar Visões com domínios resolvidos: Permite que sejam criadas visões das tabelas dos bancos selecionados com os domínios resolvidos, ou seja, ao invés de se ver os números dos code lists da EDGV é possível ver diretamente o texto dos domínios.
 
 ### Gerenciamento de estilos
 
@@ -79,8 +80,8 @@ Ao se clicar em Criar Usuário se obtém o seguinte:
 
 ![11 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/11-catalogo_de_servidores.png)
 
-A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em Criar Usuário.
-Ao se clicar em Alterar Senha se obtém o seguinte:
+A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em `Criar Usuário` .
+Ao se clicar em `Alterar Senha` se obtém o seguinte:
 
 ![Alterarando Senha de Usuários](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/12-catalogo_de_servidores.png)
 
@@ -106,7 +107,7 @@ Após terminar de editar o modelo basta clicar em Salvar mudanças no perfil par
 
 ![Modelo de permissão disponível](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/16-catalogo_de_servidores.png)
 
-Para seguir, resta aplicar o modelo de permissões criado a algum usuário, para tanto deve se clicar com o botão direito do mouse no modelo criado para ter acesso ao seguinte menu.
+Para seguir, resta aplicar o modelo de permissões criado a algum usuário, para tanto deve se clicar com o botão direito do mouse no modelo criado para ter acesso a opção `Gerenciar Permissões de Usuários` .
 
 ![Gerenciando permissões de usuário](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/17-catalogo_de_servidores.png)
 
@@ -204,11 +205,11 @@ Funciona como já explicado em Importação/Exportação.
 
 ### Ajustes de Reclassificação
 
-Esta aba permite que sejam criados ajustes de reclassificação de feições que permitem que feições de uma camada sejam reclassificadas (movidas) para outra camada de acordo com atributos já pré-estabelecidos pelo usuário. Estes ajsutes são muito úteis durante a etapa de reambulação, onde o operador pode, de maneira automatizada, reclassificar feições desconhecidas com apenas um clique de um botão. Para se criar um ajuste deve-se primeiramente clicar em Criar Ajuste e selecionar um banco para ser usado como base. Com o banco base selecionado se tem acesso ao diálogo mostrado abaixo.
+Esta aba permite que sejam criados ajustes de reclassificação de feições que permitem que feições de uma camada sejam reclassificadas (movidas) para outra camada de acordo com atributos já pré-estabelecidos pelo usuário. Estes ajustes são muito úteis durante a etapa de reambulação, onde o operador pode, de maneira automatizada, reclassificar feições desconhecidas com apenas um clique de um botão. Para se criar um ajuste deve-se primeiramente clicar em Criar Ajuste e selecionar um banco para ser usado como base. Com o banco base selecionado se tem acesso ao diálogo mostrado abaixo.
 
 ![Ajustes de reclassificação](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/32-catalogo_de_servidores.png)
 
-A janela de configuração é dividida em partes (figura 31), quais sejam:
+A janela de configuração é dividida em partes (figura 32), quais sejam:
 
 1. **Carregar arquivo**: Carrega um arquivo de configuração de reclassificação já existente
 2. **Filtro**: Utilização de um filtro para rápida localização de uma feição na EDGV
@@ -219,7 +220,7 @@ A janela de configuração é dividida em partes (figura 31), quais sejam:
 7. **Tamanho do botão**: Seleciona o tamanho do botão que aparecerá na próxima janela, visa identificar melhor cada botão.
 8. **Criar botões agrupados por categoria**: Permite que o usuário crie os botões agrupados por categorias para melhorar a organização dos mesmos.
 
-Para iniciar uma nova configuração o usuário deve inicialmente selecionar as classes que se quer definir na configuração de reclassificação, para tanto, podemos usar o `Filtro` e buscar, por exemplo, a classe trecho rodoviário para que possamos criar botões para reclassificar rodovias federais (botão com nome BR) e rodovias estaduais (botão com nome RJ). Na figura abaixo vemos o caso da criação do botão BR. Após definir os valores dos atributos, basta ao usuário clicar no botão `Adicionar/Atualizar` logo abaixo dos atributos para chegar ao resultado da figura 32.
+Para iniciar uma nova configuração o usuário deve inicialmente selecionar as classes que se quer definir na configuração de reclassificação, para tanto, podemos usar o `Filtro` e buscar, por exemplo, a classe trecho rodoviário para que possamos criar botões para reclassificar rodovias federais (botão com nome BR) e rodovias estaduais (botão com nome RJ). Na figura abaixo vemos o caso da criação do botão BR. Após definir os valores dos atributos, basta ao usuário clicar no botão `Adicionar/Atualizar` logo abaixo dos atributos para chegar ao resultado da figura 33.
 
 ![Ajustes para rodovia federal](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/33-catalogo_de_servidores.png)
 

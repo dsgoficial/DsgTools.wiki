@@ -32,21 +32,21 @@ Para se iniciar o uso do plugin os servidores de banco de dados devem ser catalo
 
 Ferramentas DSG – Catálogo de Servidores – Visualizar Servidor
 
-A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar uma nova conexão ( `Adiciona` ), remover ( `Remover` ), editar ( `Edita` ) e testar ( `Testa` )
+A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar uma nova conexão ( `Adicionar` ), remover ( `Remover` ), editar ( `Editar` ) e testar ( `Testar` )
 
 ![2 Cat. Serv.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png)
 
-A janela a seguir é aberta quando se clica em `Adiciona` ou `Edita` . Deve-se preencher um nome para a identificação do servidor (a critério do usuário), o endereço do servidor (endereço IP ou localhost em caso de servido local), a porta de acesso, além de usuário e senha de acesso.
+A janela a seguir é aberta quando se clica em `Adicionar` ou `Editar` . Deve-se preencher um nome para a identificação do servidor (a critério do usuário), o endereço do servidor (endereço IP ou localhost em caso de servido local), a porta de acesso, além de usuário e senha de acesso.
 
 ![3 Cat. Serv.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
 
-Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em Testa.
+Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em `Testar` .
 
 ![4 Cat. Serv.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
 
-## Gerenciar DBs de Servidor
+## Gerenciar os Bancos de Dados de Servidor
 
-Um administrador de bancos de dados pode desejar gerenciar bancos de dados criados ou não pelo DsgTools. A figura 5 mostra o estado inicial da ferramenta.
+Um administrador de bancos de dados pode desejar gerenciar bancos de dados criados ou não pelo DsgTools, clicando em `Ferramentas DSG` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
 
 ![5 Cat. Serv.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
 
@@ -67,9 +67,10 @@ A figura 7 mostra o que se obtem ao se entrar nesta aba.
 ![Administração de banco de dados](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/7-catalogo_de_servidores.png)
 
 Nela é possível:
-+ Apagar os bancos selecionados
-+ Atualizar versão do PostGIS: Esta ferramenta permite que bancos criados com versões antigas do PostGIS (menores que a versão atualmente instalada) sejam atualizados de maneira automática.
-+ Criar Visões com domínios resolvidos: Permite que sejam criadas visões das tabelas dos bancos selecionados com os domínios resolvidos, ou seja, ao invés de se ver os números dos code lists da EDGV é possível ver diretamente o texto dos domínios.
+
+- Apagar os bancos selecionados
+- Atualizar versão do PostGIS: Esta ferramenta permite que bancos criados com versões antigas do PostGIS (menores que a versão atualmente instalada) sejam atualizados de maneira automática.
+- Criar Visões com domínios resolvidos: Permite que sejam criadas visões das tabelas dos bancos selecionados com os domínios resolvidos, ou seja, ao invés de se ver os números dos code lists da EDGV é possível ver diretamente o texto dos domínios.
 
 ### Gerenciamento de estilos
 
@@ -98,8 +99,8 @@ Ao se clicar em Criar Usuário se obtém o seguinte:
 
 ![11 Cat. Serv.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/11-catalogo_de_servidores.png)
 
-A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em Criar Usuário.
-Ao se clicar em Alterar Senha se obtém o seguinte:
+A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em `Criar Usuário` .
+Ao se clicar em `Alterar Senha` se obtém o seguinte:
 
 ![Alterarando Senha de Usuários](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/12-catalogo_de_servidores.png)
 
@@ -125,7 +126,7 @@ Após terminar de editar o modelo basta clicar em Salvar mudanças no perfil par
 
 ![Modelo de permissão disponível](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/16-catalogo_de_servidores.png)
 
-Para seguir, resta aplicar o modelo de permissões criado a algum usuário, para tanto deve se clicar com o botão direito do mouse no modelo criado para ter acesso ao seguinte menu.
+Para seguir, resta aplicar o modelo de permissões criado a algum usuário, para tanto deve se clicar com o botão direito do mouse no modelo criado para ter acesso a opção `Gerenciar Permissões de Usuários` .
 
 ![Gerenciando permissões de usuário](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/17-catalogo_de_servidores.png)
 
@@ -223,11 +224,11 @@ Funciona como já explicado em Importação/Exportação.
 
 ### Ajustes de Reclassificação
 
-Esta aba permite que sejam criados ajustes de reclassificação de feições que permitem que feições de uma camada sejam reclassificadas (movidas) para outra camada de acordo com atributos já pré-estabelecidos pelo usuário. Estes ajsutes são muito úteis durante a etapa de reambulação, onde o operador pode, de maneira automatizada, reclassificar feições desconhecidas com apenas um clique de um botão. Para se criar um ajuste deve-se primeiramente clicar em Criar Ajuste e selecionar um banco para ser usado como base. Com o banco base selecionado se tem acesso ao diálogo mostrado abaixo.
+Esta aba permite que sejam criados ajustes de reclassificação de feições que permitem que feições de uma camada sejam reclassificadas (movidas) para outra camada de acordo com atributos já pré-estabelecidos pelo usuário. Estes ajustes são muito úteis durante a etapa de reambulação, onde o operador pode, de maneira automatizada, reclassificar feições desconhecidas com apenas um clique de um botão. Para se criar um ajuste deve-se primeiramente clicar em Criar Ajuste e selecionar um banco para ser usado como base. Com o banco base selecionado se tem acesso ao diálogo mostrado abaixo.
 
 ![Ajustes de reclassificação](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/32-catalogo_de_servidores.png)
 
-A janela de configuração é dividida em partes (figura 31), quais sejam:
+A janela de configuração é dividida em partes (figura 32), quais sejam:
 
 1. **Carregar arquivo**: Carrega um arquivo de configuração de reclassificação já existente
 2. **Filtro**: Utilização de um filtro para rápida localização de uma feição na EDGV
@@ -238,7 +239,7 @@ A janela de configuração é dividida em partes (figura 31), quais sejam:
 7. **Tamanho do botão**: Seleciona o tamanho do botão que aparecerá na próxima janela, visa identificar melhor cada botão.
 8. **Criar botões agrupados por categoria**: Permite que o usuário crie os botões agrupados por categorias para melhorar a organização dos mesmos.
 
-Para iniciar uma nova configuração o usuário deve inicialmente selecionar as classes que se quer definir na configuração de reclassificação, para tanto, podemos usar o `Filtro` e buscar, por exemplo, a classe trecho rodoviário para que possamos criar botões para reclassificar rodovias federais (botão com nome BR) e rodovias estaduais (botão com nome RJ). Na figura abaixo vemos o caso da criação do botão BR. Após definir os valores dos atributos, basta ao usuário clicar no botão `Adicionar/Atualizar` logo abaixo dos atributos para chegar ao resultado da figura 32.
+Para iniciar uma nova configuração o usuário deve inicialmente selecionar as classes que se quer definir na configuração de reclassificação, para tanto, podemos usar o `Filtro` e buscar, por exemplo, a classe trecho rodoviário para que possamos criar botões para reclassificar rodovias federais (botão com nome BR) e rodovias estaduais (botão com nome RJ). Na figura abaixo vemos o caso da criação do botão BR. Após definir os valores dos atributos, basta ao usuário clicar no botão `Adicionar/Atualizar` logo abaixo dos atributos para chegar ao resultado da figura 33.
 
 ![Ajustes para rodovia federal](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/33-catalogo_de_servidores.png)
 
@@ -292,11 +293,9 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 
 O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, além de permitir gerenciamento de usuários dos bancos PostGIS criados.
 
-<img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png" width="640">
+![1-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
 
-```diff
-- Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
-```
+ _Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas._ 
 
 ## Criar SpatiaLite
 
@@ -307,13 +306,11 @@ A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 - definição de um nome do arquivo SQLite( `Nome do Arquivo` ); e
 - seleção da versão da versão da ET-EDGV ( `Versão EDGV` ) que será usada para a criação do banco de dados.
 
-
-<img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png" width="640">
+![2-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png)
 
 ## Criar PostGIS
 
-_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSG Tools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não poderão ser acessadas normalmente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu 
-"Ferramentas de Camadas"._
+_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSG Tools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não poderão ser acessadas normalmente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
 
 A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 
@@ -322,13 +319,13 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 - escolha de um sistema de referência espacial ( `SRS:` ); e
 - seleção da versão da ET-EDGV ( `Versão da EDGV:` ) que será usada para a criação do banco de dados.
 
-<img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png" width="640">
+![3-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
 
 ## Criação de Banco de Dados em Lote
 
 Visando os grandes produtores de geoinformação o DSGTools permite agora a criação de bancos de dados em lote, como se pode ver na figura abaixo, facilitando a criação de bancos para grandes projetos.
 
-<img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/4-ferramentas_de_bd.png" width="640">
+![4-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/4-ferramentas_de_bd.png)
 
 Existem duas opções para criação de bancos em lote, elas são abordadas nos itens a seguir.
 
@@ -336,33 +333,41 @@ Existem duas opções para criação de bancos em lote, elas são abordadas nos 
 
 A criação de bancos com esta opção é feita com a seleção de um arquivo csv com os nomes dos bancos que serão criados, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo e prefixo. A figura abaixo mostra o estado inicial do diálogo.
 
-<img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/5-ferramentas_de_bd.png" width="640">
+![5-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/5-ferramentas_de_bd.png)
 
-O arquivo com os nomes dos bancos deve ser possuir um nome de banco por linha, como no exemplo abaixo:
+O arquivo __.csv__ com os nomes dos bancos deve possuir um nome de banco por linha, como no exemplo abaixo:
 
-2215
+                mi_2215_pcad
 
-2216
+                mi_2216_pcad
 
-2217
+                mi_2217_pcad
 
-.
+                    .
 
-.
+                    .
 
 A figura abaixo mostra um exemplo de seleção de parâmetros para criação de bancos. Vale lembrar que caso os nomes dos bancos sejam MI's (como no exemplo acima) as molduras serão automaticamente criadas para agilizar o processo de criação de áreas de trabalho.
 
-<img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png" width="640">
+![6-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png)
 
 ### Criar bancos de dados baseados em um padrão autoincrementado
 
-A criação de bancos com esta opção é feita com a seleção do número de bancos que se deseja criar, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo, nome base e prefixo. A figura abaixo mostra o estado inicial do diálogo.
+A criação de bancos com esta opção é feita com a seleção do número de bancos que se deseja criar, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo, nome base e prefixo. A incrementação dos bancos será feita inserindo, no nome do banco de dados, o número do banco que está sendo criado. A figura abaixo mostra o estado inicial do diálogo.
 
-<img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/7-ferramentas_de_bd.png" width="640">
+![7-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/7-ferramentas_de_bd.png)
+
+Como resultado do exemplo da figura será criado os seguintes bancos de dados:
+	    
+                    projeto_ram1_2016
+
+                    projeto_ram2_2016
+	    
+                    projeto_ram3_2016
 
 A figura abaixo mostra um exemplo de seleção de parâmetros para a criação dos bancos de dados.
 
-<img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/8-ferramentas_de_bd.png" width="640">
+![8-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/8-ferramentas_de_bd.png)
 
 \pagebreak[1]
 
