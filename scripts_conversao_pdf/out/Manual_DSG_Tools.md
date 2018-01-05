@@ -295,7 +295,7 @@ O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, a
 
 ![1-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
 
- _Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas._ 
+```diff - Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.```
 
 ## Criar SpatiaLite
 

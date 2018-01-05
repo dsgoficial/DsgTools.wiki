@@ -8,7 +8,7 @@ São necessários ao funcionamento adequado do plugin os seguintes programas:
 Para um melhor funcionamento é recomendado o uso do Plugin Multiple Layer Selection. Ele permite a seleção em múltiplas camadas, o que facilita a criação de feições complexas:
 
 
-- [ ```diff + Erro ao mostrar a imagem Multiple Layer Selection (0.3 ou superior) ``` ](http://plugins.qgis.org/plugins/MultipleLayerSelection/)
+- [Erro ao mostrar a imagem Multiple Layer Selection (0.3 ou superior)](http://plugins.qgis.org/plugins/MultipleLayerSelection/)
 
 __Usuários de Linux__
 
