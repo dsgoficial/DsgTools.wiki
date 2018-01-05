@@ -11,15 +11,29 @@ dirImg = '/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imag
 # local base directory for images as is on cover template file
 dirImgCover = '/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/'
 
+
+# deal with markdown ```diff TEXT ``` conversion problems
+with open(markdown_name, 'rb') as f:
+    md = f.readlines()
+with open(markdown_name, 'wb') as f:
+	for line in md:
+		if r'```diff' in line or '``` diff'in line:
+			line = "_"
+			print line
+		if r'```' in line and len(line) == 4:
+			line = "_\n"
+		f.write(line)
+
 os.system("pandoc -f markdown -t latex %s -o %s" % (markdown_name, latex_name))
 
+
 with open(latex_name, "r") as latex_file:
-        latex_content = latex_file.read()
+	latex_content = latex_file.read()
 
 with open(dir_cover, 'r') as f:
-        cover = f.read()
+	cover = f.read()
 
-latex_content = """                
+latex_content = """
                 \documentclass[a4paper,12pt,parskip=full]{scrartcl}
                 \usepackage{setspace}
                 \usepackage{graphicx}
@@ -46,14 +60,13 @@ latex_content = """
                 \end{document}
                 """ % (cover, latex_content)
 
-
 # abaixo, o código serve para limitar o tamanho da imagem na página
 # de modo que evite que fiquem imagens ocupando páginas. As imagens
 # são tornadas estáticas, ou seja, a posição delas não mais varia de
 # acordo com o texto. Um dos replace é pra garantir que as imagens 
 # da capa mantenham os temanhos desejados.
 with open(latex_name, "w") as latex_file: 
-        latex_file.write(latex_content.replace('\includegraphics', \
+	latex_file.write(latex_content.replace('\includegraphics', \
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]').replace(\
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImgCover +r'dsg.png}', \
         r'\includegraphics[width=0.15\textwidth, keepaspectratio]{'+ dirImg +r'dsg.png}').replace(\
@@ -63,5 +76,3 @@ with open(latex_name, "w") as latex_file:
         r'\begin{figure}[H]'))
 
 os.system("pdflatex %s" % (latex_name))
-
-

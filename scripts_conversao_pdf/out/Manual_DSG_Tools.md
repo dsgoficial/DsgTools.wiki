@@ -295,7 +295,8 @@ O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, a
 
 ![1-ferramentas_de_bd.png](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
 
-```diff - Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.```
+_- Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
+_
 
 ## Criar SpatiaLite
 
@@ -722,9 +723,8 @@ O Modo de Aquisição de Feições inicia a ferramenta "Adicionar feição" e su
 
 ## Criar Moldura
 
-``` diff
-- Observação: Em caso de se usar BD Spatialite, em vez de selecionar a conexão, é feita a seleção do arquivo SQLite.
-```
+_- Observação: Em caso de se usar BD Spatialite, em vez de selecionar a conexão, é feita a seleção do arquivo SQLite.
+_
 
 Aqui é possível ver um vídeo mostrando como realizar a criação de molduras. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
@@ -738,9 +738,8 @@ O banco de dados selecionado será utilizado para a criação da moldura. No cas
 
 ## Construir Estruturas Complexas
 
-``` diff
-- Observação: Esta ferramenta não é acessada pela aba "DSG Tools" no QGIS. Caso este menu não esteja aberto, marcar a caixa `Complexo` no menu `Exibir` -> `Painéis`. 
-```
+_- Observação: Esta ferramenta não é acessada pela aba "DSG Tools" no QGIS. Caso este menu não esteja aberto, marcar a caixa `Complexo` no menu `Exibir` -> `Painéis`. 
+_
 
 Aqui é possível ver um vídeo mostrando como realizar a manipulação de feições complexas. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
@@ -928,7 +927,7 @@ São necessários ao funcionamento adequado do plugin os seguintes programas:
 Para um melhor funcionamento é recomendado o uso do Plugin Multiple Layer Selection. Ele permite a seleção em múltiplas camadas, o que facilita a criação de feições complexas:
 
 
-- [ ```diff + Erro ao mostrar a imagem Multiple Layer Selection (0.3 ou superior) ``` ](http://plugins.qgis.org/plugins/MultipleLayerSelection/)
+- [Erro ao mostrar a imagem Multiple Layer Selection (0.3 ou superior)](http://plugins.qgis.org/plugins/MultipleLayerSelection/)
 
 __Usuários de Linux__
 
