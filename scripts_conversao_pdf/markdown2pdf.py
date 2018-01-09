@@ -20,12 +20,22 @@ with open(markdown_name, 'wb') as f:
 		if r'```diff' in line or '``` diff'in line:
 			line = "_"
 			print line
-		if r'```' in line and len(line) == 4:
+		elif r'```' in line and len(line) == 4:
 			line = "_\n"
 		f.write(line)
 
 os.system("pandoc -f markdown -t latex %s -o %s" % (markdown_name, latex_name))
 
+with open(latex_name, 'rb') as f:
+	latex = f.readlines()
+with open(latex_name, 'wb') as f:
+	for line in latex:
+		if "<img src" in line:
+			imgPath = line.split("\"")[1]
+			imgSub = line.split("\"")[4].split(" ]")[0].replace("> ", "")
+			line = r'\includegraphics[width=0.08\textwidth, keepaspectratio]{'+ imgPath + r'}'
+			print line
+		f.write(line)
 
 with open(latex_name, "r") as latex_file:
 	latex_content = latex_file.read()
@@ -72,7 +82,6 @@ with open(latex_name, "w") as latex_file:
         r'\includegraphics[width=0.15\textwidth, keepaspectratio]{'+ dirImg +r'dsg.png}').replace(\
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImgCover +r'brasao.png}', \
         r'\includegraphics[width=0.17\textwidth, keepaspectratio]{'+ dirImg +r'brasao.png}').replace(\
-        r'\begin{figure}[htbp]',
-        r'\begin{figure}[H]'))
+        r'\begin{figure}[htbp]', r'\begin{figure}[H]'))
 
 os.system("pdflatex %s" % (latex_name))

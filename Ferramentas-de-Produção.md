@@ -1,4 +1,4 @@
-O DsgTools está construindo um conjunto de ferramentas de produção que possam auxiliar os usuários em suas atividades de produção de geoinformação. Abaixo é possível acessar a primeira ferramenta disponível. A ferramenta de reclassificação de feições.
+Um conjunto de ferramentas de produção está sendo adicionado ao DsgTools, de forma que possam auxiliar os usuários em suas atividades de produção de geoinformação.
 
 ![Ferramentas de Produção no DSG Tools](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/6-ferramenta_de_producao/producao1.png)
 
