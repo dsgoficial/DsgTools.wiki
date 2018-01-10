@@ -22,24 +22,21 @@ with open(markdown_name, 'wb') as f:
 			print line
 		elif r'```' in line and len(line) == 4:
 			line = "_\n"
+		elif "<img src" in line:
+    		# to translate html tag used to resize a couple of images
+			# notice that the images MUST be in the right size as there
+			# is no markdown exclusive solution for image resizing. 
+			imgPath = line.split("\"")[1].replace(".png", "_.png")
+			imgSub = line.split("\"")[4].split(" ]")[0].replace("> ", "")
+			link = line.split("](")[1].split(")")[0]
+			line = "- [ ![]({1}) {0} ]({2})\n".format(imgSub, imgPath, link)
+			print line
 		f.write(line)
 
 os.system("pandoc -f markdown -t latex %s -o %s" % (markdown_name, latex_name))
 
-with open(latex_name, 'rb') as f:
-	latex = f.readlines()
-with open(latex_name, 'wb') as f:
-	for line in latex:
-		if "<img src" in line:
-			imgPath = line.split("\"")[1]
-			imgSub = line.split("\"")[4].split(" ]")[0].replace("> ", "")
-			line = r'\includegraphics[width=0.08\textwidth, keepaspectratio]{'+ imgPath + r'}'
-			print line
-		f.write(line)
-
 with open(latex_name, "r") as latex_file:
 	latex_content = latex_file.read()
-
 with open(dir_cover, 'r') as f:
 	cover = f.read()
 

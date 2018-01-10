@@ -920,10 +920,10 @@ Com os bancos de entrada e saída definidos só resta clicar em  `Converter`  e 
 # Requisitos Mínimos do Plugin DSG Tools
 São necessários ao funcionamento adequado do plugin os seguintes programas:
 
-- [ <img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/qgis.png" width="32"> QGIS (2.14.1 ou superior) ](http://www.qgis.org/en/site/)
-- [ <img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgresql.png" width="32"> PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
-- [ <img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgis.png" width="32"> PostGIS (2.0 ou superior) ](http://postgis.net/)
-- [ <img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/spatialite.png" width="32"> SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
+- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/qgis_.png) QGIS (2.14.1 ou superior) ](http://www.qgis.org/en/site/)
+- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgresql_.png) PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
+- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgis_.png) PostGIS (2.0 ou superior) ](http://postgis.net/)
+- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/spatialite_.png) SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
 
 Para um melhor funcionamento é recomendado o uso do Plugin Multiple Layer Selection. Ele permite a seleção em múltiplas camadas, o que facilita a criação de feições complexas:
 
