@@ -920,15 +920,10 @@ Com os bancos de entrada e saída definidos só resta clicar em  `Converter`  e 
 # Requisitos Mínimos do Plugin DSG Tools
 São necessários ao funcionamento adequado do plugin os seguintes programas:
 
-- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/qgis_.png) QGIS (2.14.1 ou superior) ](http://www.qgis.org/en/site/)
+- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/qgis_.png) QGIS (2.18 ou superior) ](http://www.qgis.org/en/site/)
 - [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgresql_.png) PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
 - [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgis_.png) PostGIS (2.0 ou superior) ](http://postgis.net/)
 - [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/spatialite_.png) SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
-
-Para um melhor funcionamento é recomendado o uso do Plugin Multiple Layer Selection. Ele permite a seleção em múltiplas camadas, o que facilita a criação de feições complexas:
-
-
-- [Erro ao mostrar a imagem Multiple Layer Selection (0.3 ou superior)](http://plugins.qgis.org/plugins/MultipleLayerSelection/)
 
 __Usuários de Linux__
 
@@ -936,6 +931,6 @@ __Usuários de Linux__
 
 - `sudo apt-get install python-qt4-sql`
 - `sudo apt-get install libqt4-sql-psql`
-- `sudo apt-get install libqt4-sql-sqlite` 
+- `sudo apt-get install libqt4-sql-sqlite`
 
 \pagebreak[1]
