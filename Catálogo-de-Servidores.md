@@ -3,7 +3,7 @@ Abaixo podem ser acessadas as informações acerca das ferramentas de servidores
 ![Cat. Servidores](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
 
 
-## Configurar Servidor
+## Configurar Servidores
 
 Aqui é possível ver um vídeo mostrando como realizar a configuração de servidores. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
@@ -25,7 +25,7 @@ Quando configurado, o servidor aparecerá na lista de servidores conforme a imag
 
 ![4 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
 
-## Gerenciar os Bancos de Dados de Servidor
+## Gerenciar bancos de dados de um servidor
 
 Um administrador de bancos de dados pode desejar gerenciar bancos de dados criados ou não pelo DsgTools, clicando em `Ferramentas DSG` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
 
@@ -50,7 +50,7 @@ A figura 7 mostra o que se obtem ao se entrar nesta aba.
 Nela é possível:
 
 - Apagar os bancos selecionados
-- Atualizar versão do PostGIS: Esta ferramenta permite que bancos criados com versões antigas do PostGIS (menores que a versão atualmente instalada) sejam atualizados de maneira automática.
+- Atualizar versão do PostGIS: Esta ferramenta permite que bancos criados com versões antigas do PostGIS (mais antigas que a versão atualmente instalada) sejam atualizados de maneira automática.
 - Criar Visões com domínios resolvidos: Permite que sejam criadas visões das tabelas dos bancos selecionados com os domínios resolvidos, ou seja, ao invés de se ver os números dos code lists da EDGV é possível ver diretamente o texto dos domínios.
 
 ### Gerenciamento de estilos

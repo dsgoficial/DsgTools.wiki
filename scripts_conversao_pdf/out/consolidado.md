@@ -23,7 +23,7 @@ Abaixo podem ser acessadas as informações acerca das ferramentas de servidores
 ![Cat. Servidores](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
 
 
-## Configurar Servidor
+## Configurar Servidores
 
 Aqui é possível ver um vídeo mostrando como realizar a configuração de servidores. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
@@ -45,7 +45,7 @@ Quando configurado, o servidor aparecerá na lista de servidores conforme a imag
 
 ![4 Cat. Serv.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
 
-## Gerenciar os Bancos de Dados de Servidor
+## Gerenciar bancos de dados de um servidor
 
 Um administrador de bancos de dados pode desejar gerenciar bancos de dados criados ou não pelo DsgTools, clicando em `Ferramentas DSG` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
 
@@ -70,7 +70,7 @@ A figura 7 mostra o que se obtem ao se entrar nesta aba.
 Nela é possível:
 
 - Apagar os bancos selecionados
-- Atualizar versão do PostGIS: Esta ferramenta permite que bancos criados com versões antigas do PostGIS (menores que a versão atualmente instalada) sejam atualizados de maneira automática.
+- Atualizar versão do PostGIS: Esta ferramenta permite que bancos criados com versões antigas do PostGIS (mais antigas que a versão atualmente instalada) sejam atualizados de maneira automática.
 - Criar Visões com domínios resolvidos: Permite que sejam criadas visões das tabelas dos bancos selecionados com os domínios resolvidos, ou seja, ao invés de se ver os números dos code lists da EDGV é possível ver diretamente o texto dos domínios.
 
 ### Gerenciamento de estilos
@@ -299,18 +299,6 @@ O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, a
 ```diff 
 - Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
 ```
-
-## Criar SpatiaLite
-
-A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
-
-- uma pasta de destino para o arquivo SQLite ( `Selecionar Pasta` );
-- um sistema de referência espacial ( `Sistema de Coordenadas` );
-- definição de um nome do arquivo SQLite( `Nome do Arquivo` ); e
-- seleção da versão da versão da ET-EDGV ( `Versão EDGV` ) que será usada para a criação do banco de dados.
-
-![2-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png)
-
 ## Criar PostGIS
 
 _Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSG Tools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não poderão ser acessadas normalmente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
@@ -323,6 +311,17 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 - seleção da versão da ET-EDGV ( `Versão da EDGV:` ) que será usada para a criação do banco de dados.
 
 ![3-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
+
+## Criar SpatiaLite
+
+A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
+
+- uma pasta de destino para o arquivo SQLite ( `Selecionar Pasta` );
+- um sistema de referência espacial ( `Sistema de Coordenadas` );
+- definição de um nome do arquivo SQLite( `Nome do Arquivo` ); e
+- seleção da versão da versão da ET-EDGV ( `Versão EDGV` ) que será usada para a criação do banco de dados.
+
+![2-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png)
 
 ## Criação de Banco de Dados em Lote
 
@@ -674,9 +673,9 @@ Para visitar a flag para inspeção do operador basta que seja clicado o botão 
 
 ### Histórico de Validação
 
-O histórico permite ao operador verificar todas as execuções de processos de validação informando nome do processo, o log do processo, o estado do processo ao término da execução e a data/hora do processo. O histórico é acessado pelo botão "Abrir Histórico" presenta na aba "Processos". A figura 83 mostra um exemplo de histórico.
+O histórico permite ao operador verificar todas as execuções de processos de validação informando nome do processo, o log do processo, o estado do processo ao término da execução e a data/hora do processo. O histórico é acessado pelo botão ```Abrir Histórico``` presenta na aba ```Processos``` . A figura 88 mostra um exemplo de histórico.
 
-![](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/6-ferramenta_de_producao/producao33.png)
+![exemplo de janela de histórico de processos.](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/6-ferramenta_de_producao/producao33.png)
 
 ## Ferramenta de (Re)Classificação de Feições
 

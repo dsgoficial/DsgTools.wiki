@@ -7,18 +7,6 @@ O plugin permite que sejam criados bancos de dados em PostGIS e em Spatialite, a
 ```diff 
 - Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
 ```
-
-## Criar SpatiaLite
-
-A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
-
-- uma pasta de destino para o arquivo SQLite ( `Selecionar Pasta` );
-- um sistema de referência espacial ( `Sistema de Coordenadas` );
-- definição de um nome do arquivo SQLite( `Nome do Arquivo` ); e
-- seleção da versão da versão da ET-EDGV ( `Versão EDGV` ) que será usada para a criação do banco de dados.
-
-![2-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png)
-
 ## Criar PostGIS
 
 _Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSG Tools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não poderão ser acessadas normalmente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
@@ -31,6 +19,17 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 - seleção da versão da ET-EDGV ( `Versão da EDGV:` ) que será usada para a criação do banco de dados.
 
 ![3-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
+
+## Criar SpatiaLite
+
+A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
+
+- uma pasta de destino para o arquivo SQLite ( `Selecionar Pasta` );
+- um sistema de referência espacial ( `Sistema de Coordenadas` );
+- definição de um nome do arquivo SQLite( `Nome do Arquivo` ); e
+- seleção da versão da versão da ET-EDGV ( `Versão EDGV` ) que será usada para a criação do banco de dados.
+
+![2-ferramentas_de_bd.png](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png)
 
 ## Criação de Banco de Dados em Lote
 
