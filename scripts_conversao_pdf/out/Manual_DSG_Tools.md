@@ -674,7 +674,7 @@ Para visitar a flag para inspeção do operador basta que seja clicado o botão 
 
 O histórico permite ao operador verificar todas as execuções de processos de validação informando nome do processo, o log do processo, o estado do processo ao término da execução e a data/hora do processo. O histórico é acessado pelo botão ```Abrir Histórico``` presenta na aba ```Processos``` . A figura 88 mostra um exemplo de histórico.
 
-![exemplo de janela de histórico de processos.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao33.png)
+![exemplo de histórico de processos.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao33.png)
 
 ## Ferramenta de (Re)Classificação de Feições
 
@@ -792,47 +792,53 @@ Havendo sucesso a seguinte mensagem aparecerá na tela.
 
 ## Visualizador de Codelist e Valores
 
-< PÁGINA AUSENTE >
+< TEXTO AUSENTE >
 
-## Ferramenta de Área Mínima
+## DSGTools: Ferramenta de aquisição com ângulos retos
+
+< TEXTO AUSENTE >
+
+## DSGTools: Ferramenta de aquisição de círculos
+
+< TEXTO AUSENTE >
+
+## DSGTools: Ferramenta de inspeção de feições
+
+Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é simples e apenas necessita que o operador clique no botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DSGTools.
+
+Ao clicar no botão será possível ver o seguintes botões: 
+
+![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao50.png)
+
+Ao se definir os parâmetros e clicando-se em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) ou ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) é possível iterar sobre as feições. Também é possível definir a escala de trabalho e o ID da feição manualmente, assim como iterar somente sobre as feções selecionadas da camada atual.
+
+## DSGTools: Inspecionar anterior
+
+< TEXTO AUSENTE >
+
+## DSGTools: Inspecionar próximo
+
+< TEXTO AUSENTE >
+
+## DSGTools: Ferramenta de Área Mínima
 
 Esta é uma ferramenta voltada para a aquisição vetorial de acordo com a ET-ADGV. Ela permite que o operador defina a escala do produto e defina a área mínima a ser adquirida. Também é possível escolher a forma geométrica que auxiliará o operador (círculo ou quadrado). A ferramenta pode ser acessada pelo seguinte botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_area_minima.png) a imagem presente na barra de ferramentas do DSGTools.
 
 Ao clicar no botão será possível ver o seguintes botões:
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao50.png)
+![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao51.png)
 
 Ao se definir os parâmetros e clicando-se em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_area_minima.png) é possível ver a forma selecionada sendo desenhada sobre a área de desenho do QGIS. Qualquer feição completamente dentro da forma deve ser adquirida como ponto, caso contrário, deve ser adquirida como área. Na figura é possivel ver um exemplo de parâmetros. 
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao51.png)
+![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao52.png)
 
 Na figura vemos um exemplo de uso ao se medir se a construção em questão deve ser adquirida como área ou ponto.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao52.png)
-
-## Ferramenta de Inspeção de Feições
-
- Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é simples e apenas necessita que o operador clique no botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DSGTools.
-
-Ao clicar no botão será possível ver o seguintes botões: 
-
 ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao53.png)
 
-Ao se definir os parâmetros e clicando-se em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) ou ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) é possível iterar sobre as feições. Também é possível definir a escala de trabalho e o ID da feição manualmente, assim como iterar somente sobre as feções selecionadas da camada atual. 
+## DSGTools: Desenhar forma
 
-## Ferramenta de Gerência de Estilo
-
- Esta ferramenta é útil para alterar os estilos que estão em uso em um dado banco de dados. Funciona de maneira simples e pode ser inicialmente acessada por meio do botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_gerencia_estilo.png) . Ao clicar no botão será possível ver o seguinte:
-
-Ao clicar no botão será possível ver o seguintes botões:
-
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao54.png)
-
-Inicialmente o usuário deve selecionar o banco de dados no qual deseja gerenciar estilos por meio do botão Selecione o Banco de Dados. Caso seja necessário, é possível atualizar a lista de bancos por meio do botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_gerencia_estilo2.png). Após a seleção do banco estar concluída resta selecionar o estilo desejado ao se clicar no botão Selecionar estilo. Isto pode ser visto na figura seguinte.
-
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao55.png)
-
-Posteriormente, para finalizar, basta clicar em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_gerencia_estilo3.png) para atualizar a renderização dos novos estilos no QGIS. 
+< TEXTO AUSENTE >
 
 \pagebreak[1]
 
