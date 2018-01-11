@@ -7,12 +7,12 @@ Para converter o usuário precisa definir como será feita a conversão dos dado
 
 Para iniciar uma conversão o usuário deve escolher entre um dos dois tipos disponíveis, postgis2spatialite ou spatialite2postgis, como se pode ver na figura abaixo.
 
-![](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/11-conv_bd/converter1.png)
+![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter1.png)
 
 Com a escolha feita, deve se escolher o banco de entrada e o banco de saída. Deve se lembrar que  `os bancos devem estar previamente criados` .
 
-![](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/11-conv_bd/converter2.png)
+![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter2.png)
 
 Com os bancos de entrada e saída definidos só resta clicar em  `Converter`  e esperar o processamento. Dependendo do tamanho o banco o processo pode levar diversos minutos. Após a conversão aparecerá um resumo das atividades executadas para o usuário verificar se tudo foi convertido corretamente.
 
-![](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/11-conv_bd/converter3.png)
+![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter3.png)

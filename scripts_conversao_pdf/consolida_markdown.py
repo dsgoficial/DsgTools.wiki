@@ -30,6 +30,13 @@ with open('./out/consolidado.md', 'wb') as out:
         out.write('\n# %s\n' % dict_capt[i].split('.')[0].replace('-', ' '))
         print 'Juntando arquivo', dict_capt[i].split('.')[0].replace('-', ' ')
         with open(dir_md + dict_capt[i], 'rb') as f:
-            out.write(f.read())
+            if dict_capt[i] == "Home.md":
+                line = """Welcome to the DsgTools wiki!"""
+                subs = """Welcome to the DsgTools wiki!\n
+Este é o manual de uso do plugin DSG Tools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico https://github.com/dsgoficial/DsgTools/wiki."""
+                lines = f.read().replace(line, subs)
+                out.write(lines)           
+            else:
+                out.write(f.read())
         out.write('\n\n\\pagebreak[1]\n') # deve-se respeitar as linhas puladas
     print 'Arquivo consolidado gerado na pasta \'out.\''
