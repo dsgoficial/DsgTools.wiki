@@ -243,7 +243,7 @@ Para visitar a flag para inspeção do operador basta que seja clicado o botão 
 
 ### Histórico de Validação
 
-O histórico permite ao operador verificar todas as execuções de processos de validação informando nome do processo, o log do processo, o estado do processo ao término da execução e a data/hora do processo. O histórico é acessado pelo botão ```Abrir Histórico``` presenta na aba ```Processos``` . A figura 88 mostra um exemplo de histórico.
+O histórico permite ao operador verificar todas as execuções de processos de validação informando nome do processo, o log do processo, o estado do processo ao término da execução e a data/hora do processo. O histórico é acessado pelo botão `Abrir Histórico` presenta na aba `Processos` . A figura 88 mostra um exemplo de histórico.
 
 ![exemplo de histórico de processos.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao33.png)
 

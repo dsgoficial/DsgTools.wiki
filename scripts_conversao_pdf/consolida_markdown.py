@@ -27,6 +27,7 @@ dict_capt = {
 
 with open('./out/consolidado.md', 'wb') as out:      
     for i in range(1, len(dict_capt)): # pular a sidebar
+        # estruturar os começos de capítulo de acordo com o nome do arquivo
         out.write('\n# %s\n' % dict_capt[i].split('.')[0].replace('-', ' '))
         print 'Juntando arquivo', dict_capt[i].split('.')[0].replace('-', ' ')
         with open(dir_md + dict_capt[i], 'rb') as f:

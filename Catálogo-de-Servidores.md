@@ -1,4 +1,4 @@
-Abaixo podem ser acessadas as informações acerca das ferramentas de servidores existentes no DsgTools
+Abaixo, tem-se informações acerca das ferramentas de servidores disponibilizadas pelo DsgTools.
 
 ![Cat. Servidores](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
 
@@ -9,35 +9,35 @@ Aqui é possível ver um vídeo mostrando como realizar a configuração de serv
 
 [![Configurar Sevidor 1](http://img.youtube.com/vi/7jUluKrOz44/0.jpg)](http://www.youtube.com/watch?v=7jUluKrOz44)
 
-Para se iniciar o uso do plugin os servidores de banco de dados devem ser catalogados. Esse catálogo é feito no menu:
+Para se iniciar o uso do plugin os servidores de banco de dados devem ser catalogados. Este catálogo é feito no menu:
 
-Ferramentas DSG – Catálogo de Servidores – Visualizar Servidor
+`Ferramentas DSG` > `Catálogo de Servidores` > `Configurar Servidor`
 
-A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar uma nova conexão ( `Adicionar` ), remover ( `Remover` ), editar ( `Editar` ) e testar ( `Testar` )
+A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar ( `Adicionar` ), remover ( `Remover` ), editar ( `Editar` ) e testar ( `Testar` ) uma nova conexão.
 
-![2 Cat. Serv.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png)
+![janela de configuração de bancos de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png)
 
 A janela a seguir é aberta quando se clica em `Adicionar` ou `Editar` . Deve-se preencher um nome para a identificação do servidor (a critério do usuário), o endereço do servidor (endereço IP ou localhost em caso de servido local), a porta de acesso, além de usuário e senha de acesso.
 
-![3 Cat. Serv.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
+![adicionando um servidor.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
 
 Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em `Testar` .
 
-![4 Cat. Serv.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
+![servidor criado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
 
 ## Gerenciar bancos de dados de um servidor
 
-Um administrador de bancos de dados pode desejar gerenciar bancos de dados criados ou não pelo DsgTools, clicando em `Ferramentas DSG` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
+Por meio desta ferramenta, um administrador de bancos de dados pode gerir bancos de dados criados ___ou não___ pelo DsgTools, clicando em `Ferramentas DSG` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
 
-![5 Cat. Serv.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
+![ferramenta de gestão de bancos de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
 
-O primeiro passo para iniciar o gerenciamento é selecionar um servidor. Após isso deve-se selecionar os bancos que serão gerenciados, múltiplos bancos podem ser selecionados (Para facilitar este manual, apenas um banco será usado).
+O primeiro passo para iniciar o gerenciamento é selecionar um servidor. Após isso deve-se selecionar os bancos que serão gerenciados (múltiplos bancos podem ser selecionados simultaneamente).
 
-Após selecionar um servidor deve ser selecionado uma versão de banco de dados. O DSTools permite trabalhar com bancos ET-EDGV 2.1.3, ET-EDGV Fter 2ª Edição e bancos não ET-EDGV. A partir da versão 3.0 o DSGTools permite acesso a qualquer banco PostGIS, tornando o DSGTools uma ferramenta genérica no que diz respeito a bancos PostGIS. A figura mostra o caso da seleção de bancos EDGV 2.1.3.
+Após selecionar um servidor, deve ser escolhida uma versão de banco de dados. O DSTools permite trabalhar com bancos ET-EDGV 2.1.3, ET-EDGV Fter 2ª Edição e bancos não ET-EDGV. Desde a versão 3.0 o DSGTools permite acesso a qualquer banco PostGIS, tornando o DsgTools uma ferramenta genérica no que diz respeito a bancos PostGIS. A figura mostra o caso da seleção de bancos EDGV 2.1.3.
 
-![Seleção de bancos EDGV 2.1.3](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/6-catalogo_de_servidores.png)
+![Seleção de bancos EDGV 2.1.3.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/6-catalogo_de_servidores.png)
 
-Os botões em destaque no meio do diálogo acima permitem respectivamente, gerenciar tudo, gerenciar somente os bancos selecionados, remover somente os selecionados da gestão, remover todos os bancos da gestão.
+Os botões em destaque no meio do diálogo acima permitem, respectivamente, gerenciar tudo, gerenciar somente os bancos selecionados, remover somente os selecionados da gestão e remover todos os bancos da gestão.
 
 Após a seleção é possível acessar abas com funcionalidades específicas, cada uma delas será abordada nos itens a seguir.
 
