@@ -1,8 +1,11 @@
 
 # Home
-Welcome to the DsgTools wiki!
+Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico https://github.com/dsgoficial/DsgTools/wiki.
 
-[Versão em PDF do manual (em desenvolvimento).](https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/scripts_conversao_pdf/DsgTools.pdf)
+Abaixo os links para o PDF atualizado e API do plugin.
+
+
+[Versão em PDF do manual (em desenvolvimento).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/DsgTools.pdf)
 
 [API do DSGTools (para desenvolvedores).](https://dsgoficial.github.io/DSGTools-api/)
 
@@ -680,7 +683,7 @@ O histórico permite ao operador verificar todas as execuções de processos de 
 
 ### Criando uma configuração de reclassificação
 
-[Vide Criar Ajuste](https://github.com/lcoandrade/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#ajustes-de-reclassifica%C3%A7%C3%A3o)
+[Vide Criar Ajuste](https://github.com/dsgoficial/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#ajustes-de-reclassifica%C3%A7%C3%A3o)
 
 ### Utilizando um ajuste de reclassificação
 

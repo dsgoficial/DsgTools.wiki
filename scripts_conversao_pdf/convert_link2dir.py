@@ -6,7 +6,7 @@
 
 md_dir = r'./out/consolidado.md'
 md_dir_out = r'./out/Manual_DSG_Tools.md'
-img_dir_git_dsg = r'https://raw.githubusercontent.com/wiki/lcoandrade/DsgTools/imagens/'
+img_dir_git_dsg = r'https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/'
 img_dir_youtube = r'http://img.youtube.com/vi/'
 dirImg = r'/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/' # diretório local de imgs
 

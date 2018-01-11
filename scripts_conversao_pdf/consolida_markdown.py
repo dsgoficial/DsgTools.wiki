@@ -32,8 +32,9 @@ with open('./out/consolidado.md', 'wb') as out:
         with open(dir_md + dict_capt[i], 'rb') as f:
             if dict_capt[i] == "Home.md":
                 line = """Welcome to the DsgTools wiki!"""
-                subs = """Welcome to the DsgTools wiki!\n
-Este é o manual de uso do plugin DSG Tools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico https://github.com/dsgoficial/DsgTools/wiki."""
+                subs = """Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é \
+disponibilizado online por meio do endereço eletrônico https://github.com/dsgoficial/DsgTools/wiki.\n
+Abaixo os links para o PDF atualizado e API do plugin.\n"""
                 lines = f.read().replace(line, subs)
                 out.write(lines)           
             else:
