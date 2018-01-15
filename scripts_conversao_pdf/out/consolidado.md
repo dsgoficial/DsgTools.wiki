@@ -428,7 +428,7 @@ O plugin permite a visualização de:
 # Ferramentas de Produção
 Um conjunto de ferramentas de produção está sendo adicionado ao DsgTools, de forma que possam auxiliar os usuários em suas atividades de produção de geoinformação.
 
-![Ferramentas de Produção no DSG Tools](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao1.png)
+![ferramentas de produção.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao1.png)
 
 ## Realizar Validação de Banco de Dados
 
@@ -436,63 +436,63 @@ As ferramentas de validação atualmente disponíveis são capazes de identifica
 
 ### Visão Geral
 
-O primeiro passo para usar as ferramentas de validação é selecionar o banco de dados EDGV que se deseja validar geometricamente. Isso se faz clicando no botão "Abrir" como se pode ver na figura 55.
+O primeiro passo para usar as ferramentas de validação é selecionar o banco de dados EDGV que se deseja validar geometricamente. Isso se faz clicando no botão "Abrir" como se pode ver na figura seguinte.
 
 ![escolhendo um banco.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao2.png)
 
-Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 20 processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
+Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 23 processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
 
 ### Processos Disponíveis
 
 Todos os processos funcionam em todas as camadas existente no banco de dados selecionado. Existem processos de identificação de erros e processos de correção de erros.
 
-Os processos de identificação apenas levantam flags (erros marcados para posterior análise do operador) enquanto que os processos de correção executam modificações nas camadas, deixando-as em modo edição para posterior análise do operador. Caso tudo esteja conforme o esperado, o operador pode salvar as modificações e prosseguir com a validação.
+Os processos de identificação apenas levantam flags (erros marcados para posterior análise do operador) enquanto que os processos de correção executam modificações nas camadas, deixando-as em modo edição para posterior ratificação (ou não) de correção pelo operador.
 
 A figura seguinte mostra os processos disponíveis e o botão para rodar os processos em destaque.
 
 ![processos disponíveis.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao3.png)
 
-Todos os processos necessitam de parâmetros para serem executados, eles são diferentes de acordo com cada processo a menos da seleção de classes. Os processos podem ser rodados em apenas um conjunto de classes, permitindo ao usuário do DSGTools mais rapidez na correção de problemas específicos de uma dada classe.
+Todos os processos necessitam de parâmetros para serem executados, eles são diferentes de acordo com cada processo, com exceção da seleção de classes. Os processos podem ser rodados em um conjunto de classes, permitindo ao usuário do DsgTools mais rapidez na correção de problemas específicos de uma dada classe.
 
-__Colar camada em camada__
+#### __Colar camada em camada__
 
 Este processo atrai uma camada para outra camada, ou seja, funciona entre camadas. Este processo é util para garantir a resolução de problemas de sobreposição e vazios (gaps) entre as camadas selecionadas. O processo necessita que uma classe seja determinada como referência, desta forma todas as feições da outra classe serão atraídas para a referência. A figura abaixo mostra problemas de vazio entre camadas.
 
-![problemas de gap e sobreposição](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao4.png)
+![problemas de gap e sobreposição.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao4.png)
 
 Para resolver este problema o processo será rodado com os parâmetros presentes na figura abaixo.
 
-![parâmetros do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao5.png)
+![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao5.png)
 
 O resultado pode ser visto na figura abaixo.
 
-![problema resolvido](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao6.png)
+![problema resolvido.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao6.png)
 
 __Colar geometrias__
 
 Processo que usa o GRASS de forma semelhante ao "Limpar geometrias", porém ele apenas executa o snap. Este processo funciona dentro de uma camada e não entre camadas. Na figura abaixo podemos ver uma geometria com erro de aquisição.
 
-![geometria com erro](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao7.png)
+![geometria com erro.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao7.png)
 
 Após rodar o processo o resultado é o seguinte com os parâmetros da figura 61 temos o resultado apresentado na figura 62.
 
-![parâmetros do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao8.png)
+![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao8.png)
 
-![geometria após o Colar (Snap)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao9.png)
+![geometria após o Colar (Snap).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao9.png)
 
 __Colar linhas na moldura__
 
 O processo de colar linhas na moldura prolonga linhas e faz o snap das mesmas para a moldura do produto. O processo densifica a moldura criando novos vértices nela que são usados no processo de fechamento de áreas usado no processo "Fechar polígonos de Cobertura Terrestre". Da mesma forma como o processo de identificação de linhas pequenas é necessário que o operador informe a tolerância para o processo e as classes que serão processadas no diálogo mostrado abaixo.
 
-![parâmetros do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao10.png)
+![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao10.png)
 
 O funcionamento do processo trabalha em situações como a presente na figura 64.
 
-![funcionamento do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao11.png)
+![funcionamento do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao11.png)
 
 Gerando o resultado presente na figura 65.
 
-![resultado do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao12.png)
+![resultado do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao12.png)
 
 __Colar na grade__
 
@@ -504,7 +504,7 @@ Resumindo, esse processo deve ser rodado para, por exemplo, transformar uma coor
 
 Os parâmetros desse processo são os presentes na figura abaixo.
 
-![parâmetros do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao13.png)
+![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao13.png)
 
 __Desagregar geometrias__
 
@@ -518,15 +518,15 @@ O processo funciona realizando a criação de polígonos delimitados por feiçõ
 
 A figura 67 mostra um exemplo de uso da ferramenta.
 
-![comparativo antes e depois do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao14.png)
+![comparativo antes e depois do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao14.png)
 
 __Forçar validade de geometrias__
 
-![comparativo antes e depois do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao15.png)
+![comparativo antes e depois do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao15.png)
 
 Esse processo funciona com o uso da função ST_MakeValid do PostGIS. Ele roda em todas as feições levantadas pelo processo "Identificar geometrias inválidas". A figura 68 mostra o antes e depois do processo para um caso de auto interseção.
 
-![comparativo antes e depois do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao16.png)
+![comparativo antes e depois do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao16.png)
 
 __Identificar geometrias duplicadas__
 
@@ -536,13 +536,13 @@ __Identificar geometrias inválidas__
 
 Este processo funciona com o uso da função ST_IsValid do PostGIS. Sendo assim, polígonos com auto interseção ou conforme os presentes na figura 69 são inválidos e, portanto, identificados por meio de flags.
 
-![comparativo antes e depois do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao17.png)
+![comparativo antes e depois do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao17.png)
 
 __Identificar geometrias não simples__
 
 O processo funciona gerando flags para geometrias não simples. O conceito pode ser visto na figura 70 onde os elementos (b) e (d) são não simples e os elementos (a) e (c) são simples.
 
-![comparativo antes e depois do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao17.png)
+![comparativo antes e depois do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao17.png)
 
 __Identificar linhas pequenas__
 
@@ -552,11 +552,11 @@ __Identificador de vértices próximos a arestas__
 
 Este processo necessita da entrada de uma tolerância pelo operador para identificar os vértices que são considerados errôneos por estarem muito próximo a arestas. A entrada da tolerância é feita por meio da janela da figura 71 que é mostrada ao operador no momento da execução do processo.
 
-![parâmetros do processo Vértices Próximos a Arestas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao18.png)
+![parâmetros do processo Vértices Próximos a Arestas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao18.png)
 
 O funcionamento pode ser exemplificado com o uso da feição mostrada na figura 72. O vértice em destaque com o quadrado amarelo será identificado e levantado como flag por estar a uma distância menor que a tolerância da aresta presente logo abaixo dele.
 
-![funcionamento do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao19.png)
+![funcionamento do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao19.png)
 
 __Identificar áreas pequenas__
 
@@ -566,7 +566,7 @@ __Identificar ângulos fora de limites__
 
 Este processo funciona identificando vértices de feições do tipo linha e área que formam ângulos fora de um limite pré-estabelecido. Este limite deve ser entrado pelo operador no momento de execução do processo. Na figura 73 pode-se ver a entrada do valor de 10° como limite.
 
-![parâmetros do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao20.png)
+![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao20.png)
 
 Considere que as feições analisadas são conforme a figura 74.
 
@@ -599,7 +599,7 @@ Os efeitos do processo podem ser vistos na figura a seguir, que representa o est
 
 Abaixo pode-se ver os parâmetros usados neste exemplo.
 
-![parâmetros do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao25.png)
+![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao25.png)
 
 Sendo assim, se constata que este processo é muito útil a valioso para se trabalhar com o conceito de cobertura terrestre.
 
@@ -627,11 +627,11 @@ Este processo permite que o algoritmo de simplificação Douglas Peucker seja ex
 
 Os parâmetros para a execução desse processo são os presentes mostrados na figura abaixo.
 
-![parâmetros do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao27.png)
+![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao27.png)
 
 No caso da figura mostrada anteriormente, o resultado é o visto na figura a seguir.
 
-![resultado do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao28.png)
+![resultado do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao28.png)
 
 __Verificador de regras espaciais__
 
@@ -679,13 +679,13 @@ O histórico permite ao operador verificar todas as execuções de processos de 
 
 ### Criando uma configuração de reclassificação
 
-[Vide Criar Ajuste](https://github.com/dsgoficial/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#ajustes-de-reclassifica%C3%A7%C3%A3o)
+[Vide Criar Ajuste.](https://github.com/dsgoficial/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#ajustes-de-reclassifica%C3%A7%C3%A3o)
 
 ### Utilizando um ajuste de reclassificação
 
 Ao se iniciar a ferramenta se tem acesso ao seguinte diálogo.
 
-![janela inicial do reclassificador](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao34.png)
+![janela inicial do reclassificador.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao34.png)
 
 O primeiro passo é selecionar o banco de dados para se usar o reclassificador. Com isso feito é possível ter acesso ao diálogo abaixo. Clicando-se na área em destaque é possível minimizar o seletor de bancos de dados.
 
@@ -693,7 +693,7 @@ O primeiro passo é selecionar o banco de dados para se usar o reclassificador. 
 
 O pŕoximo passo é selecionar ou criar um ajuste de reclassificação. O Botão Ajustar permite que se crie um ajuste conforme já abordado neste manual. Sendo assim, partiremos para a seleção de um ajuste. Para tanto, basta clicar em Selecionar configuração gravada (opcional). No caso vamos selecionar o ajuste previamente criado neste manual. Com isso temos acesso ao seguinte:
 
-![ajuste de reclassificação selecionado](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao36.png)
+![ajuste de reclassificação selecionado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao36.png)
 
 ### Usando os botões criados
 
@@ -704,19 +704,19 @@ Vamos agora usar a configuração de reclassificação que criamos. Vamos supor 
 
 Inicialmente vamos usar o Modo de Reclassificação de Feições.
 
-![exemplo do Modo de Reclassificação de Feições](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao37.png)
+![exemplo do Modo de Reclassificação de Feições.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao37.png)
 
 Vamos supor que a BR-116 e a RJ-145 são as rodovias presentes na camada. Sendo assim, para reclassificar a BR-116, devemos inicialmente selecionar sua feição, como se pode ver na figura 88.
 
-![selecionando a feição a ser reclassificada](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao38.png)
+![selecionando a feição a ser reclassificada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao38.png)
 
 Ao se clicar no botão BR a classe correspondente da EDGV será automaticamente carregada no QGIS mostrando a feição já reclassificada como se pode ver na figura 89.
 
-![resultado da reclassificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao39.png)
+![resultado da reclassificação.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao39.png)
 
 Repetindo o processo para a RJ-145 chega-se ao resultado visto na figura .Finalizando, é possível ver a tabela de atributos das feições reclassificadas como se pode ver na figura 90.
 
-![reclassificando a RJ-145](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao40.png)
+![reclassificando a RJ-145.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao40.png)
 
 O Modo de Aquisição de Feições inicia a ferramenta "Adicionar feição" e suprime a janela de atributação da feição pois tudo já está definido conforme o botão selecionado. Sendo assim, é possível se adiquirir feições com mais velocidade.
 
@@ -862,11 +862,11 @@ Estando tudo selecionado é só clicar em  `Pesquisar`  para selecionar a pasta 
 \pagebreak[1]
 
 # Ferramentas de Inventário
-O plugin DsgTools permite que seja feito um inventário de todas os dados geoespaciais que sejam suportados pelo GDAL/OGR. Essa ferramenta permite que o usuário escolha entre criar um arquivo CSV ou um arquivo SHP, com o caminho completo de todos os arquivos inventariados, o tamanho do arquivo, data do arquivo e extensão do mesmo. O arquivo gerado é carregado no QGIS após processamento de maneira automática.
+O plugin DsgTools permite que seja feito um inventário de todas os dados geoespaciais que sejam suportados pelo GDAL/OGR. Essa ferramenta permite que o usuário escolha entre criar um arquivo ___.csv___ ou um arquivo ___.shp___, com o caminho completo de todos os arquivos inventariados, o tamanho do arquivo, data do arquivo e extensão do mesmo. O arquivo gerado é carregado no QGIS após processamento de maneira automática.
 
 Após o carragamento do arquivo de inventário é possível que seja feita o carregamento individual dos arquivos inventariados no QGIS atráves de duas ações de atributos do QGIS, Load vector Layer e Load Raster Layer.
 
-Caso a opção  `Buscar somente arquivos georreferenciados`  esteja marcada, além dos dados citados acima, é fornecido o bounding box dos arquivos inventariados no SHP gerado e carregado no QGIS.
+Caso a opção  `Buscar somente arquivos georreferenciados`  esteja marcada, além dos dados citados acima, é fornecido o bounding box dos arquivos inventariados no ___.shp___ gerado e carregado no QGIS.
 
 ![ferramenta de inventário.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/9-ferramentas_de_inventario/inventario1.png)
 

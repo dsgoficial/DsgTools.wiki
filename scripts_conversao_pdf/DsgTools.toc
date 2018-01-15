@@ -20,8 +20,9 @@
 \contentsline {section}{\numberline {6}BDGEx}{60}{section.6}
 \contentsline {section}{\numberline {7}Ferramentas de Produ\IeC {\c c}\IeC {\~a}o}{61}{section.7}
 \contentsline {subsection}{\numberline {7.1}Realizar Valida\IeC {\c c}\IeC {\~a}o de Banco de Dados}{62}{subsection.7.1}
-\contentsline {subsubsection}{\numberline {7.1.1}Vis\IeC {\~a}o Geral}{62}{subsubsection.7.1.1}
+\contentsline {subsubsection}{\numberline {7.1.1}Vis\IeC {\~a}o Geral}{63}{subsubsection.7.1.1}
 \contentsline {subsubsection}{\numberline {7.1.2}Processos Dispon\IeC {\'\i }veis}{63}{subsubsection.7.1.2}
+\contentsline {paragraph}{\nonumberline \textbf {Colar camada em camada}}{64}{section*.2}
 \contentsline {subsubsection}{\numberline {7.1.3}Verificando as flags levantadas pelos processos}{88}{subsubsection.7.1.3}
 \contentsline {subsubsection}{\numberline {7.1.4}Hist\IeC {\'o}rico de Valida\IeC {\c c}\IeC {\~a}o}{90}{subsubsection.7.1.4}
 \contentsline {subsection}{\numberline {7.2}Ferramenta de (Re)Classifica\IeC {\c c}\IeC {\~a}o de Fei\IeC {\c c}\IeC {\~o}es}{91}{subsection.7.2}
