@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.16 (TeX Live 2015/Debian) (preloaded format=pdflatex 2017.8.23)  15 JAN 2018 14:56
+This is pdfTeX, Version 3.14159265-2.6-1.40.16 (TeX Live 2015/Debian) (preloaded format=pdflatex 2017.8.23)  15 JAN 2018 15:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1483,7 +1483,7 @@ ine 880.
 entos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/8
 -ferramentas_de_bd.png (PNG copy)>]
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-fe
-rramentas_de_camadas/camadas1.png, id=448, 358.33875pt x 239.39438pt>
+rramentas_de_camadas/camadas1.png, id=448, 369.63094pt x 259.7203pt>
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas1.png Graphic file (type png)
 
@@ -1492,10 +1492,10 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/4-ferramentas_de_camadas/camadas1.png used on input line 90
 8.
-(pdftex.def)             Requested size: 358.33788pt x 239.39378pt.
+(pdftex.def)             Requested size: 369.63002pt x 259.71967pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-fe
-rramentas_de_camadas/camadas2.png, id=449, 578.91281pt x 485.56406pt>
+rramentas_de_camadas/camadas2.png, id=449, 779.16093pt x 598.48593pt>
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas2.png Graphic file (type png)
 
@@ -1504,11 +1504,11 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/4-ferramentas_de_camadas/camadas2.png used on input line 92
 0.
-(pdftex.def)             Requested size: 578.91139pt x 485.56287pt.
+(pdftex.def)             Requested size: 779.15903pt x 598.48447pt.
  [53 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas1.png (PNG copy)>]
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-fe
-rramentas_de_camadas/camadas3.png, id=455, 578.91281pt x 485.56406pt>
+rramentas_de_camadas/camadas3.png, id=455, 777.65532pt x 598.48593pt>
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas3.png Graphic file (type png)
 
@@ -1517,11 +1517,21 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/4-ferramentas_de_camadas/camadas3.png used on input line 93
 1.
-(pdftex.def)             Requested size: 578.91139pt x 485.56287pt.
+(pdftex.def)             Requested size: 777.65343pt x 598.48447pt.
  [54 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas2.png (PNG copy)>]
+LaTeX Font Info:    Try loading font information for OML+cmtt on input line 937
+.
+LaTeX Font Info:    No file OMLcmtt.fd. on input line 937.
+
+
+LaTeX Font Warning: Font shape `OML/cmtt/m/n' undefined
+(Font)              using `OML/cmm/m/it' instead
+(Font)              for symbol `textgreater' on input line 937.
+
+
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-fe
-rramentas_de_camadas/camadas4.png, id=461, 578.91281pt x 485.56406pt>
+rramentas_de_camadas/camadas4.png, id=461, 777.65532pt x 597.73312pt>
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas4.png Graphic file (type png)
 
@@ -1530,24 +1540,24 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/4-ferramentas_de_camadas/camadas4.png used on input line 94
 8.
-(pdftex.def)             Requested size: 578.91139pt x 485.56287pt.
+(pdftex.def)             Requested size: 777.65343pt x 597.73166pt.
  [55 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas3.png (PNG copy)>]
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-fe
-rramentas_de_camadas/camadas5.png, id=469, 578.91281pt x 485.56406pt>
+rramentas_de_camadas/camadas5.png, id=469, 1397.22pt x 638.385pt>
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas5.png Graphic file (type png)
 
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 4-ferramentas_de_camadas/camadas5.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/4-ferramentas_de_camadas/camadas5.png used on input line 97
-2.
-(pdftex.def)             Requested size: 578.91139pt x 485.56287pt.
+gTools.wiki/imagens/4-ferramentas_de_camadas/camadas5.png used on input line 96
+8.
+(pdftex.def)             Requested size: 1397.21661pt x 638.38342pt.
  [56 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas4.png (PNG copy)>]
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-fe
-rramentas_de_camadas/camadas6.png, id=475, 414.79968pt x 371.13657pt>
+rramentas_de_camadas/camadas6.png, id=475, 432.86719pt x 429.10312pt>
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas6.png Graphic file (type png)
 
@@ -1555,12 +1565,12 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 4-ferramentas_de_camadas/camadas6.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/4-ferramentas_de_camadas/camadas6.png used on input line 98
-6.
-(pdftex.def)             Requested size: 414.79868pt x 371.13565pt.
+2.
+(pdftex.def)             Requested size: 432.86612pt x 429.10207pt.
  [57 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas5.png (PNG copy)>]
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-fe
-rramentas_de_camadas/camadas7.png, id=481, 414.79968pt x 371.13657pt>
+rramentas_de_camadas/camadas7.png, id=481, 432.86719pt x 429.10312pt>
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas7.png Graphic file (type png)
 
@@ -1568,12 +1578,12 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 4-ferramentas_de_camadas/camadas7.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/4-ferramentas_de_camadas/camadas7.png used on input line 99
-5.
-(pdftex.def)             Requested size: 414.79868pt x 371.13565pt.
+1.
+(pdftex.def)             Requested size: 432.86612pt x 429.10207pt.
  [58 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas6.png (PNG copy)>]
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-fe
-rramentas_de_camadas/camadas8.png, id=487, 250.68657pt x 505.89pt>
+rramentas_de_camadas/camadas8.png, id=487, 231.86626pt x 612.03656pt>
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas8.png Graphic file (type png)
 
@@ -1581,16 +1591,16 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 4-ferramentas_de_camadas/camadas8.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/4-ferramentas_de_camadas/camadas8.png used on input line 10
-04.
-(pdftex.def)             Requested size: 250.68594pt x 505.88875pt.
+00.
+(pdftex.def)             Requested size: 231.86568pt x 612.03506pt.
  [59 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /4-ferramentas_de_camadas/camadas7.png (PNG copy)>]
 ! Undefined control sequence.
-l.1018 \tightlist
+l.1014 \tightlist
                  
 ? 
 
-Overfull \hbox (10.48636pt too wide) in paragraph at lines 1020--1024
+Overfull \hbox (10.48636pt too wide) in paragraph at lines 1016--1020
 []\OT1/cmr/bx/n/12 Cartas To-pogr^^Saficas\OT1/cmr/m/n/12 : Est~ao dispon^^S^^P
 veis as car-tas to-pogr^^Saficas nas es-calas 1:250.000
  []
@@ -1605,7 +1615,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 5-bdgex/bdgex1.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/5-bdgex/bdgex1.png used on input line 1034.
+gTools.wiki/imagens/5-bdgex/bdgex1.png used on input line 1030.
 (pdftex.def)             Requested size: 358.33788pt x 239.39378pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -1617,7 +1627,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao1.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao1.png used on input line 1
-048.
+044.
 (pdftex.def)             Requested size: 398.98965pt x 239.39378pt.
  [61 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /5-bdgex/bdgex1.png (PNG copy)>]
@@ -1629,7 +1639,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 6-ferramenta_de_producao/botao.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/6-ferramenta_de_producao/botao.png used on input line 1060.
+gTools.wiki/imagens/6-ferramenta_de_producao/botao.png used on input line 1056.
 
 (pdftex.def)             Requested size: 32.37085pt x 19.57306pt.
 
@@ -1642,7 +1652,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao2.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao2.png used on input line 1
-072.
+068.
 (pdftex.def)             Requested size: 209.28134pt x 60.22484pt.
  [62 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao1.png (PNG copy)> </home/proc/Documentos/proj
@@ -1657,7 +1667,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao3.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao3.png used on input line 1
-097.
+093.
 (pdftex.def)             Requested size: 272.51746pt x 504.38313pt.
  [63 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao2.png (PNG copy)>]
@@ -1670,7 +1680,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao4.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao4.png used on input line 1
-118.
+114.
 (pdftex.def)             Requested size: 424.5852pt x 280.79837pt.
  [64 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao3.png (PNG copy)>]
@@ -1683,7 +1693,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao5.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao5.png used on input line 1
-127.
+123.
 (pdftex.def)             Requested size: 424.5852pt x 309.40518pt.
  [65 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao4.png (PNG copy)>]
@@ -1696,7 +1706,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao6.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao6.png used on input line 1
-135.
+131.
 (pdftex.def)             Requested size: 424.5852pt x 309.40518pt.
  [66 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao5.png (PNG copy)>]
@@ -1709,7 +1719,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao7.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao7.png used on input line 1
-148.
+144.
 (pdftex.def)             Requested size: 242.40501pt x 242.40501pt.
  [67 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao6.png (PNG copy)>]
@@ -1722,7 +1732,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao8.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao8.png used on input line 1
-157.
+153.
 (pdftex.def)             Requested size: 423.83238pt x 302.62988pt.
  [68 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao7.png (PNG copy)>]
@@ -1735,7 +1745,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao9.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao9.png used on input line 1
-163.
+159.
 (pdftex.def)             Requested size: 261.22528pt x 228.85443pt.
  [69 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao8.png (PNG copy)> </home/proc/Documentos/proj
@@ -1750,7 +1760,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao10.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao10.png used on input line 
-1179.
+1175.
 (pdftex.def)             Requested size: 424.5852pt x 307.89955pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -1762,7 +1772,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao11.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao11.png used on input line 
-1188.
+1184.
 (pdftex.def)             Requested size: 472.76509pt x 487.06848pt.
  [70 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao10.png (PNG copy)>]
@@ -1775,7 +1785,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao12.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao12.png used on input line 
-1196.
+1192.
 (pdftex.def)             Requested size: 472.76509pt x 487.06848pt.
  [71 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao11.png (PNG copy)>] [72 </home/proc/Documento
@@ -1790,7 +1800,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao13.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao13.png used on input line 
-1221.
+1217.
 (pdftex.def)             Requested size: 424.5852pt x 278.53993pt.
  [73 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao13.png (PNG copy)>]
@@ -1803,7 +1813,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao14.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao14.png used on input line 
-1253.
+1249.
 (pdftex.def)             Requested size: 684.30489pt x 359.09068pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -1815,7 +1825,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao15.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao15.png used on input line 
-1261.
+1257.
 (pdftex.def)             Requested size: 206.27011pt x 100.12381pt.
  [74 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao14.png (PNG copy)>]
@@ -1828,7 +1838,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao16.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao16.png used on input line 
-1272.
+1268.
 (pdftex.def)             Requested size: 344.78728pt x 228.10161pt.
  [75 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao15.png (PNG copy)> </home/proc/Documentos/pro
@@ -1843,7 +1853,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao17.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao17.png used on input line 
-1289.
+1285.
 (pdftex.def)             Requested size: 149.0565pt x 156.58461pt.
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao17.png Graphic file (type png)
@@ -1852,7 +1862,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao17.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao17.png used on input line 
-1301.
+1297.
 (pdftex.def)             Requested size: 149.0565pt x 156.58461pt.
  [76 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao17.png (PNG copy)>]
@@ -1865,7 +1875,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao18.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao18.png used on input line 
-1320.
+1316.
 (pdftex.def)             Requested size: 424.5852pt x 280.79837pt.
  [77]
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -1877,13 +1887,13 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao19.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao19.png used on input line 
-1331.
+1327.
 (pdftex.def)             Requested size: 608.27103pt x 313.16922pt.
  [78 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao18.png (PNG copy)> </home/proc/Documentos/pro
 jetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/produ
 cao19.png (PNG copy)>]
-Overfull \hbox (10.79346pt too wide) in paragraph at lines 1337--1339
+Overfull \hbox (10.79346pt too wide) in paragraph at lines 1333--1335
 []\OT1/cmr/m/n/12 Processo que fun-ciona ex-ata-mente como o ``Iden-ti-ficar li
 n-has pe-que-nas'', por^^Sem a toler^ancia
  []
@@ -1896,7 +1906,7 @@ See the inputenc package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.1345 ...3 pode-se ver a entrada do valor de 10°
+l.1341 ...3 pode-se ver a entrada do valor de 10°
                                                    como limite.
 ? 
 
@@ -1909,7 +1919,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao20.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao20.png used on input line 
-1349.
+1345.
 (pdftex.def)             Requested size: 424.5852pt x 280.79837pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -1921,7 +1931,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao21.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao21.png used on input line 
-1357.
+1353.
 (pdftex.def)             Requested size: 107.65192pt x 112.92159pt.
  [79 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao20.png (PNG copy)>]
@@ -1934,11 +1944,11 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao22.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao22.png used on input line 
-1366.
+1362.
 (pdftex.def)             Requested size: 130.23624pt x 112.92159pt.
 
 ! Undefined control sequence.
-l.1376 \tightlist
+l.1372 \tightlist
                  
 ? 
 [80 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
@@ -1953,7 +1963,7 @@ See the inputenc package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.1384 ...(tão pequenos que são medidos como 0°
+l.1380 ...(tão pequenos que são medidos como 0°
                                                   ); e
 ? 
 
@@ -1966,7 +1976,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao23.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao23.png used on input line 
-1394.
+1390.
 (pdftex.def)             Requested size: 118.19127pt x 88.07883pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -1978,7 +1988,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao24.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao24.png used on input line 
-1410.
+1406.
 (pdftex.def)             Requested size: 644.40593pt x 395.97841pt.
  [81 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao23.png (PNG copy)>]
@@ -1991,7 +2001,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao25.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao25.png used on input line 
-1418.
+1414.
 (pdftex.def)             Requested size: 425.33801pt x 297.3602pt.
  [82 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao24.png (PNG copy)> </home/proc/Documentos/pro
@@ -2006,7 +2016,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao26.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao26.png used on input line 
-1458.
+1454.
 (pdftex.def)             Requested size: 648.92279pt x 400.49527pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2018,7 +2028,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao27.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao27.png used on input line 
-1467.
+1463.
 (pdftex.def)             Requested size: 423.83238pt x 314.67485pt.
  [84 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao26.png (PNG copy)>]
@@ -2031,7 +2041,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao28.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao28.png used on input line 
-1476.
+1472.
 (pdftex.def)             Requested size: 644.40593pt x 395.97841pt.
  [85 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao27.png (PNG copy)> </home/proc/Documentos/pro
@@ -2044,7 +2054,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao28.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao28.png used on input line 
-1490.
+1486.
 (pdftex.def)             Requested size: 644.40593pt x 395.97841pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2056,7 +2066,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao29.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao29.png used on input line 
-1499.
+1495.
 (pdftex.def)             Requested size: 631.60814pt x 82.05635pt.
  [86 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao29.png (PNG copy)>]
@@ -2069,7 +2079,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao30.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao30.png used on input line 
-1530.
+1526.
 (pdftex.def)             Requested size: 293.59615pt x 461.47292pt.
  [87]
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2081,7 +2091,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao31.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao31.png used on input line 
-1548.
+1544.
 (pdftex.def)             Requested size: 293.59615pt x 461.47292pt.
  [88 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao30.png (PNG copy)>]
@@ -2094,7 +2104,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao32.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao32.png used on input line 
-1566.
+1562.
 (pdftex.def)             Requested size: 293.59615pt x 102.38225pt.
  [89 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao31.png (PNG copy)>]
@@ -2107,7 +2117,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao33.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao33.png used on input line 
-1581.
+1577.
 (pdftex.def)             Requested size: 555.57425pt x 438.13579pt.
  [90 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao32.png (PNG copy)> </home/proc/Documentos/pro
@@ -2122,7 +2132,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao34.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao34.png used on input line 
-1601.
+1597.
 (pdftex.def)             Requested size: 420.06836pt x 507.3944pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2134,7 +2144,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao35.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao35.png used on input line 
-1612.
+1608.
 (pdftex.def)             Requested size: 210.03416pt x 505.88875pt.
  [91 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao34.png (PNG copy)>]
@@ -2147,12 +2157,12 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao36.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao36.png used on input line 
-1625.
+1621.
 (pdftex.def)             Requested size: 210.03416pt x 505.88875pt.
  [92 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao35.png (PNG copy)>]
 ! Undefined control sequence.
-l.1638 \tightlist
+l.1634 \tightlist
                  
 ? 
 
@@ -2165,7 +2175,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao37.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao37.png used on input line 
-1653.
+1649.
 (pdftex.def)             Requested size: 1204.49707pt x 651.18123pt.
  [93 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao36.png (PNG copy)>]
@@ -2178,7 +2188,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao38.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao38.png used on input line 
-1663.
+1659.
 (pdftex.def)             Requested size: 1204.49707pt x 651.18123pt.
  [94 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao37.png (PNG copy)> </home/proc/Documentos/pro
@@ -2193,7 +2203,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao39.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao39.png used on input line 
-1673.
+1669.
 (pdftex.def)             Requested size: 1204.49707pt x 651.18123pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2205,7 +2215,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao40.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao40.png used on input line 
-1683.
+1679.
 (pdftex.def)             Requested size: 1204.49707pt x 651.18123pt.
  [95 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao39.png (PNG copy)>]
@@ -2217,7 +2227,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 youtube/sVZNHka-r2g.jpg>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/youtube/sVZNHka-r2g.jpg used on input line 1701.
+gTools.wiki/imagens/youtube/sVZNHka-r2g.jpg used on input line 1697.
 (pdftex.def)             Requested size: 481.79881pt x 361.34912pt.
  [96 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao40.png>]
@@ -2230,12 +2240,12 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao41.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao41.png used on input line 
-1712.
+1708.
 (pdftex.def)             Requested size: 353.06819pt x 316.18047pt.
  [97 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /youtube/sVZNHka-r2g.jpg>]
 LaTeX Font Info:    Font shape `OML/cmr/m/it' in size <12> not available
-(Font)              Font shape `OML/cmm/m/it' tried instead on input line 1728.
+(Font)              Font shape `OML/cmm/m/it' tried instead on input line 1724.
 
  [98 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/producao41.png (PNG copy)>]
@@ -2247,7 +2257,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 youtube/8TqNY5XYg_Q.jpg>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/youtube/8TqNY5XYg_Q.jpg used on input line 1734.
+gTools.wiki/imagens/youtube/8TqNY5XYg_Q.jpg used on input line 1730.
 (pdftex.def)             Requested size: 481.79881pt x 361.34912pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2259,7 +2269,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao42.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao42.png used on input line 
-1746.
+1742.
 (pdftex.def)             Requested size: 209.28134pt x 137.01154pt.
  [99 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /youtube/8TqNY5XYg_Q.jpg>]
@@ -2270,7 +2280,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao42.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao42.png used on input line 
-1766.
+1762.
 (pdftex.def)             Requested size: 209.28134pt x 137.01154pt.
  [100 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/6-ferramenta_de_producao/producao42.png (PNG copy)>]
@@ -2283,7 +2293,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao43.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao43.png used on input line 
-1778.
+1774.
 (pdftex.def)             Requested size: 1204.49707pt x 651.93402pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2295,7 +2305,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao44.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao44.png used on input line 
-1787.
+1783.
 (pdftex.def)             Requested size: 249.93314pt x 167.12395pt.
  [101 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/6-ferramenta_de_producao/producao43.png (PNG copy)>]
@@ -2308,7 +2318,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao45.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao45.png used on input line 
-1810.
+1806.
 (pdftex.def)             Requested size: 209.28134pt x 137.01154pt.
  [102 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/6-ferramenta_de_producao/producao44.png (PNG copy)>]
@@ -2321,7 +2331,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao46.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao46.png used on input line 
-1821.
+1817.
 (pdftex.def)             Requested size: 936.49646pt x 701.61952pt.
  [103 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/6-ferramenta_de_producao/producao45.png (PNG copy)> </home/proc/Documentos/pr
@@ -2336,7 +2346,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao47.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao47.png used on input line 
-1830.
+1826.
 (pdftex.def)             Requested size: 936.49646pt x 701.61952pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2348,7 +2358,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao48.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao48.png used on input line 
-1844.
+1840.
 (pdftex.def)             Requested size: 936.49646pt x 701.61952pt.
  [104 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/6-ferramenta_de_producao/producao47.png (PNG copy)>]
@@ -2361,7 +2371,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao49.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao49.png used on input line 
-1852.
+1848.
 (pdftex.def)             Requested size: 936.49646pt x 701.61952pt.
  [105 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/6-ferramenta_de_producao/producao48.png (PNG copy)>] [106 </home/proc/Documen
@@ -2378,7 +2388,7 @@ png)
 6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png 
-used on input line 1878.
+used on input line 1874.
 (pdftex.def)             Requested size: 24.84274pt x 29.35959pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2390,7 +2400,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao50.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao50.png used on input line 
-1885.
+1881.
 (pdftex.def)             Requested size: 413.29305pt x 29.35959pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2404,7 +2414,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png
- used on input line 1890.
+ used on input line 1886.
 (pdftex.def)             Requested size: 27.10118pt x 29.35959pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2418,7 +2428,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png
- used on input line 1892.
+ used on input line 1888.
 (pdftex.def)             Requested size: 21.8315pt x 29.35959pt.
  [107 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png (PNG copy)> </home
@@ -2437,7 +2447,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/botao_area_minima.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/botao_area_minima.png used on inpu
-t line 1915.
+t line 1911.
 (pdftex.def)             Requested size: 26.34836pt x 28.6068pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2449,7 +2459,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao51.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao51.png used on input line 
-1922.
+1918.
 (pdftex.def)             Requested size: 353.821pt x 30.11241pt.
 File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /6-ferramenta_de_producao/botao_area_minima.png Graphic file (type png)
@@ -2458,7 +2468,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/botao_area_minima.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/botao_area_minima.png used on inpu
-t line 1927.
+t line 1923.
 (pdftex.def)             Requested size: 26.34836pt x 28.6068pt.
  [108 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/6-ferramenta_de_producao/botao_area_minima.png (PNG copy)> </home/proc/Docume
@@ -2473,7 +2483,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao52.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao52.png used on input line 
-1935.
+1931.
 (pdftex.def)             Requested size: 353.06819pt x 27.85397pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-fe
@@ -2485,7 +2495,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 6-ferramenta_de_producao/producao53.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/6-ferramenta_de_producao/producao53.png used on input line 
-1944.
+1940.
 (pdftex.def)             Requested size: 353.06819pt x 270.25902pt.
  [109 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/6-ferramenta_de_producao/producao52.png (PNG copy)> </home/proc/Documentos/pr
@@ -2500,7 +2510,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 8-ferramentas_para_imagens/imagens1.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/8-ferramentas_para_imagens/imagens1.png used on input line 
-1976.
+1972.
 (pdftex.def)             Requested size: 643.40218pt x 520.94498pt.
  [110] [111 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/
 imagens/8-ferramentas_para_imagens/imagens1.png>]
@@ -2513,7 +2523,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 9-ferramentas_de_inventario/inventario1.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/9-ferramentas_de_inventario/inventario1.png used on input l
-ine 2009.
+ine 2005.
 (pdftex.def)             Requested size: 361.34912pt x 386.94467pt.
  [112 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/9-ferramentas_de_inventario/inventario1.png (PNG copy)>]
@@ -2526,7 +2536,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 9-ferramentas_de_inventario/inventario2.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/9-ferramentas_de_inventario/inventario2.png used on input l
-ine 2026.
+ine 2022.
 (pdftex.def)             Requested size: 562.09863pt x 597.22978pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-fe
@@ -2538,7 +2548,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 9-ferramentas_de_inventario/inventario3.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/9-ferramentas_de_inventario/inventario3.png used on input l
-ine 2036.
+ine 2032.
 (pdftex.def)             Requested size: 480.79506pt x 514.92249pt.
  [113 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/9-ferramentas_de_inventario/inventario2.png>]
@@ -2551,7 +2561,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 9-ferramentas_de_inventario/inventario4.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/9-ferramentas_de_inventario/inventario4.png used on input l
-ine 2046.
+ine 2042.
 (pdftex.def)             Requested size: 481.79881pt x 565.10986pt.
  [114 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/9-ferramentas_de_inventario/inventario3.png (PNG copy)>]
@@ -2564,7 +2574,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 9-ferramentas_de_inventario/inventario5.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/9-ferramentas_de_inventario/inventario5.png used on input l
-ine 2057.
+ine 2053.
 (pdftex.def)             Requested size: 481.79881pt x 516.92998pt.
  [115 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/9-ferramentas_de_inventario/inventario4.png (PNG copy)>]
@@ -2577,14 +2587,14 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 10-instalador_de_modelos_scripts/scripts1.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
 gTools.wiki/imagens/10-instalador_de_modelos_scripts/scripts1.png used on input
- line 2084.
+ line 2080.
 (pdftex.def)             Requested size: 177.66331pt x 238.64096pt.
  [116 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/9-ferramentas_de_inventario/inventario5.png (PNG copy)>] [117 </home/proc/Doc
 umentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/10-instalador_de_mo
 delos_scripts/scripts1.png (PNG copy)>]
 ! Undefined control sequence.
-l.2110 \tightlist
+l.2106 \tightlist
                  
 ? 
 
@@ -2596,7 +2606,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 11-conv_bd/converter1.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/11-conv_bd/converter1.png used on input line 2124.
+gTools.wiki/imagens/11-conv_bd/converter1.png used on input line 2120.
 (pdftex.def)             Requested size: 883.29785pt x 514.92249pt.
  [118]
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/11-c
@@ -2607,7 +2617,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 11-conv_bd/converter2.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/11-conv_bd/converter2.png used on input line 2134.
+gTools.wiki/imagens/11-conv_bd/converter2.png used on input line 2130.
 (pdftex.def)             Requested size: 961.59015pt x 596.22604pt.
  [119 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/11-conv_bd/converter1.png (PNG copy)> </home/proc/Documentos/projetos/convers
@@ -2620,11 +2630,11 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 11-conv_bd/converter3.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/11-conv_bd/converter3.png used on input line 2146.
+gTools.wiki/imagens/11-conv_bd/converter3.png used on input line 2142.
 (pdftex.def)             Requested size: 1167.35841pt x 596.22604pt.
 
 ! Undefined control sequence.
-l.2159 \tightlist
+l.2155 \tightlist
                  
 ? 
 
@@ -2636,7 +2646,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 12-requisitos/qgis_.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/12-requisitos/qgis_.png used on input line 2162.
+gTools.wiki/imagens/12-requisitos/qgis_.png used on input line 2158.
 (pdftex.def)             Requested size: 25.69592pt x 28.10492pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-r
@@ -2647,7 +2657,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 12-requisitos/postgresql_.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/12-requisitos/postgresql_.png used on input line 2165.
+gTools.wiki/imagens/12-requisitos/postgresql_.png used on input line 2161.
 (pdftex.def)             Requested size: 32.1199pt x 33.12366pt.
 
 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-r
@@ -2658,7 +2668,7 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 12-requisitos/postgis_.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/12-requisitos/postgis_.png used on input line 2168.
+gTools.wiki/imagens/12-requisitos/postgis_.png used on input line 2164.
 (pdftex.def)             Requested size: 32.1199pt x 32.1199pt.
  [120 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagen
 s/11-conv_bd/converter3.png> </home/proc/Documentos/projetos/conversao_manual_p
@@ -2672,32 +2682,32 @@ File: /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 <use /home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/
 12-requisitos/spatialite_.png>
 Package pdftex.def Info: /home/proc/Documentos/projetos/conversao_manual_pdf/Ds
-gTools.wiki/imagens/12-requisitos/spatialite_.png used on input line 2171.
+gTools.wiki/imagens/12-requisitos/spatialite_.png used on input line 2167.
 (pdftex.def)             Requested size: 32.1199pt x 28.10492pt.
 
 ! Undefined control sequence.
-l.2182 \tightlist
+l.2178 \tightlist
                  
 ? 
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 2193.
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 2189.
 [121 </home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens
 /12-requisitos/postgis_.png> </home/proc/Documentos/projetos/conversao_manual_p
 df/DsgTools.wiki/imagens/12-requisitos/spatialite_.png>]
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 2193.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 2189.
  (./DsgTools.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 2193.
-Package atveryend Info: Empty hook `AtEndAfterFileList' on input line 2193.
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 2189.
+Package atveryend Info: Empty hook `AtEndAfterFileList' on input line 2189.
 
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 2193.
+Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 2189.
  ) 
 Here is how much of TeX's memory you used:
- 9263 strings out of 494953
- 198777 string characters out of 6180977
+ 9271 strings out of 494953
+ 198873 string characters out of 6180977
  274024 words of memory out of 5000000
- 11974 multiletter control sequences out of 15000+600000
+ 11980 multiletter control sequences out of 15000+600000
  11671 words of font info for 41 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  44i,10n,54p,428b,399s stack positions out of 5000i,500n,10000p,200000b,80000s
@@ -2712,7 +2722,7 @@ pe1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
 blic/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
 msfonts/cm/cmti12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmtt12.pfb>
-Output written on DsgTools.pdf (121 pages, 10120132 bytes).
+Output written on DsgTools.pdf (121 pages, 10147212 bytes).
 PDF statistics:
  1167 PDF objects out of 1200 (max. 8388607)
  881 compressed objects within 9 object streams

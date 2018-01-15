@@ -371,43 +371,43 @@ Como resultado do exemplo da figura será criado os seguintes bancos de dados:
 \pagebreak[1]
 
 # Ferramentas de Camadas
-Tendo sido executada com sucesso a criação de um banco de dados, torna-se possível a manipulação de camadas. Este submenu do DSG Tools permite ao usuário carregar camadas por categoria e por classe, além de carregar estruturas auxiliares, ou seja, ajustes de cobertura terrestre. Esse menu pode ser acessado conforme mostrado na figura abaixo.
+Com estas ferramentas, é possível manipular camadas a partir de um banco de dados. Este conjunto de ferramentas do DsgTools permite que o usuário carregue camadas por categoria ou por classe, além de carregar estruturas auxiliares, ou seja, ajustes de cobertura terrestre. Esse menu pode ser acessado conforme mostrado na figura abaixo.
 
-![ferramentas de camadas 1](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas1.png)
+![ferramentas de camadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas1.png)
 
 ## Carregar camadas
 
-O carregar camadas permite que camadas de diversos bancos de dados sejam carregados simultaneamente. A figura abaixo mostra o diálogo de carregamento vazio.
+O `Carregar camadas` permite que camadas de diversos bancos de dados sejam carregados simultaneamente. A figura abaixo mostra o diálogo de carregamento vazio.
 
-![ferramentas de camadas 2](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas2.png)
+![janela de carregamento de camadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas2.png)
 
-Inicialmente deve ser feito a seleção dos bancos de dados desejados (podendo ser PostGIS ou Spatialite). Vamos supor o carregamento de camadas de bancos EDGV 2.1.3 para o servidor "local". Isso pode ser visto na figura abaixo.
+Inicialmente, deve ser feito a seleção dos bancos de dados desejados (podendo ser PostGIS ou Spatialite). Vamos supor o carregamento de camadas de bancos EDGV 2.1.3 para o servidor "localhost". Isso pode ser visto na figura abaixo.
 
-![ferramentas de camadas 3](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas3.png)
+![seleção de um servidor.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas3.png)
 
-Podem ser selecionados múltiplos bancos, no caso da figura abaixo serão selecionados os 2 bancos existentes para carregamento. Usando os botões >>, >, <, << é possível, respectivamente, carregar todas os bancos, carregar somente os selecionados, descarregar selecionados e descarregar todos os bancos previamente carregados. Com a seleção, é possível ver logo abaixo a opção de visualização de classes ou categorias. Isso é feito com a marcação de "Mostrar classes" ou "Mostrar categorias". Neste exemplo serão carregadas camadas por categoria como se pode ver na figura abaixo.
+Podem ser selecionados múltiplos bancos, no caso da figura abaixo foi selecionado o banco _testes_. Usando os botões `>>`, `>`, `<`, `<<` é possível, respectivamente, carregar todos os bancos, carregar somente os selecionados, descarregar selecionados e descarregar todos os bancos previamente carregados. Após a seleção, é possível ver logo abaixo a opção de visualização das camadas disponíveis. Pode-se selecionar categorias (carregando-se, assim, todas as classes desta camada) ou classes.
 
-![ferramentas de camadas 4](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas4.png)
+![seleção de camadas de um banco de dados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas4.png)
 
-Da mesma forma como a seleção de bancos de dados, a seleção de categorias e classes funciona com o uso dos botões >>, >, <, << presentes na parte inferior do diálogo, onde é possível, respectivamente, carregar todas as categorias/classes, carregar somente uma categoria/classe, descarregar uma categoria/classe e descarregar todas as categoria/classe previamente carregadas.
+Da mesma forma como a seleção de bancos de dados, a seleção de categorias e classes funciona com o uso dos botões `>>`, `>`, `<`, `<<` presentes na parte inferior do diálogo, onde é possível, respectivamente, carregar todas as categorias/classes, carregar somente uma categoria/classe, descarregar uma categoria/classe e descarregar todas as categoria/classe previamente carregadas.
 
-Com a seleção pronta, deve ser definido as primitivas que se desejam carregar, inicialmente todas estão marcadas. Há ainda a possibilidade de se carregar somente camadas com elementos para evitar a carga completa do banco. Também é possível somente carregar camadas pai (camadas do topo da hierarquia conforme previsto na ET-EDGV) e também é possível selecionar estilos, previamente instalados, que se desejam carregar juntamente com as camadas. No caso da figura xx serão carregadas todas as categorias dos bancos selecionados, mas somente as classes que já possuem elementos.
+É possível selecionar estilos, previamente instalados, que se desejam carregar juntamente com as camadas. No caso da figura 48 serão carregadas todas as categorias do banco selecionado, mas somente as classes que já possuem elementos.
 
-![ferramentas de camadas 5](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas5.png)
+![camadas carregadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas5.png)
 
 ## Carregar estrutura auxiliar
 
-Este menu permite que ajustes de cobertura terrestres sejam carregados como camadas no QGIS para que o usuário possa realizar a aquisição de centróides e linhas delimitadoras. Ao ser selecionado o usuário verá o seguinte diálogo.
+Esta ferramenta permite que ajustes de cobertura terrestres sejam carregados como camadas no QGIS para que o operador possa realizar a aquisição de centróides e linhas delimitadoras. Ao ser selecionado, o usuário verá a seguinte caixa de diálogo:
 
-![carregando estrutura auxiliar](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas6.png)
+![carregando estrutura auxiliar.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas6.png)
 
-Basta selecionar o banco desejado e caso haja um ajuste de cobertura definido para ele será possível vê-lo como na figura mostrada abaixo.
+Basta selecionar o banco desejado e caso haja um ajuste de cobertura definido para ele será possível vê-lo como na figura mostrada a seguir.
 
-![mostrando ajuste de cobertura terrestre](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas7.png)
+![mostrando ajuste de cobertura terrestre.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas7.png)
 
-Clicando-se em OK, o DSGTools carregará a estrutura auxiliar como se pode ver na figura abaixo.
+Clicando-se em `OK`, o DsgTools carregará as estruturas auxiliares, conforme a figura 52.
 
-![estrutura auxiliar carregada](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas8.png)
+![estruturas auxiliares carregada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/4-ferramentas_de_camadas/camadas8.png)
 
 \pagebreak[1]
 
