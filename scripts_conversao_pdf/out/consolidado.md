@@ -45,11 +45,11 @@ A janela a seguir é onde são listados os servidores configurados. É possivel 
 
 A janela a seguir é aberta quando se clica em `Adicionar` ou `Editar` . Deve-se preencher um nome para a identificação do servidor (a critério do usuário), o endereço do servidor (endereço IP ou localhost em caso de servido local), a porta de acesso, além de usuário e senha de acesso.
 
-![adicionando um servidor.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
+![adicionando uma conexão com servidor.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
 
 Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em `Testar` .
 
-![servidor criado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
+![conexão com servidor criado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
 
 ## Gerenciar bancos de dados de um servidor
 
@@ -438,7 +438,7 @@ As ferramentas de validação atualmente disponíveis são capazes de identifica
 
 O primeiro passo para usar as ferramentas de validação é selecionar o banco de dados EDGV que se deseja validar geometricamente. Isso se faz clicando no botão "Abrir" como se pode ver na figura 55.
 
-![escolhendo um banco](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao2.png)
+![escolhendo um banco.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao2.png)
 
 Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 20 processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
 
@@ -450,7 +450,7 @@ Os processos de identificação apenas levantam flags (erros marcados para poste
 
 A figura seguinte mostra os processos disponíveis e o botão para rodar os processos em destaque.
 
-![processos disponíveis](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao3.png)
+![processos disponíveis.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao3.png)
 
 Todos os processos necessitam de parâmetros para serem executados, eles são diferentes de acordo com cada processo a menos da seleção de classes. Os processos podem ser rodados em apenas um conjunto de classes, permitindo ao usuário do DSGTools mais rapidez na correção de problemas específicos de uma dada classe.
 
@@ -844,7 +844,7 @@ Na figura vemos um exemplo de uso ao se medir se a construção em questão deve
 \pagebreak[1]
 
 # Ferramentas Militares do DSG Tools
-São ferramentas específicas para o Exército Brasileiro que pode ser instaladas por meio de arquivos próprio. São de uso não ostensivo.
+São ferramentas específicas para o Exército Brasileiro que podem ser instaladas por meio de arquivos próprios. São de uso não ostensivo.
 
 \pagebreak[1]
 
@@ -933,7 +933,7 @@ São necessários ao funcionamento adequado do plugin os seguintes programas:
 
 __Usuários de Linux__
 
-É necessário que se instale uma dependência para o funcionamento do plugin em Linux: a python-qt4-sql , a libqt4-sql-psql e a libqt4-sql-sqlite . Que pode ser instalada da seguinte forma:
+É necessário que se instale algumas dependências para o funcionamento do plugin em ambiente Linux: ```python-qt4-sql``` , ```libqt4-sql-psql``` e ```libqt4-sql-sqlite```. Basta executar as linhas de comando abaixo:
 
 - `sudo apt-get install python-qt4-sql`
 - `sudo apt-get install libqt4-sql-psql`
