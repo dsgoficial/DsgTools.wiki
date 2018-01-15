@@ -1,6 +1,6 @@
 Abaixo, tem-se informações acerca das ferramentas de servidores disponibilizadas pelo DsgTools.
 
-![Cat. Servidores](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
+![ferramentas de catálogo de servidores.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
 
 
 ## Configurar Servidores
@@ -19,11 +19,11 @@ A janela a seguir é onde são listados os servidores configurados. É possivel 
 
 A janela a seguir é aberta quando se clica em `Adicionar` ou `Editar` . Deve-se preencher um nome para a identificação do servidor (a critério do usuário), o endereço do servidor (endereço IP ou localhost em caso de servido local), a porta de acesso, além de usuário e senha de acesso.
 
-![adicionando um servidor.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
+![adicionando uma conexão com servidor.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
 
 Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em `Testar` .
 
-![servidor criado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
+![conexão com servidor criado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
 
 ## Gerenciar bancos de dados de um servidor
 

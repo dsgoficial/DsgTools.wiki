@@ -23,7 +23,7 @@ with open(markdown_name, 'wb') as f:
 		elif r'```' in line and len(line) == 4:
 			line = "_\n"
 		elif "<img src" in line:
-    		# to translate html tag used to resize a couple of images
+            # to translate html tag used to resize a couple of images
 			# notice that the images MUST be in the right size as there
 			# is no markdown exclusive solution for image resizing. 
 			imgPath = line.split("\"")[1].replace(".png", "_.png")

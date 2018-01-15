@@ -9,11 +9,12 @@
 \contentsline {subsubsection}{\numberline {3.2.4}Cobertura Terrestre}{28}{subsubsection.3.2.4}
 \contentsline {subsubsection}{\numberline {3.2.5}Ajustes de Reclassifica\IeC {\c c}\IeC {\~a}o}{38}{subsubsection.3.2.5}
 \contentsline {section}{\numberline {4}Ferramentas de Banco de Dados}{45}{section.4}
-\contentsline {subsection}{\numberline {4.1}Criar SpatiaLite}{47}{subsection.4.1}
-\contentsline {subsection}{\numberline {4.2}Cria\IeC {\c c}\IeC {\~a}o de Banco de Dados em Lote}{48}{subsection.4.2}
-\contentsline {subsubsection}{\numberline {4.2.1}Criar bancos de dados a partir de uma lista em um arquivo csv}{49}{subsubsection.4.2.1}
-\contentsline {subsubsection}{\numberline {4.2.2}Criar bancos de dados baseados em um padr\IeC {\~a}o autoincrementado}{51}{subsubsection.4.2.2}
-\contentsline {section}{\numberline {5}Ferramentas de Camadas}{52}{section.5}
+\contentsline {subsection}{\numberline {4.1}Criar PostGIS}{46}{subsection.4.1}
+\contentsline {subsection}{\numberline {4.2}Criar SpatiaLite}{47}{subsection.4.2}
+\contentsline {subsection}{\numberline {4.3}Cria\IeC {\c c}\IeC {\~a}o de Banco de Dados em Lote}{48}{subsection.4.3}
+\contentsline {subsubsection}{\numberline {4.3.1}Criar bancos de dados a partir de uma lista em um arquivo \emph {.csv}}{49}{subsubsection.4.3.1}
+\contentsline {subsubsection}{\numberline {4.3.2}Criar bancos de dados baseados em um padr\IeC {\~a}o autoincrementado}{50}{subsubsection.4.3.2}
+\contentsline {section}{\numberline {5}Ferramentas de Camadas}{53}{section.5}
 \contentsline {subsection}{\numberline {5.1}Carregar camadas}{53}{subsection.5.1}
 \contentsline {subsection}{\numberline {5.2}Carregar estrutura auxiliar}{57}{subsection.5.2}
 \contentsline {section}{\numberline {6}BDGEx}{60}{section.6}
