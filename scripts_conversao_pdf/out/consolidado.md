@@ -417,9 +417,9 @@ O submenu "BDGEx" permite acesso direto ao Banco de Dados Geográficos do Exérc
 
 O plugin permite a visualização de:
 
-* __Cartas Topográficas__: Estão disponíveis as cartas topográficas nas escalas 1:250.000 a 1:50.000 em camada única, além da visualização da disponibilidade de cartas na escala 1:25.000;
-* __Camadas de cobertura__: Estão disponíveis as coberturas terrestres Landsat 7 e RapidEye; e
-* __Índices de Produtos__: Arquivos raster ilustrando as cartas topográficas e vetoriais disponíveis no BDGEx do território brasileiro nas escalas 1:25.000 a 1:250.000.
+* __Cartas Topográficas__: estão disponíveis as cartas topográficas nas escalas 1:250.000 a 1:50.000 em camada única, além da visualização da disponibilidade de cartas na escala 1:25.000;
+* __Camadas de cobertura__: estão disponíveis as coberturas terrestres Landsat 7 e RapidEye; e
+* __Índices de Produtos__: arquivos raster ilustrando as cartas topográficas e vetoriais disponíveis no BDGEx do território brasileiro nas escalas 1:25.000 a 1:250.000.
 
 ![acesso ao BDGEx pelo DSG Tools](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/5-bdgex/bdgex1.png)
 
@@ -902,24 +902,24 @@ O usuário deve clicar nos items que deseja instalar. Posteriormente é só clic
 \pagebreak[1]
 
 # Converter Banco de Dados
-O DsgTools permite que sejam feitas conversões de bancos de dados EDGV criados por ele. A conversão pode ser feita de PostGIS para Spatialite e de Spatialite para PostGIS.
+O DsgTools permite que sejam feitas conversões de bancos de dados EDGV. A conversão pode ser feita de PostGIS para SpatiaLite e de SpatiaLite para PostGIS.
 
-Para converter o usuário precisa definir como será feita a conversão dos dados. Caso a conversão seja de PostGIS para Spatialite não há a necessidade de se escolher como a conversão será feita pois o PostGIS é um banco que garante a integridade de seus dados de acordo com o previsto na EDGV. Caso a conversão seja feita de Spatialite para PostGIS o usuśrio deve escolher como proceder durante a conversão. Nesse caso existem duas opções:
+Para realizar a conversão, o usuário precisa definir como será feita a conversão dos dados. Caso seja de PostGIS para SpatiaLite não há a necessidade de se escolher como a conversão será feita pois o PostGIS é um banco que garante a integridade de seus dados de acordo com o previsto na EDGV. Caso seja feita de SpatiaLite para PostGIS o usuário deve escolher como proceder durante a conversão. Neste caso existem duas opções:
 
 - somente converter o que estiver estritamente compatível com a EDGV; e
-- os dados executando um reparação de dados defeituosos (Usar valores padrão e -9999 para os dados que devem ser não nulos)
+- os dados executando um reparação de dados defeituosos (Usar valores padrão e -9999 para os dados que devem ser não-nulos).
 
 Para iniciar uma conversão o usuário deve escolher entre um dos dois tipos disponíveis, postgis2spatialite ou spatialite2postgis, como se pode ver na figura abaixo.
 
-![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter1.png)
+![iniciar conversão bancos de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter1.png)
 
-Com a escolha feita, deve se escolher o banco de entrada e o banco de saída. Deve se lembrar que  `os bancos devem estar previamente criados` .
+Com a escolha feita, deve se escolher o banco de entrada e o banco de saída. Deve se lembrar que  ___os bancos devem estar previamente criados___.
 
-![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter2.png)
+![exemplo de preenchimento de dados para conversão PostGIS-SpatiaLite.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter2.png)
 
 Com os bancos de entrada e saída definidos só resta clicar em  `Converter`  e esperar o processamento. Dependendo do tamanho o banco o processo pode levar diversos minutos. Após a conversão aparecerá um resumo das atividades executadas para o usuário verificar se tudo foi convertido corretamente.
 
-![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter3.png)
+![log de conversão.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter3.png)
 
 \pagebreak[1]
 
