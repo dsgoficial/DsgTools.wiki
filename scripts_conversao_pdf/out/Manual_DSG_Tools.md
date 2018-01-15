@@ -846,11 +846,11 @@ São ferramentas específicas para o Exército Brasileiro que podem ser instalad
 \pagebreak[1]
 
 # Ferramentas para Imagens
-## Processador de Imagens em Lote
+**Processador de Imagens em Lote**
 
-O Processador de Imagens em Lote permite que um conjunto de imagens selecionada pelo usuário seja processada automaticamente. Para tanto, o usuário pode adicionar imagens individualmente através do botão  `Adicionar` . Também é possível selecionar pastas através do botão  `Adicionar diretório` . Havendo necessidade imagens selecionadas podem ser removidas através do botão  `Remover` .
+O Processador de Imagens em Lote permite que um conjunto de imagens selecionada pelo usuário seja processada automaticamente. Para tanto, o usuário pode adicionar imagens individualmente através do botão  `Adicionar` . Também é possível selecionar pastas através do botão  `Adicionar diretório` . Havendo necessidade, imagens selecionadas podem ser removidas através do botão  `Remover` .
 
-![ferramentas de processamento em lote do DSG Tools](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/8-ferramentas_para_imagens/imagens1.png)
+![ferramentas de processamento em lote do DsgTools.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/8-ferramentas_para_imagens/imagens1.png)
 
 Após a seleção das imagens resta ao usuário selecionar a melhoria de contrate, caso necessário, o sistema de referência espacial através do botão  `SCR`  e o tipo de raster da saída. O tipo Byte se refere a imagens 8 bits.
 
@@ -859,29 +859,29 @@ Estando tudo selecionado é só clicar em  `Pesquisar`  para selecionar a pasta 
 \pagebreak[1]
 
 # Ferramentas de Inventário
-O plugin DSG Tools permite que seja feito um inventário de todas os dados geoespaciais que sejam suportados pelo GDAL/OGR. Essa ferramenta permite que o usuário escolha entre criar um arquivo CSV ou um arquivo SHP, com o caminho completo de todos os arquivos inventariados, o tamanho do arquivo, data do arquivo e extensão do mesmo. O arquivo gerado é carregado no QGIS após processamento de maneira automática.
+O plugin DsgTools permite que seja feito um inventário de todas os dados geoespaciais que sejam suportados pelo GDAL/OGR. Essa ferramenta permite que o usuário escolha entre criar um arquivo CSV ou um arquivo SHP, com o caminho completo de todos os arquivos inventariados, o tamanho do arquivo, data do arquivo e extensão do mesmo. O arquivo gerado é carregado no QGIS após processamento de maneira automática.
 
 Após o carragamento do arquivo de inventário é possível que seja feita o carregamento individual dos arquivos inventariados no QGIS atráves de duas ações de atributos do QGIS, Load vector Layer e Load Raster Layer.
 
 Caso a opção  `Buscar somente arquivos georreferenciados`  esteja marcada, além dos dados citados acima, é fornecido o bounding box dos arquivos inventariados no SHP gerado e carregado no QGIS.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario1.png)
+![ferramenta de inventário.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario1.png)
 
 Inicialmente devem ser preenchidos os campos  `Diretório Pai:`  e  `Arquivo de saída:` . Posteriormente o usuário deve indicar se deseja procurar somente alguns formatos ou buscar todos os formatos suportados pela GDAL/OGR excluindo-se os formatos indicados. É possível se fazer isso clicando em  `Excluir os seguintes formatos ou Buscar somente os seguintes formatos` . Com essa indicação o usuário deve criar a lista de formatos que serão levados em consideração na pesquisa. A inserção de extensões que serão levadas em consideração é feita com o clique do botão direito do mouse no campo abaixo.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario2.png)
+![área de clique do botão direito do mouse.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario2.png)
 
 Clicando-se com o botão direito na área mostrada acima é possível inserir formatos para serem excluídos da pesquisa como se pode ver na figura abaixo.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario3.png)
+![inserção de extensão a ser inventariada ou ignorada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario3.png)
 
 Após clicar em  `Inserir Extensão`  uma janela permitirá que o formato desejado seja inserido na lista de formatos considerados. Isso pode ser visto na figura abaixo.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario4.png)
+![caixa de diálogo para inserção de nova extensão.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario4.png)
 
 Caso o usuário deseje remover alguma extensão marcada para ser considerada é só clicar com o botão direito no formato para que o menu  `Remover Extensão`  apareça, restando ao usuário somente clicar no menu para excluir o formato.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario5.png)
+![remoção de extensão da lista.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/9-ferramentas_de_inventario/inventario5.png)
 
 Também é possível que os arquivos inventariados sejam copiados para uma pasta de destino. Desta forma, além de ser feito o inventário é possível que os arquivos sejam levados para uma única pasta para posterior organização. Esta possibilidade é feita com a marcação desta opção em  `Copiar arquivos` .
 
@@ -892,7 +892,7 @@ Após a realização do inventário o arquivo gerado é carregado na árvore de 
 # Instalador de Modelos e Scripts
 O plugin DSG Tools permite que sejam instalados modelos e scripts que podem ser usados na Caixa de Ferramentas de Processamento do QGIS.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/10-instalador_de_modelos_scripts/scripts1.png)
+![instalador de modelos de scripts.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/10-instalador_de_modelos_scripts/scripts1.png)
 
 O usuário deve clicar nos items que deseja instalar. Posteriormente é só clicar em OK e esperar o recarregamento da Caixa de Ferramentas de Processamento do QGIS. O Botão restaurar limpa a seleção previamente feita.
 
