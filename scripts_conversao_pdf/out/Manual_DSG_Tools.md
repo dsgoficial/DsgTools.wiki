@@ -1,6 +1,6 @@
 
 # Home
-Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico [](https://github.com/dsgoficial/DsgTools/wik)i.
+Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico [https://github.com/dsgoficial/DsgTools/wiki](https://github.com/dsgoficial/DsgTools/wiki).
 
 _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
 
@@ -699,7 +699,7 @@ O histórico permite ao operador verificar todas as execuções de processos de 
 
 ### Criando uma configuração de reclassificação
 
-[Vide Criar Ajuste.](https://github.com/dsgoficial/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#ajustes-de-reclassifica%C3%A7%C3%A3o)
+Conforme a [criação de ajustes de reclassificação](https://github.com/dsgoficial/DsgTools/wiki/Cat%C3%A1logo-de-Servidores#ajustes-de-reclassifica%C3%A7%C3%A3o) no capítulo de `Catálogo de Servidores`.
 
 ### Utilizando um ajuste de reclassificação
 
@@ -707,38 +707,38 @@ Ao se iniciar a ferramenta se tem acesso ao seguinte diálogo.
 
 ![janela inicial do reclassificador.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao34.png)
 
-O primeiro passo é selecionar o banco de dados para se usar o reclassificador. Com isso feito é possível ter acesso ao diálogo abaixo. Clicando-se na área em destaque é possível minimizar o seletor de bancos de dados.
+O primeiro passo é selecionar o banco de dados para se usar o reclassificador. Com isso feito é possível ter acesso à caixa de diálogo abaixo. Clicando-se na área em destaque é possível minimizar o seletor de bancos de dados.
 
-![banco selecionado](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao35.png)
+![banco selecionado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao35.png)
 
-O pŕoximo passo é selecionar ou criar um ajuste de reclassificação. O Botão Ajustar permite que se crie um ajuste conforme já abordado neste manual. Sendo assim, partiremos para a seleção de um ajuste. Para tanto, basta clicar em Selecionar configuração gravada (opcional). No caso vamos selecionar o ajuste previamente criado neste manual. Com isso temos acesso ao seguinte:
+O pŕoximo passo é selecionar ou criar um ajuste de reclassificação. O botão `Ajustar` permite que se crie um ajuste conforme já abordado neste manual. Sendo assim, partiremos para a seleção de um ajuste. Para tanto, basta clicar em `Selecionar configuração gravada (opcional)`. Neste caso, vamos selecionar o ajuste previamente criado neste manual. Com isso temos acesso ao seguinte:
 
 ![ajuste de reclassificação selecionado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao36.png)
 
 ### Usando os botões criados
 
-Vamos agora usar a configuração de reclassificação que criamos. Vamos supor que já tenhamos uma camada no QGIS de rodovias desconhecidas como se pode ver na figura 87. Agora é necessário selecionar o tipo de reclassificação:
+Vamos supor que já tenhamos uma camada no QGIS de rodovias desconhecidas como se pode ver a seguir. É necessário selecionar o tipo de reclassificação:
 
-* Modo de aquisição de feições: permite que feições sejam adquiridas em tempo real com atributação automática de acordo com o botão selecionado; e
-* Modo de Reclassificação de Feições: permite que feições previamente criadas em outras camadas sejam reclassificadas (movidas) para outra classe conforme as configurações do botão clicado.
+* `Modo de Aquisição de Feições`: permite que feições sejam adquiridas em tempo real com atributação automática de acordo com o botão selecionado; e
+* `Modo de Reclassificação de Feições`: permite que feições previamente criadas em outras camadas sejam reclassificadas (movidas) para outra classe conforme as configurações do botão clicado.
 
-Inicialmente vamos usar o Modo de Reclassificação de Feições.
+Inicialmente vamos usar o `Modo de Reclassificação de Feições`.
 
-![exemplo do Modo de Reclassificação de Feições.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao37.png)
+![exemplo do `Modo de Reclassificação de Feições`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao37.png)
 
 Vamos supor que a BR-116 e a RJ-145 são as rodovias presentes na camada. Sendo assim, para reclassificar a BR-116, devemos inicialmente selecionar sua feição, como se pode ver na figura 88.
 
 ![selecionando a feição a ser reclassificada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao38.png)
 
-Ao se clicar no botão BR a classe correspondente da EDGV será automaticamente carregada no QGIS mostrando a feição já reclassificada como se pode ver na figura 89.
+Ao se clicar no botão `BR` a classe correspondente da EDGV será automaticamente carregada no QGIS mostrando a feição já reclassificada como se pode ver na próxima figura.
 
 ![resultado da reclassificação.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao39.png)
 
-Repetindo o processo para a RJ-145 chega-se ao resultado visto na figura .Finalizando, é possível ver a tabela de atributos das feições reclassificadas como se pode ver na figura 90.
+Repetindo o processo para a RJ-145 chega-se ao resultado visto na figura .Finalizando, é possível ver a tabela de atributos das feições reclassificadas como se pode ver abaixo.
 
 ![reclassificando a RJ-145.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao40.png)
 
-O Modo de Aquisição de Feições inicia a ferramenta "Adicionar feição" e suprime a janela de atributação da feição pois tudo já está definido conforme o botão selecionado. Sendo assim, é possível se adiquirir feições com mais velocidade.
+O `Modo de Aquisição de Feições` inicia a ferramenta ```Adicionar feição``` e suprime a janela de atributação da feição pois tudo já está definido conforme o botão selecionado. Sendo assim, é possível se adiquirir feições com mais velocidade.
 
 ## Criar Moldura
 
@@ -762,7 +762,7 @@ _
 
 Aqui é possível ver um vídeo mostrando como realizar a manipulação de feições complexas. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
-[![criando de feições complexas pelo DSG Tools](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/youtube/8TqNY5XYg_Q.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
+[![criando de feições complexas pelo DsgTools.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/youtube/8TqNY5XYg_Q.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
 
 O plugin DSG Tools permite a manipulação de feições complexas. Todo o procedimento é feito pelo uso da janela presente no canto inferior esquerdo da janela principal do QGIS. Para que esta funcionalidade seja melhor aproveitada é recomendado que seja instalado o plugin Multiple Layer Selection que permite que feições presentes em diversas camadas sejam selecionadas caso estejam sendo desenhadas no canvas do QGIS independente de seleção de camadas. 
 
