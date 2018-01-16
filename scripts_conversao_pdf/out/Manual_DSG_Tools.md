@@ -436,7 +436,7 @@ O primeiro passo para usar as ferramentas de validação é selecionar o banco d
 
 ![escolhendo um banco.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao2.png)
 
-Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 23 processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
+Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 30 (trinta) processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
 
 ### Processos Disponíveis
 
@@ -570,104 +570,130 @@ Quando finalizado, o processo levantará _flags_ para posterior intervenção do
 
 ![_flags_ indicadas pelo processo `Identificar ângulos fora de limites`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao22.png)
 
+__Identify Dangles__
+
+< TEXTO AUSENTE >
+
+__Identify Earth Coverage Gaps and Overlaps__
+
+< TEXTO AUSENTE >
+
+__Identify Layer Gaps__
+
+< TEXTO AUSENTE >
+
+__Identify Overlaps__
+
+< TEXTO AUSENTE >
+
 __Limpar geometrias__
 
 Este processo funciona com o uso do GRASS, executando os seguintes passos:
 
-- carregamento na estrutura do GRASS com o uso do snap conforme os parêmetros informados pelo operador;
-- quebra de linhas/limites em interseções e também quebra de linhas/limites que formam um loop colapsado;
+- carregamento na estrutura do GRASS com o uso do _snap_ conforme os parêmetros informados pelo operador;
+- quebra de linhas/limites em interseções e também quebra de linhas/limites que formam um _loop_ colapsado;
 - remoção de pequenos ângulos (tão pequenos que são medidos como 0°); e
 - remoção de pontas soltas.
 
-Resumindo, problemas como os presentes na figura 76 são resolvidos automaticamente gerando os resultados presentes na figura 77.
+Resumindo, problemas como os presentes na figura a seguir são resolvidos automaticamente gerando os resultados presentes na figura posterior.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao23.png)
+![feições que apresentam inconsistências.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao23.png)
+
+![feições da figura anterior após a aplicação do processo `Limpar geometrias`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao23_resultados.png)
 
 __Limpeza Topológica__
 
-Este processo é muito semelhante ao processo Limpar geometrias, porém este processo funciona com a criação de uma camada unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo Limpar geometrias.
+Este processo é muito semelhante ao processo `Limpar geometrias`, funciona, porém, com a criação de uma camada unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo `Limpar geometrias`.
 
-Os efeitos do processo podem ser vistos na figura a seguir, que representa o estado inicial das camadas selecionadas.
+A seguir, o estado inicial das camadas selecionadas:
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao24.png)
+![feições às quais serão aplicadas o processo `Limpeza Topológica`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao24.png)
+
+Os efeitos do processo podem ser vistos abaixo:
+
+![resultado do processo `Limpeza Topológica`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao24_resultados.png)
 
 Abaixo pode-se ver os parâmetros usados neste exemplo.
 
 ![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao25.png)
 
-Sendo assim, se constata que este processo é muito útil a valioso para se trabalhar com o conceito de cobertura terrestre.
+Uma aplicação recomendada para este método é a análise da cobertura terrestre.
+
+__Merge Lines__
+
+< TEXTO AUSENTE >
+
+__Overlay Elements with Areas__
+
+< TEXTO AUSENTE >
 
 __Remover feições duplicadas__
 
-Processo de remoção que funciona usando as flags levantadas pelo processo "Identificar geometrias duplicadas".
+Processo de remoção que funciona usando as _flags_ levantadas pelo processo `Identificar geometrias duplicadas`.
 
 __Remover geometrias vazias__
 
-Este processo é simples, ele funciona removendo feições cuja as geometrias são nulas. Ao término do processo é possível ver em detalhes quantas feições foram removidas abrindo-se o log de mensagens do QGIS.
+Este funciona removendo feições cujas geometrias são nulas. Ao término do processo é possível ver em detalhes quantas feições foram removidas abrindo-se o log de mensagens do QGIS.
 
 __Remover linhas pequenas__
 
-Este processo funciona removendo feições a partir das flags levantadas pelo processo "Identificar linhas pequenas".
+Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar linhas pequenas`.
 
 __Remover áreas pequenas__
 
-Este processo funciona removendo feições a partir das flags levantadas pelo processo "Identificar áreas pequenas".
+Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar áreas pequenas`.
 
-__Simplificação Douglas Peucker Topológica__
+__Simplificação Topológica de Douglas Peucker__
 
 Este processo permite que o algoritmo de simplificação Douglas Peucker seja executado de maneira topólogica em múltiplas camadas. Todas as camadas selecionadas são unificadas para formarem uma única estrutura topológica antes da execução do algoritmo. Esta unificação permite que a simplificação não gere problemas de sobreposição ou vazios entre as camadas selecionadas. Na figura abaixo é possível ver um exemplo de camadas antes da execução do algoritmo.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao26.png)
+![feições antes da execução do processo `Simplificação Topológica de Douglas Peucker`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao26.png)
 
 Os parâmetros para a execução desse processo são os presentes mostrados na figura abaixo.
 
 ![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao27.png)
 
-No caso da figura mostrada anteriormente, o resultado é o visto na figura a seguir.
+No caso da figura mostrada anteriormente, o resultado é o visto a seguir.
 
-![resultado do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao28.png)
+![resultado do processo `Simplificação Topológica de Douglas Peucker`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao28.png)
+
+__Unbuild Earth Coverage__
+
+< TEXTO AUSENTE >
 
 __Verificador de regras espaciais__
 
-Este processo necessita de uma configuração de regras topológicas para funcionar. Essa definição de regras é feita por meio da aba "Regras" na Caixa de ferramentas de validação. O acesso ao editor de regras é feito por meio do botão "Mostrar editor de regras espaciais". Ao se clicar nesse botão o diálogo presente na figura 78 será mostrado.
+Este processo necessita de uma configuração de regras topológicas para funcionar. Essa definição de regras é feita por meio da aba ```Regras``` na ```Caixa de ferramentas de validação```. O acesso ao editor de regras é feito por meio do botão `Mostrar editor de regras espaciais`. Ao se clicar nesse botão, a caixa de diálogo presente na figura abaixo será mostrado.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao28.png)
+![criação de regras de validação.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao28.png)
 
-A edição de regras é bem simples, tudo é feito a partir de seleções nos campos mostrados na figura 79.
+A edição de regras é feita conforme a figura seguinte.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao29.png)
+![edição de regras de validação já criadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao29.png)
 
-Ao fim da seleção dos valores de "Camada #1", "Necessidade", "Predicado espacial", "Camada #2" e "Cardinalidade" deve-se clicar em "Inserir Regra" para adicioná-la a lista de regras já existentes. Da mesma forma, é possível remover regras clicando-se em uma já existente e posteriormente clicando em "Remover Regra". Ao término do processo deve-se clicar em "Ok" para salvar a configuração de regras.
+Ao fim da seleção dos valores de `Camada #1`, `Necessidade`, `Predicado espacial`, `Camada #2` e `Cardinalidade` deve-se clicar em `Inserir Regra` para adicioná-la a lista de regras já existentes. Da mesma forma, é possível remover regras clicando-se em uma já existente e posteriormente clicando em `Remover Regra`. Ao término do processo deve-se clicar em `Ok` para salvar a configuração de regras.
 
-Agora resta ao operador rodar o processo para que sejam levantadas flags para cada erro levantado no verificação das regras.
-
-__Reforçador de Regras Espaciais__
-
-O reforçador de regras espaciais roda em tempo real testando as regras de relacionamento topológico para a camada corrente que está em modo edição no QGIS. Este processo funciona como o "Verificador de regras espaciais", porém gera flags em tempo real. O reforçador foi implementado tendo em vista que existe ferramenta semelhante no Gothic e, segundo os operadores entrevistados, este processo é muito útil na validação de uma carta.
-
-A ativação do reforçador é feita por meio da aba "Regras" ao clicar-se em "Iniciar/Parar Reforçador de Regras Espaciais" como se pode ver na figura 80.
-
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao30.png)
-
-A partir da ativação do reforçador, cada evento de edição na camada executado pelo operador vai disparar os testes topológicos e, caso haja erros, serão levantadas flags.
+Resta ao operador executar o processo para que sejam levantadas _flags_ para cada erro apontado pela verificação das regras estabelecidas.
 
 ### Verificando as flags levantadas pelos processos
 
-A aba "Flags" possui a tabela de flags levantada por cada processo de validação para o banco de dados selecionado. Na figura 81 vemos um exemplo de flags levantadas para o processo "Identificador de vértices próximos a arestas"
+A aba `Flags` possui a tabela de _flags_ levantadas por cada processo de validação para o banco de dados selecionado. A seguir, há um exemplo de _flags_ para o processo `Identificar geometrias duplicadas`
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao31.png)
+![exemplo de visualização _flags_ geradas](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao31.png)
 
-Na tabela de flags é possível ver a classe onde foi levantada a flag, o id da feição que deu origem a flag, a motivo da flag ter sido levantada, uma coluna que futuramente será usada para marcar se a flag já foi corrigida pelo operador e a dimensão da flag (ponto – 0, linha – 1, área – 2).
+Na tabela de _flags_ é possível ver a classe onde foi levantada a _flag_, o id da feição que deu origem a _flag_, a motivo da _flag_ ter sido levantada, uma coluna que futuramente será usada para marcar se a _flag_ já foi corrigida pelo operador e a dimensão da _flag_ (ponto – 0, linha – 1, área – 2).
 
-Para visitar a flag para inspeção do operador basta que seja clicado o botão direito do mouse em uma das flags para ver um menu com a opção "Zoom para a flag" como se pode ver na figura 82. Isso irá carregar a camada de flags e centralizará a visualização do QGIS na flag selecionada exatamente como se pode ver na figura 82.
+Para visitar a _flag_ para inspeção do operador basta que seja clicado o botão direito do mouse em uma das _flags_ para ver um menu com a opção `Zoom para a flag` como se pode ver na figura a seguir. 
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao32.png)
+![opção `Zoom para a flag`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao32.png)
+
+Isso irá carregar a camada de _flags_ e centralizará a visualização do QGIS na _flag_ selecionada.
 
 ### Histórico de Validação
 
-O histórico permite ao operador verificar todas as execuções de processos de validação informando nome do processo, o log do processo, o estado do processo ao término da execução e a data/hora do processo. O histórico é acessado pelo botão `Abrir Histórico` presenta na aba `Processos` . A figura 88 mostra um exemplo de histórico.
+O histórico permite ao operador verificar todas as execuções de processos de validação informando nome do processo, o log do processo, o estado do processo ao término da execução e a data/hora do processo. O histórico é acessado pelo botão `Abrir Histórico` presenta na aba `Processos` .
 
-![exemplo de histórico de processos.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao33.png)
+![histórico de processos.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao33.png)
 
 ## Ferramenta de (Re)Classificação de Feições
 
