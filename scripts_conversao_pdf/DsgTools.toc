@@ -22,27 +22,26 @@
 \contentsline {subsection}{\numberline {7.1}Realizar Valida\IeC {\c c}\IeC {\~a}o de Banco de Dados}{62}{subsection.7.1}
 \contentsline {subsubsection}{\numberline {7.1.1}Vis\IeC {\~a}o Geral}{63}{subsubsection.7.1.1}
 \contentsline {subsubsection}{\numberline {7.1.2}Processos Dispon\IeC {\'\i }veis}{63}{subsubsection.7.1.2}
-\contentsline {paragraph}{\nonumberline \textbf {Colar camada em camada}}{64}{section*.2}
-\contentsline {subsubsection}{\numberline {7.1.3}Verificando as flags levantadas pelos processos}{88}{subsubsection.7.1.3}
-\contentsline {subsubsection}{\numberline {7.1.4}Hist\IeC {\'o}rico de Valida\IeC {\c c}\IeC {\~a}o}{90}{subsubsection.7.1.4}
-\contentsline {subsection}{\numberline {7.2}Ferramenta de (Re)Classifica\IeC {\c c}\IeC {\~a}o de Fei\IeC {\c c}\IeC {\~o}es}{91}{subsection.7.2}
-\contentsline {subsubsection}{\numberline {7.2.1}Criando uma configura\IeC {\c c}\IeC {\~a}o de reclassifica\IeC {\c c}\IeC {\~a}o}{91}{subsubsection.7.2.1}
-\contentsline {subsubsection}{\numberline {7.2.2}Utilizando um ajuste de reclassifica\IeC {\c c}\IeC {\~a}o}{91}{subsubsection.7.2.2}
-\contentsline {subsubsection}{\numberline {7.2.3}Usando os bot\IeC {\~o}es criados}{93}{subsubsection.7.2.3}
-\contentsline {subsection}{\numberline {7.3}Criar Moldura}{96}{subsection.7.3}
-\contentsline {subsection}{\numberline {7.4}Construir Estruturas Complexas}{98}{subsection.7.4}
-\contentsline {subsection}{\numberline {7.5}Linha Cotadora}{102}{subsection.7.5}
-\contentsline {subsection}{\numberline {7.6}Visualizador de Codelist e Valores}{106}{subsection.7.6}
-\contentsline {subsection}{\numberline {7.7}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o com \IeC {\^a}ngulos retos}{106}{subsection.7.7}
-\contentsline {subsection}{\numberline {7.8}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o de c\IeC {\'\i }rculos}{107}{subsection.7.8}
-\contentsline {subsection}{\numberline {7.9}DSGTools: Ferramenta de inspe\IeC {\c c}\IeC {\~a}o de fei\IeC {\c c}\IeC {\~o}es}{107}{subsection.7.9}
-\contentsline {subsection}{\numberline {7.10}DSGTools: Inspecionar anterior}{108}{subsection.7.10}
-\contentsline {subsection}{\numberline {7.11}DSGTools: Inspecionar pr\IeC {\'o}ximo}{108}{subsection.7.11}
-\contentsline {subsection}{\numberline {7.12}DSGTools: Ferramenta de \IeC {\'A}rea M\IeC {\'\i }nima}{108}{subsection.7.12}
-\contentsline {subsection}{\numberline {7.13}DSGTools: Desenhar forma}{110}{subsection.7.13}
-\contentsline {section}{\numberline {8}Ferramentas Militares do DSG Tools}{110}{section.8}
-\contentsline {section}{\numberline {9}Ferramentas para Imagens}{110}{section.9}
-\contentsline {section}{\numberline {10}Ferramentas de Invent\IeC {\'a}rio}{111}{section.10}
-\contentsline {section}{\numberline {11}Instalador de Modelos e Scripts}{117}{section.11}
-\contentsline {section}{\numberline {12}Converter Banco de Dados}{118}{section.12}
-\contentsline {section}{\numberline {13}Requisitos M\IeC {\'\i }nimos do Plugin DSG Tools}{121}{section.13}
+\contentsline {subsubsection}{\numberline {7.1.3}Verificando as flags levantadas pelos processos}{87}{subsubsection.7.1.3}
+\contentsline {subsubsection}{\numberline {7.1.4}Hist\IeC {\'o}rico de Valida\IeC {\c c}\IeC {\~a}o}{89}{subsubsection.7.1.4}
+\contentsline {subsection}{\numberline {7.2}Ferramenta de (Re)Classifica\IeC {\c c}\IeC {\~a}o de Fei\IeC {\c c}\IeC {\~o}es}{90}{subsection.7.2}
+\contentsline {subsubsection}{\numberline {7.2.1}Criando uma configura\IeC {\c c}\IeC {\~a}o de reclassifica\IeC {\c c}\IeC {\~a}o}{90}{subsubsection.7.2.1}
+\contentsline {subsubsection}{\numberline {7.2.2}Utilizando um ajuste de reclassifica\IeC {\c c}\IeC {\~a}o}{90}{subsubsection.7.2.2}
+\contentsline {subsubsection}{\numberline {7.2.3}Usando os bot\IeC {\~o}es criados}{92}{subsubsection.7.2.3}
+\contentsline {subsection}{\numberline {7.3}Criar Moldura}{95}{subsection.7.3}
+\contentsline {subsection}{\numberline {7.4}Construir Estruturas Complexas}{97}{subsection.7.4}
+\contentsline {subsection}{\numberline {7.5}Linha Cotadora}{101}{subsection.7.5}
+\contentsline {subsection}{\numberline {7.6}Visualizador de Codelist e Valores}{105}{subsection.7.6}
+\contentsline {subsection}{\numberline {7.7}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o com \IeC {\^a}ngulos retos}{105}{subsection.7.7}
+\contentsline {subsection}{\numberline {7.8}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o de c\IeC {\'\i }rculos}{106}{subsection.7.8}
+\contentsline {subsection}{\numberline {7.9}DSGTools: Ferramenta de inspe\IeC {\c c}\IeC {\~a}o de fei\IeC {\c c}\IeC {\~o}es}{106}{subsection.7.9}
+\contentsline {subsection}{\numberline {7.10}DSGTools: Inspecionar anterior}{107}{subsection.7.10}
+\contentsline {subsection}{\numberline {7.11}DSGTools: Inspecionar pr\IeC {\'o}ximo}{107}{subsection.7.11}
+\contentsline {subsection}{\numberline {7.12}DSGTools: Ferramenta de \IeC {\'A}rea M\IeC {\'\i }nima}{107}{subsection.7.12}
+\contentsline {subsection}{\numberline {7.13}DSGTools: Desenhar forma}{109}{subsection.7.13}
+\contentsline {section}{\numberline {8}Ferramentas Militares do DSG Tools}{109}{section.8}
+\contentsline {section}{\numberline {9}Ferramentas para Imagens}{109}{section.9}
+\contentsline {section}{\numberline {10}Ferramentas de Invent\IeC {\'a}rio}{110}{section.10}
+\contentsline {section}{\numberline {11}Instalador de Modelos e Scripts}{116}{section.11}
+\contentsline {section}{\numberline {12}Converter Banco de Dados}{117}{section.12}
+\contentsline {section}{\numberline {13}Requisitos M\IeC {\'\i }nimos do Plugin DSG Tools}{120}{section.13}

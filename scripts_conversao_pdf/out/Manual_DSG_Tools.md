@@ -1,6 +1,6 @@
 
 # Home
-Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico https://github.com/dsgoficial/DsgTools/wiki.
+Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico [](https://github.com/dsgoficial/DsgTools/wik)i.
 
 _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
 
@@ -303,12 +303,9 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 
 ![ferramentas de banco de dados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
 
-_- Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
-_
-
 ## Criar PostGIS
 
-_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSG Tools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não poderão ser acessadas normalmente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
+_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DsgTools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não serão traduzidas adequadamente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
 
 A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 
@@ -346,9 +343,9 @@ A criação de bancos com esta opção é feita com a seleção de um arquivo __
 
 O arquivo __.csv__ com os nomes dos bancos deve possuir um nome de banco por linha.
 
-A figura abaixo mostra um exemplo de seleção de parâmetros para criação de bancos. Vale lembrar que caso os nomes dos bancos sejam MI's (como no exemplo abaixo) as molduras serão automaticamente criadas para agilizar o processo de criação de áreas de trabalho.
+A figura abaixo mostra um exemplo de seleção de parâmetros para criação de bancos. Vale lembrar que caso os nomes dos bancos sejam MI (como no exemplo abaixo) as molduras serão automaticamente criadas para agilizar o processo de criação de áreas de trabalho.
 
-![exemplo de parâmetros para a criação de bancos em lote a partir de arquivo .CSV.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png)
+![exemplo de parâmetros para a criação de bancos em lote a partir de arquivo ___.csv___.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png)
 
 ### Criar bancos de dados baseados em um padrão autoincrementado
 
@@ -420,7 +417,7 @@ O plugin permite a visualização de:
 * __Camadas de cobertura__: estão disponíveis as coberturas terrestres Landsat 7 e RapidEye; e
 * __Índices de Produtos__: arquivos raster ilustrando as cartas topográficas e vetoriais disponíveis no BDGEx do território brasileiro nas escalas 1:25.000 a 1:250.000.
 
-![acesso ao BDGEx pelo DSG Tools](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/5-bdgex/bdgex1.png)
+![acesso ao BDGEx pelo DsgTools.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/5-bdgex/bdgex1.png)
 
 \pagebreak[1]
 
@@ -445,7 +442,7 @@ Com a seleção do banco de dados desejado é possível ver a lista de processos
 
 Todos os processos funcionam em todas as camadas existente no banco de dados selecionado. Existem processos de identificação de erros e processos de correção de erros.
 
-Os processos de identificação apenas levantam flags (erros marcados para posterior análise do operador) enquanto que os processos de correção executam modificações nas camadas, deixando-as em modo edição para posterior ratificação (ou não) de correção pelo operador.
+Os processos de identificação apenas levantam _flags_ (erros marcados para posterior análise do operador) enquanto que os processos de correção executam modificações nas camadas, deixando-as em modo edição para posterior ratificação (ou não) de correção pelo operador.
 
 A figura seguinte mostra os processos disponíveis e o botão para rodar os processos em destaque.
 
@@ -453,9 +450,9 @@ A figura seguinte mostra os processos disponíveis e o botão para rodar os proc
 
 Todos os processos necessitam de parâmetros para serem executados, eles são diferentes de acordo com cada processo, com exceção da seleção de classes. Os processos podem ser rodados em um conjunto de classes, permitindo ao usuário do DsgTools mais rapidez na correção de problemas específicos de uma dada classe.
 
-#### __Colar camada em camada__
+__Colar camada em camada__
 
-Este processo atrai uma camada para outra camada, ou seja, funciona entre camadas. Este processo é util para garantir a resolução de problemas de sobreposição e vazios (gaps) entre as camadas selecionadas. O processo necessita que uma classe seja determinada como referência, desta forma todas as feições da outra classe serão atraídas para a referência. A figura abaixo mostra problemas de vazio entre camadas.
+Este processo atrai uma camada para outra camada, ou seja, funciona entre camadas. Este processo é util para garantir a resolução de problemas de sobreposição e vazios (_gaps_) entre as camadas selecionadas. O processo necessita que uma classe seja determinada como referência, desta forma todas as feições da outra classe serão atraídas para a referência. A figura abaixo mostra problemas de vazio entre camadas.
 
 ![problemas de gap e sobreposição.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao4.png)
 
@@ -463,21 +460,21 @@ Para resolver este problema o processo será rodado com os parâmetros presentes
 
 ![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao5.png)
 
-O resultado pode ser visto na figura abaixo.
+O resultado pode ser visto na próxima figura.
 
 ![problema resolvido.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao6.png)
 
 __Colar geometrias__
 
-Processo que usa o GRASS de forma semelhante ao "Limpar geometrias", porém ele apenas executa o snap. Este processo funciona dentro de uma camada e não entre camadas. Na figura abaixo podemos ver uma geometria com erro de aquisição.
+Processo que usa o GRASS de forma semelhante ao "Limpar geometrias", porém ele apenas executa o _snap_. Este processo funciona dentro de uma camada, não entre camadas. Na figura abaixo podemos ver uma geometria com erro de aquisição.
 
 ![geometria com erro.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao7.png)
 
-Após rodar o processo o resultado é o seguinte com os parâmetros da figura 61 temos o resultado apresentado na figura 62.
+Após rodar o processo o resultado é o seguinte com os parâmetros da figura seguinte temos o resultado apresentado na figura abaixo desta.
 
 ![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao8.png)
 
-![geometria após o Colar (Snap).](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao9.png)
+![geometria após o Colar (_Snap_).](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao9.png)
 
 __Colar linhas na moldura__
 
@@ -485,13 +482,13 @@ O processo de colar linhas na moldura prolonga linhas e faz o snap das mesmas pa
 
 ![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao10.png)
 
-O funcionamento do processo trabalha em situações como a presente na figura 64.
+O funcionamento do processo trabalha em situações como a presente na imagem seguinte.
 
-![funcionamento do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao11.png)
+![funcionamento do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao11_.png)
 
-Gerando o resultado presente na figura 65.
+Gerando o resultado a seguir.
 
-![resultado do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao12.png)
+![resultado do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao12_.png)
 
 __Colar na grade__
 
@@ -511,69 +508,67 @@ Esse processo separa multigeometrias facilitando o processamento das mesmas pelo
 
 __Fechar polígonos de Cobertura Terrestre__
 
-Para este processo funcionar é necessário que já haja uma configuração de cobertura terrestra já existente para o banco de dados selecionado. O processo de configuração de cobertura terrestre pode ser visto em Cobertura Terrestre.
+Para este processo funcionar é necessário que exista uma configuração de cobertura terrestra para o banco de dados selecionado. O processo de configuração de cobertura terrestre pode ser visto em no tópico `Cobertura Terrestre`.
 
-O processo funciona realizando a criação de polígonos delimitados por feições lineares conforme estipulado na configuração de cobertura terrestre. Para cada área criada é feita a verificação da existência ou não de centróides (feições pontuais que contém os atributos da área delimitada). Caso haja apenas um centróide todos os atributos são copiados para a classe correspondente, finalizando a criação do polígono componente da cobertura terrestre. Caso não haja centróide ou haja centróides conflitantes em uma mesma área há a criação de flags para posterior intervenção do operador.
+O processo funciona realizando a criação de polígonos delimitados por feições do tipo "linha", conforme estipulado na configuração de cobertura terrestre. Para cada área criada é feita a verificação da existência ou não de centróides (feições pontuais que contém os atributos da área delimitada). Caso haja apenas um centróide todos os atributos são copiados para a classe correspondente, finalizando a criação do polígono componente da cobertura terrestre. Caso não haja centróide, ou haja centróides conflitantes em uma mesma área, há a criação de _flags_ para posterior intervenção do operador.
 
-A figura 67 mostra um exemplo de uso da ferramenta.
+A figura a seguir mostra um exemplo de uso da ferramenta.
 
 ![comparativo antes e depois do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao14.png)
 
 __Forçar validade de geometrias__
 
-![comparativo antes e depois do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao15.png)
+Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda em todas as feições levantadas pelo processo "Identificar geometrias inválidas". A seguir, mostram-se o antes e depois do processo para dois casos de autointerseção.
 
-Esse processo funciona com o uso da função ST_MakeValid do PostGIS. Ele roda em todas as feições levantadas pelo processo "Identificar geometrias inválidas". A figura 68 mostra o antes e depois do processo para um caso de auto interseção.
+![exemplo 1 de erro de autoinserção e resultado do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao15.png)
 
-![comparativo antes e depois do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao16.png)
+![exemplo 2 de erro de autoinserção e resultado do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao16.png)
 
 __Identificar geometrias duplicadas__
 
-Processo que identifica geometrias repetidas no banco de dados. Para cada geometria duplicada é levantada uma flag.
+Processo que identifica geometrias repetidas no banco de dados. Para cada geometria duplicada é levantada uma _flag_.
 
 __Identificar geometrias inválidas__
 
-Este processo funciona com o uso da função ST_IsValid do PostGIS. Sendo assim, polígonos com auto interseção ou conforme os presentes na figura 69 são inválidos e, portanto, identificados por meio de flags.
-
-![comparativo antes e depois do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao17.png)
+Este processo funciona com o uso da função `ST\_IsValid` do PostGIS. Sendo assim, polígonos com autointerseção ou conforme as figuras do método `Forçar validade de geometrias` são inválidos e, portanto, identificados por meio de _flags_.
 
 __Identificar geometrias não simples__
 
-O processo funciona gerando flags para geometrias não simples. O conceito pode ser visto na figura 70 onde os elementos (b) e (d) são não simples e os elementos (a) e (c) são simples.
+O processo funciona gerando _flags_ para geometrias não simples. O conceito pode ser visto na próxima imagem, onde as feições (b) e (d) são não simples e as (a) e (c), são simples.
 
-![comparativo antes e depois do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao17.png)
+![exemplos de geometrias simples e não simples.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao17.png)
 
 __Identificar linhas pequenas__
 
-Este processo funciona de maneira simples, ele apenas identifica, de acordo com um comprimento limite, linhas pequenas e levanta flags para cada uma delas.
+Este processo funciona de maneira simples: identifica, de acordo com um comprimento limite, linhas pequenas e levanta _flags_ para cada uma delas.
 
-__Identificador de vértices próximos a arestas__
+__Identificar vértices próximos a arestas__
 
-Este processo necessita da entrada de uma tolerância pelo operador para identificar os vértices que são considerados errôneos por estarem muito próximo a arestas. A entrada da tolerância é feita por meio da janela da figura 71 que é mostrada ao operador no momento da execução do processo.
+Este processo necessita da entrada de uma tolerância pelo operador para identificar os vértices que são considerados errôneos por estarem muito próximo a arestas. A entrada da tolerância é feita por meio da janela da próxima figura que é mostrada ao operador no momento da execução do processo.
 
-![parâmetros do processo Vértices Próximos a Arestas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao18.png)
+![parâmetros do processo `Identificar vértices próximos a arestas`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao18.png)
 
-O funcionamento pode ser exemplificado com o uso da feição mostrada na figura 72. O vértice em destaque com o quadrado amarelo será identificado e levantado como flag por estar a uma distância menor que a tolerância da aresta presente logo abaixo dele.
+O funcionamento pode ser exemplificado com o uso da feição mostrada na figura seguinte. O vértice em destaque com o quadrado amarelo será identificado e levantado como _flag_ por estar a uma distância menor que a tolerância da aresta presente logo abaixo dele.
 
 ![funcionamento do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao19.png)
 
 __Identificar áreas pequenas__
 
-Processo que funciona exatamente como o "Identificar linhas pequenas", porém a tolerância usada é a área mínima a ser usada.
+Processo que funciona exatamente como o `Identificar linhas pequenas`, porém a tolerância usada é a área mínima a ser comparada.
 
 __Identificar ângulos fora de limites__
 
-Este processo funciona identificando vértices de feições do tipo linha e área que formam ângulos fora de um limite pré-estabelecido. Este limite deve ser entrado pelo operador no momento de execução do processo. Na figura 73 pode-se ver a entrada do valor de 10° como limite.
+Este processo funciona identificando vértices de feições do tipo linha e área que formam ângulos fora de um limite pré-estabelecido. Este limite deve ser fornecido pelo operador no momento de execução do processo. Abaixo, pode-se ver a entrada do valor de 10° como limite.
 
 ![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao20.png)
 
-Considere que as feições analisadas são conforme a figura 74.
+Considere que a feição analisada será a da próxima figura.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao21.png)
+![feição a ser analisada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao21.png)
 
-Quando finalizado, o processo levantará flags para posterior intervenção do operador marcando os vértices mostrados na figura 75.
+Quando finalizado, o processo levantará _flags_ para posterior intervenção do operador, marcando os vértices mostrados na figura abaixo.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao22.png)
+![_flags_ indicadas pelo processo `Identificar ângulos fora de limites`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao22.png)
 
 __Limpar geometrias__
 
@@ -736,7 +731,7 @@ O banco de dados selecionado será utilizado para a criação da moldura. No cas
 
 ## Construir Estruturas Complexas
 
-_- Observação: Esta ferramenta não é acessada pela aba "DSG Tools" no QGIS. Caso este menu não esteja aberto, marcar a caixa `Complexo` no menu `Exibir` -> `Painéis`. 
+_- Observação: Esta ferramenta não é acessada pela aba `Ferramentas DSG` no QGIS. Caso este menu não esteja aberto, marcar a caixa `Complexo` no menu `Exibir` -> `Painéis`. 
 _
 
 Aqui é possível ver um vídeo mostrando como realizar a manipulação de feições complexas. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.

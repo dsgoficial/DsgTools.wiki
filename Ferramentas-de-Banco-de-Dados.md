@@ -2,13 +2,9 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 
 ![ferramentas de banco de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
 
-```diff 
-- Observação: o nome do banco de dados, obrigatoriamente, deve ser em letras minúsculas.
-```
-
 ## Criar PostGIS
 
-_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSG Tools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não poderão ser acessadas normalmente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
+_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DsgTools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não serão traduzidas adequadamente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
 
 A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 
@@ -46,9 +42,9 @@ A criação de bancos com esta opção é feita com a seleção de um arquivo __
 
 O arquivo __.csv__ com os nomes dos bancos deve possuir um nome de banco por linha.
 
-A figura abaixo mostra um exemplo de seleção de parâmetros para criação de bancos. Vale lembrar que caso os nomes dos bancos sejam MI's (como no exemplo abaixo) as molduras serão automaticamente criadas para agilizar o processo de criação de áreas de trabalho.
+A figura abaixo mostra um exemplo de seleção de parâmetros para criação de bancos. Vale lembrar que caso os nomes dos bancos sejam MI (como no exemplo abaixo) as molduras serão automaticamente criadas para agilizar o processo de criação de áreas de trabalho.
 
-![exemplo de parâmetros para a criação de bancos em lote a partir de arquivo .CSV.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png)
+![exemplo de parâmetros para a criação de bancos em lote a partir de arquivo ___.csv___.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png)
 
 ### Criar bancos de dados baseados em um padrão autoincrementado
 
