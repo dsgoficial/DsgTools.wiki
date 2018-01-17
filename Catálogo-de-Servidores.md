@@ -109,7 +109,7 @@ Após terminar de editar o modelo basta clicar em Salvar mudanças no perfil par
 
 ![modelo de permissão disponível.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/16-catalogo_de_servidores.png)
 
-Para seguir, resta aplicar o modelo de permissões criado a algum usuário, para tanto deve se clicar com o botão direito do mouse no modelo criado para ter acesso a opção `Gerenciar Permissões de Usuários` .
+Para seguir, resta aplicar o modelo de permissões criado a algum usuário, para tanto deve se clicar com o botão direito do mouse no modelo criado para ter acesso à opção `Gerenciar Permissões de Usuários` .
 
 ![gerenciando permissões de usuário.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/17-catalogo_de_servidores.png)
 
