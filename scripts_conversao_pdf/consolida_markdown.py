@@ -36,7 +36,7 @@ with open('./out/consolidado.md', 'wb') as out:
                 subs = """Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é \
 disponibilizado online por meio do endereço eletrônico [https://github.com/dsgoficial/DsgTools/wiki](https://github.com/dsgoficial/DsgTools/wiki).\n
 _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._\n\n 
-Abaixo os links para o PDF atualizado e API do plugin.\n"""
+Abaixo, os links para o PDF atualizado e API do plugin.\n"""
                 lines = f.read().replace(line, subs)
                 out.write(lines)           
             else:
