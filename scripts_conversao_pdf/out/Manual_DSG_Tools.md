@@ -742,102 +742,116 @@ O `Modo de Aquisição de Feições` inicia a ferramenta ```Adicionar feição``
 
 ## Criar Moldura
 
-_- Observação: Em caso de se usar BD Spatialite, em vez de selecionar a conexão, é feita a seleção do arquivo SQLite.
+_- Observação: Para bancos SpatiaLite, em vez de selecionar a conexão, seleciona-se o arquivo SQLite.
 _
 
-Aqui é possível ver um vídeo mostrando como realizar a criação de molduras. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
+No vídeo a seguir, há um exemplo de criação de molduras. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
 [![criando moldura pelo DSG Tools](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/youtube/sVZNHka-r2g.jpg)](http://www.youtube.com/watch?v=sVZNHka-r2g)
 
-A funcionalidade de criar moldura permite a criação de uma área de trabalho para a carta que será trabalhada de acordo com o índice de nomenclatura informado pelo usuário (INOM). É possível ainda utilizar o campo MI (mapa índice) ou MIR (mapa índice reduzido). Da mesma forma é possível utilizar o campo MIR (mapa índice reduzido) para que automaticamente o campo INOM seja ajustado.
+A funcionalidade de criar moldura permite a criação de uma área de trabalho para a carta que será trabalhada de acordo com o índice de nomenclatura informado pelo usuário (INOM). É possível, ainda, utilizar o campo MI (mapa índice) ou MIR (mapa índice reduzido). A partir destes códigos, o campo INOM é ajustado automaticamente.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao41.png)
+![criação de uma moldura.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao41.png)
 
-O banco de dados selecionado será utilizado para a criação da moldura. No caso do PostGIS a moldura fica presente na camada `aux_moldura_a` presente no schema público ( `public` ). No caso do Spatialite a moldura fica salva diretamente na camada `aux_moldura_a` . 
+A moldura será criada no banco de dados selecionado. No caso do PostGIS, a moldura fica presente na camada `aux_moldura_a` presente no _schema_ público ( `public` ). No caso do SpatiaLite a moldura fica salva diretamente na camada `aux_moldura_a` . 
 
-## Construir Estruturas Complexas
+## Construir estruturas complexas
 
-_- Observação: Esta ferramenta não é acessada pela aba `Ferramentas DSG` no QGIS. Caso este menu não esteja aberto, marcar a caixa `Complexo` no menu `Exibir` -> `Painéis`. 
-_
-
-Aqui é possível ver um vídeo mostrando como realizar a manipulação de feições complexas. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
+O próximo vídeo mostra como realizar a manipulação de feições complexas. Em seguida, há definições de conceitos relacionados.
 
 [![criando de feições complexas pelo DsgTools.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/youtube/8TqNY5XYg_Q.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
 
-O plugin DSG Tools permite a manipulação de feições complexas. Todo o procedimento é feito pelo uso da janela presente no canto inferior esquerdo da janela principal do QGIS. Para que esta funcionalidade seja melhor aproveitada é recomendado que seja instalado o plugin Multiple Layer Selection que permite que feições presentes em diversas camadas sejam selecionadas caso estejam sendo desenhadas no canvas do QGIS independente de seleção de camadas. 
+O plugin DsgTools permite a manipulação de feições complexas. Esta ferramenta pode ser acessada conforme a figura abaixo (além de `Ferramentas DSG` > `Ferramentas de Produção` > `Construir estruturas complexas`).
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao42.png)
+![acessando a ferramenta de manipulação de feições complexas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao42.png)
 
-< REVISÃO!!! >
-Inicialmente as camadas que serão trabalhadas devem ser carregadas no QGIS com o uso do Carrega por Classe ou do Carrega por Categoria. Os bancos de dados referentes às camadas carregadas serão listados no campo  `Banco de Dados`  ao se clicar no botão  `Carrega Bancos` . Um dos bancos de dados listados deve ser selecionado, este banco de dados será utilizado para criar/gerenciar os complexos. Posteriormente uma classe de complexos deve ser selecionada no campo `Classe Complexa` .
+Inicialmente, as camadas que serão trabalhadas devem ser carregadas no QGIS. No campo `Banco de Dados`, seleciona-se o banco de dados a ser utilizado, ratificando-o clicando no botão  `Carrega Bancos`. Um dos bancos de dados listados deve ser selecionado, este banco de dados será utilizado para criar/gerenciar os complexos. Posteriormente uma classe de complexos deve ser selecionada no campo `Classe Complexa` .
 
-Com o banco e a classe complexa selecionados é possível gerenciar (botão  `Gerenciar` ) os complexos. Neste diálogo é possível criar, remover e atualizar os complexos existentes como se pode ver na figura abaixo.
+![menu `Construir estruturas complexas`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao42_.png)
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao42.png)
+Com o banco e a classe complexa selecionados, é possível gerenciar (botão  `Gerenciar` ) os complexos.  Neste diálogo é possível criar, remover e atualizar os complexos existentes como se pode ver na figura abaixo.
 
-Com a criação/atualização com sucesso de um complexo é possível que feições sejam associadas a ele. Primeiramente as feições que se deseja associar devem ser selecionadas. O complexo que se deseja associar deve ser selecionado na árvore de complexos presente no diálogo. Posteriormente é necessário clicar o botão  `Associar` . 
+![criação de feição complexa.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao43.png)
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao43.png)
+Com a criação (botão `Adicionar Complexo`) e atualização (`Atualizar Tabela`) com sucesso de um complexo é possível que feições sejam associadas a ele. Primeiramente, as feições que se deseja associar devem ser selecionadas. Como, possivelmente, são feições de camadas distintas, recomenda-se o uso da ferramenta `DSG Tools: Seletor Genérico`. O complexo que se deseja associar deve ser selecionado na árvore de complexos presente no diálogo. Posteriormente é necessário clicar o botão  `Associar` . 
+
+![seleção das feições e botão `Associar` destacado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao43_.png)
 
 O resultado de uma associação feita com sucesso pode ser visto na figura abaixo.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao44.png)
+![associação de elementos a uma feição complexa.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao44.png)
 
- De forma correlata é possível desassociar feições de um complexo clicando-se no botão  `Desassociar` .
+ De forma correlata é possível desassociar feições de um complexo selecionando-se a feição primária a ser desassociada e clicando-se no botão `Desassociar`.
 
-Como funcionalidade de inspeção é possível se utilizar o botão  `Aproximar`  para realizar o zoom na feição complexa levando em consideração o retângulo envolvente de todas as feições associadas ao complexo em questão. 
+Como funcionalidade de inspeção é possível se utilizar o botão  `Aproximar`  para realizar o _zoom_ na feição complexa levando em consideração o retângulo envolvente de todas as feições associadas ao complexo em questão. 
 
 ## Linha Cotadora
 
-A linha cotadora permite que sejam atribuídos valores de cota para curvas de nível de maneira simples e eficiente. Para usar a ferramenta ser utilizada o usuário deve clicar no botão  `Linha Cotadora`  diretamente na barra de ferramentas pelo menu  `Ferrametas DSG-Ferramentas Vetoriais-Linha Cotadora` . Também é possível acessar a ferramenta pelo ícone apresentado na figura abaixo.
+A linha cotadora permite que sejam atribuídos valores de cota para curvas de nível de maneira simples e eficiente. Para usar a ferramenta ser utilizada o usuário deve clicar no botão  `Linha Cotadora`  diretamente na barra de ferramentas pelo menu `Ferrametas DSG` > `Ferramentas Vetoriais` > `Linha Cotadora`. Também é possível acessar a ferramenta pelo ícone apresentado na figura abaixo.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao45.png)
+![acessando a ferramenta `Linha Cotadora`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao45.png)
 
-Ao se clicar no botão da ferramenta uma nova janela aparecerá na parte inferior da área de desenho do QGIS. Nesta janela o usuário deverá definir qual a camada de curva de nível, qual o campo que deverá ser atualizado e definir o espaçamento das cotas.
+Ao se clicar no botão da ferramenta, uma nova janela aparecerá na parte inferior da área de desenho do QGIS. Nesta janela o usuário deverá definir qual a camada de curva de nível, qual o campo que deverá ser atualizado e definir o espaçamento das cotas.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao46.png)
+![menu da ferramenta `Linha Cotadora`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao46.png)
 
-Abaixo pode-se ver um exemplo de ajustes para camadas de curvas de nível criadas em bancos pelo DsgTools.
+Abaixo, pode-se ver um exemplo de ajustes para camadas de curvas de nível criadas em bancos pelo DsgTools.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao47.png)
+![parâmetros utilizados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao47.png)
 
 Ao se clicar no botão, a ferramenta de linha cotadora estará ativa. Ela funciona de maneira similiar a ferramentas de medição de distâncias. O usuário deve clicar na tela e criar uma linha. A linha é encerrada com o botão direito do mouse. Deve-se ter em consideração que a primeira curva de nível utilizada já deve ter a sua cota definida pelo usuário. Isso ocorre pois a primeira linha é usada como referência para a atualização das outras curvas de nível.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao48.png)
+![`Linha Cotadora` sendo aplicada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao48.png)
 
-Havendo sucesso a seguinte mensagem aparecerá na tela.
+A partir da cota da primeira linha cruzada pela `Linha Cotadora`, as que são cruzadas têm sua cota atualizada somando-se sempre o espaçamento fornecido à cota da última linha cruzada pela `Linha Cotadora`.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao49.png)
+Havendo-se sucesso a seguinte mensagem aparecerá na tela.
+
+![cotas atualizadas com êxito.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao49.png)
 
 ## Visualizador de Codelist e Valores
 
-< TEXTO AUSENTE >
+Ferramenta que permite acessar o dicionário de domínios dos atributos das classes, isto é, que contém a "tradução" dos valores associados aos atributos das classes. 
+
+Para tanto, o usuário deve estar com a camada a ser analisada ativa. Após isso, a janela da figura a seguir abrirá e o usuário poderá escolher o atributo a ser traduzido por meio da caixa _dropdown_ destacada.
+
+![dicionário do atributo ```asb_dep_abast_agua_p``` da classe ```situacaofisica```.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao56.png) 
 
 ## DSGTools: Ferramenta de aquisição com ângulos retos
 
-< TEXTO AUSENTE >
+Com esta ferramenta, pode-se adquirir vértices consecutivos de polígonos que formam segmentos de ângulos retos entre si. Para tanto, o usuário deve estar com a camada a ser analisada ativa e o modo de edição iniciado.
+
+![aquisição de feição com ângulo reto.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao57.png)
+
+Caso haja segmentos não retos na mesma feição, basta segurar a tecla ```CTRL``` que, enquanto estiver pressionada, ignorará o comportamento da feição.
+
+![ângulo não reto em uma feição sendo adquirido com a ferramenta `DSGTools: Ferramenta de aquisição com ângulos retos`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao58.png)
+
+Por fim, finaliza-se a criação de uma feição de forma usual, clicando-se com o botão direito.
+
+![feição adquirida.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao59.png)
 
 ## DSGTools: Ferramenta de aquisição de círculos
 
-< TEXTO AUSENTE >
+Tal qual a ferramenta `DSGTools: Ferramenta de aquisição com ângulos retos`, porém esta é utilizada para adquirir feições circulares. Inicia-se com o botão esquerdo do _mouse_, que será o centro do círculo e termina com o botão direito do _mouse_, após mover o mouse até que a feição tome o tamanho desejado. 
 
 ## DSGTools: Ferramenta de inspeção de feições
 
-Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é simples e apenas necessita que o operador clique no botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DSGTools.
+Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é iniciado pelo clique no botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DsgTools.
 
 Ao clicar no botão será possível ver o seguintes botões: 
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao50.png)
+![ferramenta `DSGTools: Ferramenta de inspeção de feições`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao50.png)
 
-Ao se definir os parâmetros e clicando-se em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) ou ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) é possível iterar sobre as feições. Também é possível definir a escala de trabalho e o ID da feição manualmente, assim como iterar somente sobre as feções selecionadas da camada atual.
+Ao se definir os parâmetros e clicando-se em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) ou ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) é possível iterar sobre as feições. Também é possível definir a escala de trabalho e o ID da feição manualmente.
 
 ## DSGTools: Inspecionar anterior
 
-< TEXTO AUSENTE >
+É o botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
 
 ## DSGTools: Inspecionar próximo
 
-< TEXTO AUSENTE >
+É o botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
 
 ## DSGTools: Ferramenta de Área Mínima
 
@@ -845,19 +859,17 @@ Esta é uma ferramenta voltada para a aquisição vetorial de acordo com a ET-AD
 
 Ao clicar no botão será possível ver o seguintes botões:
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao51.png)
+![ferramenta `DSGTools: Ferramenta de Área Mínima`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao51.png)
 
-Ao se definir os parâmetros e clicando-se em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_area_minima.png) é possível ver a forma selecionada sendo desenhada sobre a área de desenho do QGIS. Qualquer feição completamente dentro da forma deve ser adquirida como ponto, caso contrário, deve ser adquirida como área. Na figura é possivel ver um exemplo de parâmetros. 
+Ao se definir os parâmetros e clicando-se em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_area_minima.png) é possível ver a forma selecionada sendo desenhada sobre a área de desenho do QGIS. Qualquer feição completamente dentro da forma deve ser adquirida como ponto, caso contrário, deve ser adquirida como área.
 
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao52.png)
+Na figura a seguir, vemos um exemplo de uso ao se medir se a construção em questão deve ser adquirida como área ou ponto.
 
-Na figura vemos um exemplo de uso ao se medir se a construção em questão deve ser adquirida como área ou ponto.
-
-![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao53.png)
+![verificação de construção no terreno.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/producao52.png)
 
 ## DSGTools: Desenhar forma
 
-< TEXTO AUSENTE >
+É o botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/6-ferramenta_de_producao/botao_ferramenta_area_minima.png) da ferramenta `DSGTools: Ferramenta de Área Mínima`.
 
 \pagebreak[1]
 
