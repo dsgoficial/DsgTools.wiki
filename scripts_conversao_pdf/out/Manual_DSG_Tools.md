@@ -195,17 +195,21 @@ Da mesma forma, selecione as linhas que fecham a cobertura terrestre e clique em
 
 Para finalizar selecione quais delimitadores de fato fecham as áreas da cobertura terrestre clicando nas caixa de seleção mostradas na figura 29. Para finalizar clique em `Terminar` para voltar.
 
+
 **Apagar ajuste**
 
 A opção de apagar ajuste permite apagar os ajustes já criados, basta selecionar os ajustes que se deseja apagar e clicar em `OK`.
+
 
 **Instalar ajustes nos bancos selecionados**
 
 Permite instalar os ajustes já criados nos bancos selecionados.
 
+
 **Desinstalar ajustes nos bancos selecionados**
 
 Permite desinstalar os ajustes já criados nos bancos selecionados.
+
 
 **Manipulando ajustes de permissão nos bancos de maneira individual**
 
@@ -214,6 +218,7 @@ Permite desinstalar os ajustes já criados nos bancos selecionados.
 ![opções de cobertura terrestre para o banco selecionado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/30-catalogo_de_servidores.png)
 
 Ao se clicar em Manage settings from selected database é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
+
 
 **Menu dos ajustes instalados**
 
@@ -227,6 +232,7 @@ O menu contém as seguintes opções:
 2. clone selected setting: Cria uma cópia do ajuste de cobertura terrestre. Funciona como uma criação, porém partindo de um ajuste já criado;
 3. uninstall selected setting: Desinstala o ajuste do banco em que está instalado; e
 4. delete selected setting: Faz o mesmo que a opção 3, porém remove o ajuste não sendo mais possível utilizá-lo.
+
 
 **Importação/Exportação**
 
@@ -259,17 +265,21 @@ Finalizando a criação da configuração de reclassificação basta ao usuário
 
 ![acessando o ajuste de reclassificação.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/2-catalogo_de_servidores/34-catalogo_de_servidores.png)
 
+
 **Apagar ajuste**
 
 A opção de apagar ajuste permite apagar os ajustes já criados, basta selecionar os ajustes que se deseja apagar e clicar em OK.
+
 
 **Instalar ajustes nos bancos selecionados**
 
 Permite instalar os ajustes já criados nos bancos selecionados.
 
+
 **Desinstalar ajustes nos bancos selecionados**
 
 Permite desinstalar os ajustes já criados nos bancos selecionados.
+
 
 **Manipulando ajustes de reclassificação nos bancos de maneira individual**
 
@@ -279,6 +289,7 @@ Permite desinstalar os ajustes já criados nos bancos selecionados.
 
 Ao se clicar em `Manage settings from selected database` é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
 
+
 **Menu dos ajustes instalados**
 
 Para se acessar o menu dos ajustes de reclassificação de feições é necessário clicar com o botão direito no ajuste instalado. O menu pode ser visto na figura a seguir.
@@ -287,14 +298,14 @@ Para se acessar o menu dos ajustes de reclassificação de feições é necessá
 
 O menu contém as seguintes opções:
 
-1. **Update selected setting**: permite modificar o ajuste de cobertura terrestre;
-2. **Clone selected setting**: cria uma cópia do ajuste de cobertura terrestre. Funciona como uma criação, porém partindo de um ajuste já criado;
-3. **Uninstall selected setting on all selected databases**: desinstala o ajuste dos bancos selecionados; e
-4. **Delete selected setting**: faz o mesmo que a opção 3, porém remove o ajuste não sendo mais possível utilizá-lo.
+1. `Update selected setting`: permite modificar o ajuste de cobertura terrestre;
+2. `Clone selected setting`: cria uma cópia do ajuste de cobertura terrestre. Funciona como uma criação, porém partindo de um ajuste já criado;
+3. `Uninstall selected setting on all selected databases`: desinstala o ajuste dos bancos selecionados; e
+4. `Delete selected setting`: faz o mesmo que a opção 3, porém remove o ajuste não sendo mais possível utilizá-lo.
 
 **Importação/Exportação**
 
-Importam ou exportam configurações de Reclassificação a partir de arquivo local (gerado pelo próprio DsgTools).
+Importam ou exportam configurações de reclassificação a partir de arquivo local (gerado pelo próprio DsgTools).
 
 \pagebreak[1]
 

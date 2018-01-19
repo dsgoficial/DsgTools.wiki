@@ -4,6 +4,7 @@ import os, sys
 
 markdown_name = sys.argv[1]
 name = markdown_name.split(".")[0]
+print name
 latex_name = name + ".tex"
 dir_cover = './cover-template.tex'
 # local base directory for images
@@ -44,8 +45,11 @@ latex_content = """
                 \documentclass[a4paper,12pt,parskip=full]{scrartcl}
                 \usepackage{setspace}
                 \usepackage{graphicx}
+                \def\\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
                 \usepackage{float}
                 \usepackage[utf8]{inputenc}
+                \setlength{\parskip}{0.81em}
+                \setlength{\parindent}{4em}
                 \usepackage{bookmark}
                 \usepackage[export]{adjustbox}
                 \usepackage{hyperref}
