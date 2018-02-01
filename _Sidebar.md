@@ -21,7 +21,7 @@
    [7.1-Realizar Validação de Banco de Dados](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#realizar-valida%C3%A7%C3%A3o-de-banco-de-dados)  
    [7.2-Ferramenta de (Re)Classificação de Feições](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#ferramenta-de-reclassifica%C3%A7%C3%A3o-de-fei%C3%A7%C3%B5es)  
    [7.3-Criar Moldura](https://github.com/lcoandrade/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#criar-moldura)  
-   [7.4-Contruir Estruturas Complexas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#construir-estruturas-complexas)  
+   [7.4-Construir Estruturas Complexas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#construir-estruturas-complexas)  
    [7.5-Linha Cotadora](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#linha-cotadora)  
    [7.6-Visualizador de Codelist e Valores](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#visualizador-de-codelist-e-valores)  
    [7.7-DSGTools: Ferramenta de aquisição com ângulos retos](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-aquisi%C3%A7%C3%A3o-com-%C3%A2ngulos-retos)  
