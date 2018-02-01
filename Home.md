@@ -49,4 +49,15 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ### Melhorias na Caixa de Ferramentas de Validação:
 
+* Botão de rodar novamente o último processo de validação executado;
+* A caixa de ferramentas de validação agora mostra o tempo gasto na execução do processo de validação;
+* Nova funcionalidade de limpar flags;
+* Nova funcionalidade de filtrar flags pelo tipo;
+* Novo histórico de validação;
+* Status agora aparecem com o texto resolvido, não com o número como aparecia anteriormente;
+* Flags agora são carregadas após a execução de processos de validação;
+
+### Possibilidade de associar ferramentas do DSGTools com atalhos:
+
+
 
