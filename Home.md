@@ -13,4 +13,28 @@ A CONCAR (Comissão de Cartografia) disponibilizou em sua página de internet a 
 
 Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma preliminar, o banco implementado também é preliminar, ou seja, está sujeito a correções. A implementação é uma versão beta e a migração dos dados será a cargo do usuário. Após consolidação do modelo, a equipe do DSGTools disponibilizará um conversor da versão 2.1.3 para a versão 3.0 .
 
-### Novo processo de validação: Unir linhas com atributos comuns;
+### Novo processo de validação: Unir linhas com atributos comuns
+
+### Novo processo de validação: Identificar pontas soltas
+
+### Novo processo de validação: Quebrar linhas com linhas
+
+### Novo processo de validação: Quebrar elementos com áreas
+
+### Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre
+
+### Novo processo de validação: Identificar buracos em layers
+
+### Novo processo de validação: Identificar sobreposições em layers
+
+## Melhorias:
+
+### Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição
+
+### Ferramenta de área mínima agora permite rotação do gabarito
+
+### Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas
+
+### Ferramenta de aquisição de círculos agora permite aquisição de linhas
+
+
