@@ -31,6 +31,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ### Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição
 
+![Ferramenta de seleção genérica com menu de contexto](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/layer_selection.gif)
 ### Ferramenta de área mínima agora permite rotação do gabarito
 
 ### Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas
@@ -38,6 +39,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 ![Aquisição de linhas usando a ferramenta de ângulos retos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/right_angle_with_lines.gif)
 ### Ferramenta de aquisição de círculos agora permite aquisição de linhas
 
+![Aquisição de linhas usando a ferramenta de aquisição de círculos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/circle_with_lines.gif)
 ### Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação
 
 * A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
