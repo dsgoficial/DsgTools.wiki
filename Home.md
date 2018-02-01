@@ -35,6 +35,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ### Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas
 
+![Aquisição de linhas usando a ferramenta de ângulos retos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/right_angle_with_lines.gif)
 ### Ferramenta de aquisição de círculos agora permite aquisição de linhas
 
 ### Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação
