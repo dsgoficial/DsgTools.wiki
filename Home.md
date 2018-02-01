@@ -37,4 +37,16 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ### Ferramenta de aquisição de círculos agora permite aquisição de linhas
 
+### Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação
+
+* A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
+* A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
+* A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
+* A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
+* A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
+* A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
+* A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulçarios de feições deverão ser abertos;
+
+### Melhorias na Caixa de Ferramentas de Validação:
+
 
