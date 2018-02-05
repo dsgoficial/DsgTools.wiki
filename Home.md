@@ -47,13 +47,15 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 * A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
 
-![Escolha de cores para os botões para a ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_button_color.gif)
+![Escolha de cores para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_button_color.gif)
 
-* A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
+* A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
+
+![Atribuição de informações complementares para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_button_color.gif)
+
 * A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
 * A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
 * A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
-* A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
 * A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulçarios de feições deverão ser abertos;
 
 ### Melhorias na Caixa de Ferramentas de Validação:
