@@ -46,6 +46,9 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 ![Nova interface para configuração dos ajustes para a ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/new_field_toolbox_config.gif)
 
 * A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
+
+![Escolha de cores para os botões para a ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_button_color.gif)
+
 * A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
 * A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
 * A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
