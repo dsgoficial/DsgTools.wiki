@@ -34,7 +34,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 ![Ferramenta de seleção genérica com menu de contexto](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/layer_selection.gif)
 ### Ferramenta de área mínima agora permite rotação do gabarito
 
-![Ferramenta de seleção genérica com menu de contexto](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/rotate_shape.gif)
+![Rotação da ferramenta de área mínima](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/rotate_shape.gif)
 ### Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas
 
 ![Aquisição de linhas usando a ferramenta de ângulos retos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/right_angle_with_lines.gif)
@@ -42,6 +42,8 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ![Aquisição de linhas usando a ferramenta de aquisição de círculos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/circle_with_lines.gif)
 ### Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação
+
+![Nova interface para configuração dos ajustes para a ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/new_field_toolbox_config.gif)
 
 * A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
 * A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
