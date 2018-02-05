@@ -51,7 +51,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 * A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
 
-![Atribuição de informações complementares para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_button_color.gif)
+![Atribuição de informações complementares para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_tooltip.gif)
 
 * A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
 * A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
