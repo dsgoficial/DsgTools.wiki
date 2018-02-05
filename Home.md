@@ -56,6 +56,9 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 * A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
 * A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
 * A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
+
+![Atribuição de atalhos para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_shortcut.gif)
+
 * A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulçarios de feições deverão ser abertos;
 
 ### Melhorias na Caixa de Ferramentas de Validação:
