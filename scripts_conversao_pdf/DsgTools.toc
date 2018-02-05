@@ -34,11 +34,11 @@
 \contentsline {subsection}{\numberline {7.6}Visualizador de Codelist e Valores}{96}{subsection.7.6}
 \contentsline {subsection}{\numberline {7.7}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o com \IeC {\^a}ngulos retos}{96}{subsection.7.7}
 \contentsline {subsection}{\numberline {7.8}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o de c\IeC {\'\i }rculos}{98}{subsection.7.8}
-\contentsline {subsection}{\numberline {7.9}DSGTools: Ferramenta de inspe\IeC {\c c}\IeC {\~a}o de fei\IeC {\c c}\IeC {\~o}es}{98}{subsection.7.9}
+\contentsline {subsection}{\numberline {7.9}DSGTools: Ferramenta de inspe\IeC {\c c}\IeC {\~a}o de fei\IeC {\c c}\IeC {\~o}es}{99}{subsection.7.9}
 \contentsline {subsection}{\numberline {7.10}DSGTools: Inspecionar anterior}{99}{subsection.7.10}
 \contentsline {subsection}{\numberline {7.11}DSGTools: Inspecionar pr\IeC {\'o}ximo}{99}{subsection.7.11}
-\contentsline {subsection}{\numberline {7.12}DSGTools: Ferramenta de \IeC {\'A}rea M\IeC {\'\i }nima}{99}{subsection.7.12}
-\contentsline {subsection}{\numberline {7.13}DSGTools: Desenhar forma}{100}{subsection.7.13}
+\contentsline {subsection}{\numberline {7.12}DSGTools: Ferramenta de \IeC {\'A}rea M\IeC {\'\i }nima}{100}{subsection.7.12}
+\contentsline {subsection}{\numberline {7.13}DSGTools: Desenhar forma}{101}{subsection.7.13}
 \contentsline {section}{\numberline {8}Ferramentas Militares do DSG Tools}{101}{section.8}
 \contentsline {section}{\numberline {9}Ferramentas para Imagens}{101}{section.9}
 \contentsline {section}{\numberline {10}Ferramentas de Invent\IeC {\'a}rio}{102}{section.10}

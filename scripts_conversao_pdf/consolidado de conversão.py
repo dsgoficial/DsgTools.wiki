@@ -119,7 +119,6 @@ with open(dir_cover, 'r') as f:
 latex_content = """
                 \documentclass[a4paper,12pt,parskip=full]{scrartcl}
                 \usepackage{setspace}
-                {\setstretch{0.70}}
                 \usepackage{graphicx}
                 \usepackage{float}
                 \usepackage[utf8]{inputenc}
