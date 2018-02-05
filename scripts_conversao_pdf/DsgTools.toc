@@ -1,47 +1,50 @@
-\contentsline {section}{\numberline {1}Home}{5}{section.1}
-\contentsline {section}{\numberline {2}Introdu\IeC {\c c}\IeC {\~a}o}{5}{section.2}
-\contentsline {section}{\numberline {3}Cat\IeC {\'a}logo de Servidores}{6}{section.3}
+\contentsline {section}{\numberline {1}Home}{3}{section.1}
+\contentsline {subsection}{\numberline {1.1}Altera\IeC {\c c}\IeC {\~o}es da vers\IeC {\~a}o 3.1}{3}{subsection.1.1}
+\contentsline {subsubsection}{\numberline {1.1.1}Novas funcionalidades:}{3}{subsubsection.1.1.1}
+\contentsline {subsubsection}{\numberline {1.1.2}Melhorias:}{4}{subsubsection.1.1.2}
+\contentsline {section}{\numberline {2}Introdu\IeC {\c c}\IeC {\~a}o}{6}{section.2}
+\contentsline {section}{\numberline {3}Cat\IeC {\'a}logo de Servidores}{7}{section.3}
 \contentsline {subsection}{\numberline {3.1}Configurar Servidores}{7}{subsection.3.1}
 \contentsline {subsection}{\numberline {3.2}Gerenciar bancos de dados de um servidor}{10}{subsection.3.2}
-\contentsline {subsubsection}{\numberline {3.2.1}Administra\IeC {\c c}\IeC {\~a}o do Banco de Dados}{11}{subsubsection.3.2.1}
-\contentsline {subsubsection}{\numberline {3.2.2}Gerenciamento de estilos}{12}{subsubsection.3.2.2}
-\contentsline {subsubsection}{\numberline {3.2.3}Permiss\IeC {\~o}es}{13}{subsubsection.3.2.3}
-\contentsline {subsubsection}{\numberline {3.2.4}Cobertura Terrestre}{25}{subsubsection.3.2.4}
-\contentsline {subsubsection}{\numberline {3.2.5}Ajustes de Reclassifica\IeC {\c c}\IeC {\~a}o}{34}{subsubsection.3.2.5}
-\contentsline {section}{\numberline {4}Ferramentas de Banco de Dados}{40}{section.4}
-\contentsline {subsection}{\numberline {4.1}Criar PostGIS}{40}{subsection.4.1}
-\contentsline {subsection}{\numberline {4.2}Criar SpatiaLite}{41}{subsection.4.2}
-\contentsline {subsection}{\numberline {4.3}Cria\IeC {\c c}\IeC {\~a}o de Banco de Dados em Lote}{42}{subsection.4.3}
-\contentsline {subsubsection}{\numberline {4.3.1}Criar bancos de dados a partir de uma lista em um arquivo \emph {.csv}}{43}{subsubsection.4.3.1}
-\contentsline {subsubsection}{\numberline {4.3.2}Criar bancos de dados baseados em um padr\IeC {\~a}o autoincrementado}{44}{subsubsection.4.3.2}
-\contentsline {section}{\numberline {5}Ferramentas de Camadas}{47}{section.5}
-\contentsline {subsection}{\numberline {5.1}Carregar camadas}{47}{subsection.5.1}
-\contentsline {subsection}{\numberline {5.2}Carregar estrutura auxiliar}{51}{subsection.5.2}
-\contentsline {section}{\numberline {6}BDGEx}{54}{section.6}
-\contentsline {section}{\numberline {7}Ferramentas de Produ\IeC {\c c}\IeC {\~a}o}{55}{section.7}
-\contentsline {subsection}{\numberline {7.1}Realizar Valida\IeC {\c c}\IeC {\~a}o de Banco de Dados}{56}{subsection.7.1}
-\contentsline {subsubsection}{\numberline {7.1.1}Vis\IeC {\~a}o Geral}{56}{subsubsection.7.1.1}
-\contentsline {subsubsection}{\numberline {7.1.2}Processos Dispon\IeC {\'\i }veis}{57}{subsubsection.7.1.2}
-\contentsline {subsubsection}{\numberline {7.1.3}Verificando as flags levantadas pelos processos}{79}{subsubsection.7.1.3}
-\contentsline {subsubsection}{\numberline {7.1.4}Hist\IeC {\'o}rico de Valida\IeC {\c c}\IeC {\~a}o}{80}{subsubsection.7.1.4}
-\contentsline {subsection}{\numberline {7.2}Ferramenta de (Re)Classifica\IeC {\c c}\IeC {\~a}o de Fei\IeC {\c c}\IeC {\~o}es}{81}{subsection.7.2}
-\contentsline {subsubsection}{\numberline {7.2.1}Criando uma configura\IeC {\c c}\IeC {\~a}o de reclassifica\IeC {\c c}\IeC {\~a}o}{81}{subsubsection.7.2.1}
-\contentsline {subsubsection}{\numberline {7.2.2}Utilizando um ajuste de reclassifica\IeC {\c c}\IeC {\~a}o}{81}{subsubsection.7.2.2}
-\contentsline {subsubsection}{\numberline {7.2.3}Usando os bot\IeC {\~o}es criados}{84}{subsubsection.7.2.3}
-\contentsline {subsection}{\numberline {7.3}Criar Moldura}{87}{subsection.7.3}
-\contentsline {subsection}{\numberline {7.4}Construir estruturas complexas}{88}{subsection.7.4}
-\contentsline {subsection}{\numberline {7.5}Linha Cotadora}{93}{subsection.7.5}
-\contentsline {subsection}{\numberline {7.6}Visualizador de Codelist e Valores}{96}{subsection.7.6}
-\contentsline {subsection}{\numberline {7.7}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o com \IeC {\^a}ngulos retos}{96}{subsection.7.7}
-\contentsline {subsection}{\numberline {7.8}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o de c\IeC {\'\i }rculos}{98}{subsection.7.8}
-\contentsline {subsection}{\numberline {7.9}DSGTools: Ferramenta de inspe\IeC {\c c}\IeC {\~a}o de fei\IeC {\c c}\IeC {\~o}es}{99}{subsection.7.9}
-\contentsline {subsection}{\numberline {7.10}DSGTools: Inspecionar anterior}{99}{subsection.7.10}
-\contentsline {subsection}{\numberline {7.11}DSGTools: Inspecionar pr\IeC {\'o}ximo}{99}{subsection.7.11}
-\contentsline {subsection}{\numberline {7.12}DSGTools: Ferramenta de \IeC {\'A}rea M\IeC {\'\i }nima}{100}{subsection.7.12}
-\contentsline {subsection}{\numberline {7.13}DSGTools: Desenhar forma}{101}{subsection.7.13}
-\contentsline {section}{\numberline {8}Ferramentas Militares do DSG Tools}{101}{section.8}
-\contentsline {section}{\numberline {9}Ferramentas para Imagens}{101}{section.9}
-\contentsline {section}{\numberline {10}Ferramentas de Invent\IeC {\'a}rio}{102}{section.10}
-\contentsline {section}{\numberline {11}Instalador de Modelos e Scripts}{108}{section.11}
-\contentsline {section}{\numberline {12}Converter Banco de Dados}{108}{section.12}
-\contentsline {section}{\numberline {13}Requisitos M\IeC {\'\i }nimos do Plugin DSG Tools}{111}{section.13}
+\contentsline {subsubsection}{\numberline {3.2.1}Administra\IeC {\c c}\IeC {\~a}o do Banco de Dados}{12}{subsubsection.3.2.1}
+\contentsline {subsubsection}{\numberline {3.2.2}Gerenciamento de estilos}{13}{subsubsection.3.2.2}
+\contentsline {subsubsection}{\numberline {3.2.3}Permiss\IeC {\~o}es}{14}{subsubsection.3.2.3}
+\contentsline {subsubsection}{\numberline {3.2.4}Cobertura Terrestre}{26}{subsubsection.3.2.4}
+\contentsline {subsubsection}{\numberline {3.2.5}Ajustes de Reclassifica\IeC {\c c}\IeC {\~a}o}{35}{subsubsection.3.2.5}
+\contentsline {section}{\numberline {4}Ferramentas de Banco de Dados}{41}{section.4}
+\contentsline {subsection}{\numberline {4.1}Criar PostGIS}{41}{subsection.4.1}
+\contentsline {subsection}{\numberline {4.2}Criar SpatiaLite}{42}{subsection.4.2}
+\contentsline {subsection}{\numberline {4.3}Cria\IeC {\c c}\IeC {\~a}o de Banco de Dados em Lote}{43}{subsection.4.3}
+\contentsline {subsubsection}{\numberline {4.3.1}Criar bancos de dados a partir de uma lista em um arquivo \emph {.csv}}{44}{subsubsection.4.3.1}
+\contentsline {subsubsection}{\numberline {4.3.2}Criar bancos de dados baseados em um padr\IeC {\~a}o autoincrementado}{45}{subsubsection.4.3.2}
+\contentsline {section}{\numberline {5}Ferramentas de Camadas}{48}{section.5}
+\contentsline {subsection}{\numberline {5.1}Carregar camadas}{48}{subsection.5.1}
+\contentsline {subsection}{\numberline {5.2}Carregar estrutura auxiliar}{52}{subsection.5.2}
+\contentsline {section}{\numberline {6}BDGEx}{55}{section.6}
+\contentsline {section}{\numberline {7}Ferramentas de Produ\IeC {\c c}\IeC {\~a}o}{56}{section.7}
+\contentsline {subsection}{\numberline {7.1}Realizar Valida\IeC {\c c}\IeC {\~a}o de Banco de Dados}{57}{subsection.7.1}
+\contentsline {subsubsection}{\numberline {7.1.1}Vis\IeC {\~a}o Geral}{57}{subsubsection.7.1.1}
+\contentsline {subsubsection}{\numberline {7.1.2}Processos Dispon\IeC {\'\i }veis}{58}{subsubsection.7.1.2}
+\contentsline {subsubsection}{\numberline {7.1.3}Verificando as flags levantadas pelos processos}{80}{subsubsection.7.1.3}
+\contentsline {subsubsection}{\numberline {7.1.4}Hist\IeC {\'o}rico de Valida\IeC {\c c}\IeC {\~a}o}{81}{subsubsection.7.1.4}
+\contentsline {subsection}{\numberline {7.2}Ferramenta de (Re)Classifica\IeC {\c c}\IeC {\~a}o de Fei\IeC {\c c}\IeC {\~o}es}{82}{subsection.7.2}
+\contentsline {subsubsection}{\numberline {7.2.1}Criando uma configura\IeC {\c c}\IeC {\~a}o de reclassifica\IeC {\c c}\IeC {\~a}o}{82}{subsubsection.7.2.1}
+\contentsline {subsubsection}{\numberline {7.2.2}Utilizando um ajuste de reclassifica\IeC {\c c}\IeC {\~a}o}{82}{subsubsection.7.2.2}
+\contentsline {subsubsection}{\numberline {7.2.3}Usando os bot\IeC {\~o}es criados}{85}{subsubsection.7.2.3}
+\contentsline {subsection}{\numberline {7.3}Criar Moldura}{88}{subsection.7.3}
+\contentsline {subsection}{\numberline {7.4}Construir estruturas complexas}{89}{subsection.7.4}
+\contentsline {subsection}{\numberline {7.5}Linha Cotadora}{94}{subsection.7.5}
+\contentsline {subsection}{\numberline {7.6}Visualizador de Codelist e Valores}{97}{subsection.7.6}
+\contentsline {subsection}{\numberline {7.7}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o com \IeC {\^a}ngulos retos}{97}{subsection.7.7}
+\contentsline {subsection}{\numberline {7.8}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o de c\IeC {\'\i }rculos}{99}{subsection.7.8}
+\contentsline {subsection}{\numberline {7.9}DSGTools: Ferramenta de inspe\IeC {\c c}\IeC {\~a}o de fei\IeC {\c c}\IeC {\~o}es}{100}{subsection.7.9}
+\contentsline {subsection}{\numberline {7.10}DSGTools: Inspecionar anterior}{100}{subsection.7.10}
+\contentsline {subsection}{\numberline {7.11}DSGTools: Inspecionar pr\IeC {\'o}ximo}{100}{subsection.7.11}
+\contentsline {subsection}{\numberline {7.12}DSGTools: Ferramenta de \IeC {\'A}rea M\IeC {\'\i }nima}{101}{subsection.7.12}
+\contentsline {subsection}{\numberline {7.13}DSGTools: Desenhar forma}{102}{subsection.7.13}
+\contentsline {section}{\numberline {8}Ferramentas Militares do DSG Tools}{102}{section.8}
+\contentsline {section}{\numberline {9}Ferramentas para Imagens}{102}{section.9}
+\contentsline {section}{\numberline {10}Ferramentas de Invent\IeC {\'a}rio}{103}{section.10}
+\contentsline {section}{\numberline {11}Instalador de Modelos e Scripts}{109}{section.11}
+\contentsline {section}{\numberline {12}Converter Banco de Dados}{109}{section.12}
+\contentsline {section}{\numberline {13}Requisitos M\IeC {\'\i }nimos do Plugin DSG Tools}{112}{section.13}

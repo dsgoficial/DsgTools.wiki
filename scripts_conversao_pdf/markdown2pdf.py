@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 
-import os, sys
+import os, sys, StringIO
 
 markdown_name = sys.argv[1]
 name = markdown_name.split(".")[0]
@@ -41,12 +41,15 @@ with open(latex_name, "r") as latex_file:
 with open(dir_cover, 'r') as f:
 	cover = f.read()
 
+
+
 latex_content = """
                 \documentclass[a4paper,12pt,parskip=full]{scrartcl}
                 \usepackage{setspace}
                 \usepackage{graphicx}
                 \def\\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
                 \usepackage{float}
+                \usepackage{movie15}
                 \usepackage[utf8]{inputenc}
                 \setlength{\parskip}{0.81em}
                 \setlength{\parindent}{4em}
