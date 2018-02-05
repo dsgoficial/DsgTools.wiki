@@ -64,3 +64,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 
 
+
+[**Pesquisa de qualidade do DSG Tools 3.1**](https://goo.gl/forms/wOxDMVSnsMPxK3aw1)
+
+
