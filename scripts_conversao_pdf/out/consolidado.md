@@ -8,9 +8,76 @@ _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
 Abaixo, os links para o PDF atualizado e API do plugin.
 
 
-[Versão em PDF do manual (em desenvolvimento).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/DsgTools.pdf)
+[Versão em PDF do manual (mais recente).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/DsgTools.pdf)
 
 [API do DSGTools (para desenvolvedores).](https://dsgoficial.github.io/DSGTools-api/)
+
+## Alterações da versão 3.1
+
+### Novas funcionalidades:
+
+**Novo modelo de banco de dados: EDGV 3.0**
+A CONCAR (Comissão de Cartografia) disponibilizou em sua página de internet a versão preliminar da EDGV 3.0, a qual pode ser baixada nos seguintes links:
+* [Versão preliminar do texto](http://www.concar.gov.br/detalheDocumentos.aspx?cod=365)
+* [Versão preliminar dos anexos](http://www.concar.gov.br/detalheDocumentos.aspx?cod=366)
+
+Foi implementada no DsgTools a norma supracitada. Por se tratar de uma norma preliminar, o banco implementado também é preliminar, ou seja, está sujeito a correções. A implementação é uma versão beta e a migração dos dados será a cargo do usuário. Após consolidação do modelo, a equipe do DSGTools disponibilizará um conversor da versão 2.1.3 para a versão 3.0 .
+
+**Novo processo de validação: Unir linhas com atributos comuns**
+
+**Novo processo de validação: Identificar pontas soltas**
+
+**Novo processo de validação: Quebrar linhas com linhas**
+
+**Novo processo de validação: Quebrar elementos com áreas**
+
+**Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre**
+
+**Novo processo de validação: Identificar buracos em layers**
+
+**Novo processo de validação: Identificar sobreposições em layers**
+
+### Melhorias:
+
+**Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição**
+
+![Ferramenta de seleção genérica com menu de contexto](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/layer_selection.gif)
+
+**Ferramenta de área mínima agora permite rotação do gabarito**
+
+**Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas**
+
+![Aquisição de linhas usando a ferramenta de ângulos retos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/right_angle_with_lines.gif)
+
+**Ferramenta de aquisição de círculos agora permite aquisição de linhas**
+
+![Aquisição de linhas usando a ferramenta de aquisição de círculos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/circle_with_lines.gif)
+
+**Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação**
+
+* A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
+* A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
+* A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
+* A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
+* A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
+* A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
+* A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulçarios de feições deverão ser abertos;
+
+**Melhorias na Caixa de Ferramentas de Validação:**
+
+* Botão de `Rodar novamente` o último processo de validação executado;
+* A caixa de ferramentas de validação agora mostra o tempo gasto na execução do processo de validação;
+* Nova funcionalidade de limpar _flags_;
+* Nova funcionalidade de filtrar _flags_ pelo tipo;
+* Novo histórico de validação;
+* _Status_ agora aparecem com o texto resolvido, não com o número como aparecia anteriormente;
+* _Flags_ agora são carregadas após a execução de processos de validação;
+
+**Possibilidade de associar ferramentas do DSGTools com atalhos:**
+
+
+
+
 
 \pagebreak[1]
 
@@ -81,13 +148,11 @@ Nela é possível:
 
 ### Gerenciamento de estilos
 
-DEFINIÇÃO DE ESTILO AQUI!
-
 A figura 8 mostra o que se obtém ao se clicar nesta aba.
 
 ![gerenciamento de estilos.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/8-catalogo_de_servidores.png)
 
-Nesta aba é possível Importar estilos para o banco selecionado e Deletar estilos do banco selecionado.
+Nesta aba é possível `Importar estilos` para o banco selecionado e `Deletar estilo`s do banco selecionado.
 
 ###  Permissões
 
@@ -100,22 +165,22 @@ Nos itens seguintes serão abordadas cada uma das ferramentas desta aba.
 
 **Gerenciar usuários**
 
-No botão gerenciar usuários é possível criar, remover e mudar senha de usuários no PostgreSQL. Ao se clicar no botão se obtém o diálogo mostrado na figura 10.
+No botão `Gerenciar usuários` é possível criar, remover e mudar senha de usuários no PostgreSQL. Ao se clicar no botão se obtém o diálogo mostrado na figura 10.
 
 ![gerenciando usuários.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/10-catalogo_de_servidores.png)
 
-Ao se clicar em Criar Usuário se obtém o seguinte:
+Ao se clicar em `Criar Usuário` se obtém o seguinte:
 
 ![criação de usuários.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/11-catalogo_de_servidores.png)
 
-A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em `Criar Usuário` .
+A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em `Criar Usuário`.
 Ao se clicar em `Alterar Senha` se obtém o seguinte:
 
 ![alterarando senha de usuários.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/12-catalogo_de_servidores.png)
 
-Basta entrar com a senha nova e repetir a mesma para garantir que os dados foram entrados corretamente e clicar em Alterar Senha.
+Basta entrar com a senha nova e repetir a mesma para garantir que os dados foram entrados corretamente e clicar em `Alterar Senha`.
 
-Finalizando, para se remover usuários basta selecionar pelo menos um e clicar em Remover Usuário.
+Finalizando, para se remover usuários basta selecionar pelo menos um e clicar em `Remover Usuário`.
 
 **Gerenciar Perfis**
 
@@ -123,7 +188,7 @@ Ao se clicar em Gerenciar Perfis se obtém o seguinte:
 
 ![editando permissões.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/13-catalogo_de_servidores.png)
 
-Neste diálogo é possível criar e apagar modelos de permissões e salvar mudanças ou reverter tudo ao estado original. Para se criar um perfil deve-se clicar em Criar Perfil e posteriormente deve-se selecionar o banco que será usado como base para a criação do modelo de permissões. Preencha o campo Nome da Propriedade com o nome desejado para o modelo de permissões. No exemplo abaixo é mostrado a criação de um modelo de permissões para hidrografia.
+Neste diálogo é possível criar e apagar modelos de permissões e salvar mudanças ou reverter tudo ao estado original. Para se criar um perfil deve-se clicar em `Criar Perfil` e posteriormente deve-se selecionar o banco que será usado como base para a criação do modelo de permissões. Preencha o campo `Nome da Propriedade` com o nome desejado para o modelo de permissões. No exemplo abaixo é mostrado a criação de um modelo de permissões para hidrografia.
 
 ![modelo de permissão para hidrografia.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/14-catalogo_de_servidores.png)
 
@@ -131,7 +196,7 @@ Ao se confirmar a escolha é possível ver a seguinte figura onde é possível d
 
 ![permissões de leitura total e escrita em hidrografia.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/15-catalogo_de_servidores.png)
 
-Após terminar de editar o modelo basta clicar em Salvar mudanças no perfil para terminar a edição. Agora a permissão está disponível para ser aplicada aos usuários do banco, isso pode ser visto na figura 16.
+Após terminar de editar o modelo basta clicar em `Salvar mudanças no perfil` para terminar a edição. Agora a permissão está disponível para ser aplicada aos usuários do banco, isso pode ser visto na figura 16.
 
 ![modelo de permissão disponível.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/16-catalogo_de_servidores.png)
 
@@ -143,7 +208,7 @@ Ao se clicar no menu mostrado se obtém o seguinte:
 
 ![gerenciando permissões de usuário.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/18-catalogo_de_servidores.png)
 
-Os botões centrais funcionam conforme já mencionado anteriormente. Basta selecionar os usuários aos quais se deseja atribuir o modelo de permissão selecionado e clicar em Aplicar Mudanças para concluir, como se pode ver na figura abaixo. Neste diálogo é possível atribuir e desatribuir usuários de maneira unificada.
+Os botões centrais funcionam conforme já mencionado anteriormente. Basta selecionar os usuários aos quais se deseja atribuir o modelo de permissão selecionado e clicar em `Aplicar Mudanças` para concluir, como se pode ver na figura abaixo. Neste diálogo é possível atribuir e desatribuir usuários de maneira unificada.
 
 ![atribuindo permissões.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/19-catalogo_de_servidores.png)
 
@@ -151,7 +216,7 @@ Agora é possível ver na figura 19 que o usuário _usuario\_1_ possui a permiss
 
 ![permissão atribuida.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/20-catalogo_de_servidores.png)
 
-Na janela da figura 17 é possível gerenciar permissões de usuários de maneira unificada, porém caso se deseje revogar permissões de um usuário específico é possível clicar com o botão direito nele e clicar Revogar usuário como se pode ver na figura abaixo.
+Na janela da figura 17 é possível gerenciar permissões de usuários de maneira unificada, porém caso se deseje revogar permissões de um usuário específico é possível clicar com o botão direito nele e clicar `Revogar usuário` como se pode ver na figura abaixo.
 
 ![revogando usuário específico.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/21-catalogo_de_servidores.png)
 
@@ -177,7 +242,7 @@ Vamos supor que se deseja iniciar um ajuste do zero, para tanto se deve clicar e
 
 ![criando o ajuste.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/25-catalogo_de_servidores.png)
 
-Agora se inicia o ajuste propriamente dito, para tanto deve se escolher a classe de moldura. Ao se escrever o nome as camadas possíveis são filtradas. Para bancos EDGV basta escrever moldura, selecionar a classe _public.aux\_moldura\_a_ e clicar em Avançar para ter acesso ao seguinte:
+Para iniciar o ajuste, deve-se escolher a classe de moldura. Ao se escrever o nome as camadas possíveis são filtradas. Para bancos EDGV basta escrever moldura, selecionar a classe _public.aux\_moldura\_a_ e clicar em `Avançar` para ter acesso ao seguinte:
 
 ![classes do tipo área que compõem a cobertura terrestre.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/26-catalogo_de_servidores.png)
 
@@ -217,7 +282,7 @@ Permite desinstalar os ajustes já criados nos bancos selecionados.
 
 ![opções de cobertura terrestre para o banco selecionado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/30-catalogo_de_servidores.png)
 
-Ao se clicar em Manage settings from selected database é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
+Ao se clicar em `Manage settings from selected database` é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
 
 
 **Menu dos ajustes instalados**
@@ -228,10 +293,10 @@ Para se acessar o menu dos ajustes de cobertura terrestre é necessário clicar 
 
 O menu contém as seguintes opções:
 
-1. update selected setting: Permite modificar o ajuste de cobertura terrestre;
-2. clone selected setting: Cria uma cópia do ajuste de cobertura terrestre. Funciona como uma criação, porém partindo de um ajuste já criado;
-3. uninstall selected setting: Desinstala o ajuste do banco em que está instalado; e
-4. delete selected setting: Faz o mesmo que a opção 3, porém remove o ajuste não sendo mais possível utilizá-lo.
+1. `update selected setting`: Permite modificar o ajuste de cobertura terrestre;
+2. `clone selected setting`: Cria uma cópia do ajuste de cobertura terrestre. Funciona como uma criação, porém partindo de um ajuste já criado;
+3. `uninstall selected setting`: Desinstala o ajuste do banco em que está instalado; e
+4. `delete selected setting`: Faz o mesmo que a opção 3, porém remove o ajuste não sendo mais possível utilizá-lo.
 
 
 **Importação/Exportação**
