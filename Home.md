@@ -59,7 +59,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ![Atribuição de atalhos para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_shortcut.gif)
 
-* A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulçarios de feições deverão ser abertos;
+* A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulários de feições deverão ser abertos;
 
 ### Melhorias na Caixa de Ferramentas de Validação:
 
