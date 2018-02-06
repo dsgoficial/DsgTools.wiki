@@ -78,7 +78,9 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 ![Filtrar flags pelo tipo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/filter_flags.gif)
 
 * Novo histórico de validação;
-* Status agora aparecem com o texto resolvido, não com o número como aparecia anteriormente;
+
+![Novo histórico de validação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/new_history.gif)
+
 * Flags agora são carregadas após a execução de processos de validação;
 
 ### Possibilidade de associar ferramentas do DSGTools com atalhos:
