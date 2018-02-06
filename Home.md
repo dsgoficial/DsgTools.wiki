@@ -10,7 +10,7 @@ Welcome to the DsgTools wiki!
 
 ### Novas funcionalidades:
 
-**- Novo modelo de banco de dados: EDGV 3.0**
+1. **Novo modelo de banco de dados: EDGV 3.0**
 
 A CONCAR (Comissão de Cartografia) disponibilizou em sua página de internet a versão preliminar da EDGV 3.0, a qual pode ser baixada nos seguintes links:
 
@@ -20,43 +20,43 @@ A CONCAR (Comissão de Cartografia) disponibilizou em sua página de internet a 
 
 Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma preliminar, o banco implementado também é preliminar, ou seja, está sujeito a correções. A implementação é uma versão beta e a migração dos dados será a cargo do usuário. Após consolidação do modelo, a equipe do DSGTools disponibilizará um conversor da versão 2.1.3 para a versão 3.0 .
 
-**- Novo processo de validação: Unir linhas com atributos comuns**
+2. **Novo processo de validação: Unir linhas com atributos comuns**
 
 ![Unir linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/merge_lines.gif)
 
-**- Novo processo de validação: Identificar pontas soltas**
+3. **Novo processo de validação: Identificar pontas soltas**
 
 ![Identificar pontas soltas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_dangles.gif)
 
-**- Novo processo de validação: Quebrar linhas com linhas**
+4. **Novo processo de validação: Quebrar linhas com linhas**
 
-**- Novo processo de validação: Quebrar elementos com áreas**
+5. **Novo processo de validação: Quebrar elementos com áreas**
 
-**- Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre**
+6. **Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre**
 
-**- Novo processo de validação: Identificar buracos em layers**
+7. **Novo processo de validação: Identificar buracos em layers**
 
-**- Novo processo de validação: Identificar sobreposições em layers**
+8. **Novo processo de validação: Identificar sobreposições em layers**
 
 ### Melhorias:
 
-**- Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição**
+1. **Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição**
 
 ![Ferramenta de seleção genérica com menu de contexto](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/layer_selection.gif)
 
-**- Ferramenta de área mínima agora permite rotação do gabarito**
+2. **Ferramenta de área mínima agora permite rotação do gabarito**
 
 ![Rotação da ferramenta de área mínima](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/rotate_shape.gif)
 
-**- Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas**
+3. **Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas**
 
 ![Aquisição de linhas usando a ferramenta de ângulos retos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/right_angle_with_lines.gif)
 
-**- Ferramenta de aquisição de círculos agora permite aquisição de linhas**
+4. **Ferramenta de aquisição de círculos agora permite aquisição de linhas**
 
 ![Aquisição de linhas usando a ferramenta de aquisição de círculos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/circle_with_lines.gif)
 
-**- Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação**
+5. **Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação**
 
 ![Nova interface para configuração dos ajustes para a ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/new_field_toolbox_config.gif)
 
@@ -76,7 +76,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 * A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulários de feições deverão ser abertos;
 
-**- Melhorias na Caixa de Ferramentas de Validação:**
+6. **Melhorias na Caixa de Ferramentas de Validação:**
 
 * Botão de rodar novamente o último processo de validação executado;
 * A caixa de ferramentas de validação agora mostra o tempo gasto na execução do processo de validação;
@@ -98,7 +98,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 * Flags agora são carregadas após a execução de processos de validação;
 
-**- Possibilidade de associar ferramentas do DSGTools com atalhos:**
+7. **Possibilidade de associar ferramentas do DSGTools com atalhos:**
 
 ![Atalhos de ferramentas do DSGTools](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/shortcut.gif)
 

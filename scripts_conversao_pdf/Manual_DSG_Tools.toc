@@ -2,7 +2,7 @@
 \contentsline {subsection}{\numberline {1.1}Altera\IeC {\c c}\IeC {\~o}es da vers\IeC {\~a}o 3.1}{5}{subsection.1.1}
 \contentsline {subsubsection}{\numberline {1.1.1}Novas funcionalidades:}{5}{subsubsection.1.1.1}
 \contentsline {subsubsection}{\numberline {1.1.2}Melhorias:}{6}{subsubsection.1.1.2}
-\contentsline {section}{\numberline {2}Introdu\IeC {\c c}\IeC {\~a}o}{8}{section.2}
+\contentsline {section}{\numberline {2}Introdu\IeC {\c c}\IeC {\~a}o}{9}{section.2}
 \contentsline {section}{\numberline {3}Cat\IeC {\'a}logo de Servidores}{9}{section.3}
 \contentsline {subsection}{\numberline {3.1}Configurar Servidores}{10}{subsection.3.1}
 \contentsline {subsection}{\numberline {3.2}Gerenciar bancos de dados de um servidor}{13}{subsection.3.2}
