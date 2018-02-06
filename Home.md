@@ -17,6 +17,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ### Novo processo de validação: Identificar pontas soltas
 
+![Identificar pontas soltas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_dangles.gif)
 ### Novo processo de validação: Quebrar linhas com linhas
 
 ### Novo processo de validação: Quebrar elementos com áreas
