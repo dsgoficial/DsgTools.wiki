@@ -1,113 +1,125 @@
 
 # Home
-Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico [https://github.com/dsgoficial/DsgTools/wiki](https://github.com/dsgoficial/DsgTools/wiki).
+Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico [https://github.com/dsgoficial/DsgTools/wiki](https://github.com/dsgoficial/DsgTools/wiki). Abaixo, os links para o PDF atualizado e API do plugin.
 
 _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
 
  
-Abaixo, os links para o PDF atualizado e API do plugin.
 
 
-[Versão em PDF do manual (mais recente).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/DsgTools.pdf)
+[Versão em PDF do manual (v3.0.8)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais_versoes_anteriores/)
+
+[Versão em PDF do manual (mais recente).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
 
 [API do DSGTools (para desenvolvedores).](https://dsgoficial.github.io/DSGTools-api/)
 
-# Alterações da versão 3.1
-## Novas funcionalidades:
-### Novo modelo de banco de dados: EDGV 3.0
+## Alterações da versão 3.1
+
+### Novas funcionalidades:
+
+**-Novo modelo de banco de dados: EDGV 3.0**
+
 A CONCAR (Comissão de Cartografia) disponibilizou em sua página de internet a versão preliminar da EDGV 3.0, a qual pode ser baixada nos seguintes links:
 * [Versão preliminar do texto](http://www.concar.gov.br/detalheDocumentos.aspx?cod=365)
 * [Versão preliminar dos anexos](http://www.concar.gov.br/detalheDocumentos.aspx?cod=366)
 
 Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma preliminar, o banco implementado também é preliminar, ou seja, está sujeito a correções. A implementação é uma versão beta e a migração dos dados será a cargo do usuário. Após consolidação do modelo, a equipe do DSGTools disponibilizará um conversor da versão 2.1.3 para a versão 3.0 .
 
-### Novo processo de validação: Unir linhas com atributos comuns
-
-### Novo processo de validação: Identificar pontas soltas
+**- Novo processo de validação: Unir linhas com atributos comuns**
 
 GIF-DICT-13
 
-### Novo processo de validação: Quebrar linhas com linhas
 
-### Novo processo de validação: Quebrar elementos com áreas
-
-### Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre
-
-### Novo processo de validação: Identificar buracos em layers
-
-### Novo processo de validação: Identificar sobreposições em layers
-
-## Melhorias:
-
-### Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição
+**Novo processo de validação: Identificar pontas soltas**
 
 GIF-DICT-14
 
-### Ferramenta de área mínima agora permite rotação do gabarito
+
+**Novo processo de validação: Quebrar linhas com linhas**
+
+**Novo processo de validação: Quebrar elementos com áreas**
+
+**Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre**
+
+**Novo processo de validação: Identificar buracos em layers**
+
+**Novo processo de validação: Identificar sobreposições em layers**
+
+### Melhorias:
+
+**Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição**
 
 GIF-DICT-15
 
-### Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas
+
+**Ferramenta de área mínima agora permite rotação do gabarito**
 
 GIF-DICT-16
 
-### Ferramenta de aquisição de círculos agora permite aquisição de linhas
+
+**Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas**
 
 GIF-DICT-17
 
-### Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação
+
+**Ferramenta de aquisição de círculos agora permite aquisição de linhas**
 
 GIF-DICT-18
 
 
-* A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
+**Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação**
 
 GIF-DICT-19
 
 
-* A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
+* A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
 
 GIF-DICT-20
+
+
+* A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
+
+GIF-DICT-21
 
 
 * A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
 * A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
 * A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
 
-GIF-DICT-21
+GIF-DICT-22
 
 
 * A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulários de feições deverão ser abertos;
 
-### Melhorias na Caixa de Ferramentas de Validação:
+**Melhorias na Caixa de Ferramentas de Validação:**
 
 * Botão de rodar novamente o último processo de validação executado;
 * A caixa de ferramentas de validação agora mostra o tempo gasto na execução do processo de validação;
 * Nova funcionalidade de limpar flags pelo tipo;
 
-GIF-DICT-22
+GIF-DICT-23
 
 
 * Nova funcionalidade de limpar todas as flags;
 
-GIF-DICT-23
+GIF-DICT-24
 
 
 * Nova funcionalidade de filtrar flags pelo tipo;
 
-GIF-DICT-24
+GIF-DICT-25
 
 
 * Novo histórico de validação;
 
-GIF-DICT-25
+GIF-DICT-26
 
 
 * Flags agora são carregadas após a execução de processos de validação;
 
-### Possibilidade de associar ferramentas do DSGTools com atalhos:
+**Possibilidade de associar ferramentas do DSGTools com atalhos:**
 
-GIF-DICT-26
+GIF-DICT-27
 
 
 

@@ -2,17 +2,23 @@
 
 import os, sys
 
-# markdown_name = sys.argv[1]
-markdown_name = '/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/out/Manual_DSG_Tools.md'
-name = markdown_name.split(".")[0]
-latex_name = name + ".tex"
-dir_cover = './cover-template.tex'
-# local base directory for images
-dirImg = '/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/'
-# local base directory for images as is on cover template file
-dirImgCover = '/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/'
-gifDict = dict()
-i = 1
+dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "/../" # diretório base local
+md_dir = dirBaseLocal + r'scripts_conversao_pdf/out/consolidado.md' # md bruto de saída 
+md_dir_out = dirBaseLocal + r'scripts_conversao_pdf/out/Manual_DSG_Tools.md' # md refinado - pronto para o início do bloco de conversão para PDF
+img_dir_git_dsg = r'https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/' # diretório base Github
+img_dir_youtube = r'http://img.youtube.com/vi/' # link base para thumbnails de vídeos no YouTube
+dirImg = dirBaseLocal + r'imagens/'
+## converter md-pdf
+# markdown_name = sys.argv[1] # caso dê problema de compilação de LáTeX, o script funciona melhor via linha de comando
+latex_name = md_dir_out.split(".md")[0] + ".tex"
+dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
+gifDict = dict() # dicionário de .GIF no texto
+i = 1 # iniciar a contagem de .GIF
+VERSAO_DSG_TOOLS = '3.1'
+DATA_EDICAO_MANUAL = '5 de fevereiro de 2018'
+LOCAL_EDICAO_MANUAL = 'Brasília-DF'
+VERSAO_QGIS_SUPORTE = '3.0'
+EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio, 1º Ten Borba \\\\ 1º Ten Esperidião e 2º Sgt Wallace' # '\\' = nova linha
 
 # deal with markdown ```diff TEXT ``` conversion problems
 with open(md_dir_out, 'rb') as f:

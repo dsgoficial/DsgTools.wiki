@@ -1,6 +1,9 @@
 # -*- coding: utf-8 -*-
+import os
 
 dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "/../" # diretório base local
+md_dir = dirBaseLocal + r'scripts_conversao_pdf/out/consolidado.md' # md bruto de saída 
+
 dict_capt = {
     0 : "_Sidebar.md",
     1 : "Home.md",
