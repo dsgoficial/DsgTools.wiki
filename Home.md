@@ -73,7 +73,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ### Possibilidade de associar ferramentas do DSGTools com atalhos:
 
-
+![Atalhos de ferramentas do DSGTools](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/shortcut.gif)
 
 
 [**Pesquisa de qualidade do DSG Tools 3.1**](https://goo.gl/forms/wOxDMVSnsMPxK3aw1)
