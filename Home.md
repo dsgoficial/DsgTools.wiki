@@ -15,6 +15,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ### Novo processo de validação: Unir linhas com atributos comuns
 
+![Unir linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/merge_lines.gif)
 ### Novo processo de validação: Identificar pontas soltas
 
 ![Identificar pontas soltas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_dangles.gif)
