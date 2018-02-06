@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import os, sys
+import os # , sys
 
 # definição de variáveis globais
 
@@ -29,7 +29,7 @@ img_dir_git_dsg = r'https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/'
 img_dir_youtube = r'http://img.youtube.com/vi/' # link base para thumbnails de vídeos no YouTube
 dirImg = dirBaseLocal + r'imagens/'
 ## converter md-pdf
-# markdown_name = sys.argv[1]
+# markdown_name = sys.argv[1] # caso dê problema de compilação de LáTeX, o script funciona melhor via linha de comando
 latex_name = md_dir_out.split(".md")[0] + ".tex"
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 gifDict = dict() # dicionário de .GIF no texto

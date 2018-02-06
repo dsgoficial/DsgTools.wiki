@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 
-import os, sys, StringIO
+import os, sys
 
 # markdown_name = sys.argv[1]
 markdown_name = '/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/out/Manual_DSG_Tools.md'
@@ -15,9 +15,9 @@ gifDict = dict()
 i = 1
 
 # deal with markdown ```diff TEXT ``` conversion problems
-with open(markdown_name, 'rb') as f:
+with open(md_dir_out, 'rb') as f:
     md = f.readlines()
-with open(markdown_name, 'wb') as f:
+with open(md_dir_out, 'wb') as f:
 	for line in md:
 		if r'```diff' in line or '``` diff'in line:
 			line = "_"
@@ -43,12 +43,16 @@ with open(markdown_name, 'wb') as f:
 			i += 1
 		f.write(line)
 
-os.system("pandoc -f markdown -t latex %s -o %s" % (markdown_name, latex_name))
+os.system("pandoc -f markdown -t latex %s -o %s" % (md_dir_out, latex_name))
 
 with open(latex_name, "r") as latex_file:
 	latex_content = latex_file.read()
 with open(dir_cover, 'r') as f:
-	cover = f.read()
+	# parametrizar informações da capa
+    cover = f.read().replace('DIRETORIO_PNG_BRASAO', dirImg + 'brasao.png').replace('DIRETORIO_PNG_DSG', dirImg + 'dsg.png').\
+    replace('VERSAO_DSG_TOOLS', VERSAO_DSG_TOOLS).replace('DATA_EDICAO_MANUAL', DATA_EDICAO_MANUAL).\
+    replace('LOCAL_EDICAO_MANUAL', LOCAL_EDICAO_MANUAL).replace('VERSAO_QGIS_SUPORTE', VERSAO_QGIS_SUPORTE).\
+    replace('EQUIPE_EDICAO_MANUAL', EQUIPE_EDICAO_MANUAL)
 
 latex_content = """
                 \documentclass[a4paper,12pt,parskip=full]{scrartcl}
@@ -69,7 +73,7 @@ latex_content = """
                         filecolor=green,
                         linkcolor=black,
                         urlcolor=blue
-}
+                            }
                 \doublespacing
                 \\renewcommand{\contentsname}{Conteúdo}
                 \\renewcommand{\\figurename}{Fig.}
@@ -81,6 +85,7 @@ latex_content = """
                 \end{document}
                 """ % (cover, latex_content)
 
+# settar .gif animado como vídeo 
 for key in gifDict.keys():
 	print key, gifDict[key]
 	latex_content = latex_content.replace(key, gifDict[key])
@@ -93,10 +98,12 @@ for key in gifDict.keys():
 with open(latex_name, "w") as latex_file: 
 	latex_file.write(latex_content.replace('\includegraphics', \
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]').replace(\
-        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImgCover +r'dsg.png}', \
+        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImg +r'dsg.png}', \
         r'\includegraphics[width=0.15\textwidth, keepaspectratio]{'+ dirImg +r'dsg.png}').replace(\
-        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImgCover +r'brasao.png}', \
+        r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImg +r'brasao.png}', \
         r'\includegraphics[width=0.17\textwidth, keepaspectratio]{'+ dirImg +r'brasao.png}').replace(\
         r'\begin{figure}[htbp]', r'\begin{figure}[H]'))
 
 os.system("pdflatex %s" % (latex_name))
+pdf = latex_name.replace('.tex', '.pdf')
+print '\nConversão de Markdown para PDF concluída!\nArquivo .PDF criado em {}!'.format(os.path.abspath(pdf)) 
