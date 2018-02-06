@@ -2,7 +2,8 @@
 
 import os, sys, StringIO
 
-markdown_name = sys.argv[1]
+# markdown_name = sys.argv[1]
+markdown_name = '/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/out/Manual_DSG_Tools.md'
 name = markdown_name.split(".")[0]
 latex_name = name + ".tex"
 dir_cover = './cover-template.tex'
@@ -33,8 +34,11 @@ with open(markdown_name, 'wb') as f:
 		elif ".gif" in line:
 			# converting .GIF to video type
 			dirGif = line.split("](")[1].split(")")[0].replace(")", "").replace("\n", "")
-			line = 'GIF-DICT-{}'.format(i)
-			gifDict[line] = r'\includemovie{2cm}{2cm}{' + dirGif + r'}'
+			if i < 10:
+				line = 'GIF-DICT-0{}'.format(i)
+			else:
+				line = 'GIF-DICT-{}'.format(i)
+			gifDict[line] = r'\includemovie{1cm}{1cm}{' + dirGif + r'}'
 			line += "\n\n"
 			i += 1
 		f.write(line)
@@ -77,8 +81,8 @@ latex_content = """
                 \end{document}
                 """ % (cover, latex_content)
 
-for i in range(1,len(gifDict)+1):
-	key = r'GIF-DICT-{}'.format(i)
+for key in gifDict.keys():
+	print key, gifDict[key]
 	latex_content = latex_content.replace(key, gifDict[key])
 
 # abaixo, o código serve para limitar o tamanho da imagem na página
