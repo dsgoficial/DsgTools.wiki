@@ -4,7 +4,6 @@ import os, sys, StringIO
 
 markdown_name = sys.argv[1]
 name = markdown_name.split(".")[0]
-print name
 latex_name = name + ".tex"
 dir_cover = './cover-template.tex'
 # local base directory for images
@@ -13,14 +12,21 @@ dirImg = '/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imag
 dirImgCover = '/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/'
 
 
-# deal with markdown ```diff TEXT ``` conversion problems
+
 with open(markdown_name, 'rb') as f:
     md = f.readlines()
+with open(markdown_name, 'wb') as f:
+    for line in md:
+        if ".gif" in line:
+            dirGif = line.split("](")[1].replace(")", "")
+            line = "\includemovie{" + dirGif.replace("\n", "") + "}"
+        f.write(line)
+
+# deal with markdown ```diff TEXT ``` conversion problems
 with open(markdown_name, 'wb') as f:
 	for line in md:
 		if r'```diff' in line or '``` diff'in line:
 			line = "_"
-			print line
 		elif r'```' in line and len(line) == 4:
 			line = "_\n"
 		elif "<img src" in line:
@@ -31,8 +37,9 @@ with open(markdown_name, 'wb') as f:
 			imgSub = line.split("\"")[4].split(" ]")[0].replace("> ", "")
 			link = line.split("](")[1].split(")")[0]
 			line = "- [ ![]({1}) {0} ]({2})\n".format(imgSub, imgPath, link)
-			print line
-		f.write(line)
+        elif True:
+            print line
+        f.write(line)
 
 os.system("pandoc -f markdown -t latex %s -o %s" % (markdown_name, latex_name))
 
@@ -40,8 +47,6 @@ with open(latex_name, "r") as latex_file:
 	latex_content = latex_file.read()
 with open(dir_cover, 'r') as f:
 	cover = f.read()
-
-
 
 latex_content = """
                 \documentclass[a4paper,12pt,parskip=full]{scrartcl}
@@ -88,4 +93,4 @@ with open(latex_name, "w") as latex_file:
         r'\includegraphics[width=0.17\textwidth, keepaspectratio]{'+ dirImg +r'brasao.png}').replace(\
         r'\begin{figure}[htbp]', r'\begin{figure}[H]'))
 
-os.system("pdflatex %s" % (latex_name))
+# os.system("pdflatex %s" % (latex_name))
