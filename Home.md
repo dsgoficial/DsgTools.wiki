@@ -65,8 +65,18 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 * Botão de rodar novamente o último processo de validação executado;
 * A caixa de ferramentas de validação agora mostra o tempo gasto na execução do processo de validação;
-* Nova funcionalidade de limpar flags;
+* Nova funcionalidade de limpar flags pelo tipo;
+
+![Filtrar flags pelo tipo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/clean_filtered_flags.gif)
+
+* Nova funcionalidade de limpar todas as flags;
+
+![Filtrar flags pelo tipo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/clean_all_flags.gif)
+
 * Nova funcionalidade de filtrar flags pelo tipo;
+
+![Filtrar flags pelo tipo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/filter_flags.gif)
+
 * Novo histórico de validação;
 * Status agora aparecem com o texto resolvido, não com o número como aparecia anteriormente;
 * Flags agora são carregadas após a execução de processos de validação;
