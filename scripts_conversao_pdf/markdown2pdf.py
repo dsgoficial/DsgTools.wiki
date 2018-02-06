@@ -10,19 +10,12 @@ dir_cover = './cover-template.tex'
 dirImg = '/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/'
 # local base directory for images as is on cover template file
 dirImgCover = '/home/proc/Documentos/projetos/DsgTools-master/testes_wiki2pdf/imagens/'
-
-
-
-with open(markdown_name, 'rb') as f:
-    md = f.readlines()
-with open(markdown_name, 'wb') as f:
-    for line in md:
-        if ".gif" in line:
-            dirGif = line.split("](")[1].replace(")", "")
-            line = "\includemovie{" + dirGif.replace("\n", "") + "}"
-        f.write(line)
+gifDict = dict()
+i = 1
 
 # deal with markdown ```diff TEXT ``` conversion problems
+with open(markdown_name, 'rb') as f:
+    md = f.readlines()
 with open(markdown_name, 'wb') as f:
 	for line in md:
 		if r'```diff' in line or '``` diff'in line:
@@ -37,9 +30,14 @@ with open(markdown_name, 'wb') as f:
 			imgSub = line.split("\"")[4].split(" ]")[0].replace("> ", "")
 			link = line.split("](")[1].split(")")[0]
 			line = "- [ ![]({1}) {0} ]({2})\n".format(imgSub, imgPath, link)
-        elif True:
-            print line
-        f.write(line)
+		elif ".gif" in line:
+			# converting .GIF to video type
+			dirGif = line.split("](")[1].split(")")[0].replace(")", "").replace("\n", "")
+			line = 'GIF-DICT-{}'.format(i)
+			gifDict[line] = r'\includemovie{2cm}{2cm}{' + dirGif + r'}'
+			line += "\n\n"
+			i += 1
+		f.write(line)
 
 os.system("pandoc -f markdown -t latex %s -o %s" % (markdown_name, latex_name))
 
@@ -55,7 +53,7 @@ latex_content = """
                 \def\\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
                 \usepackage{float}
                 \usepackage{movie15}
-                \usepackage[utf8]{inputenc}
+                \usepackage[utf8x]{inputenc}
                 \setlength{\parskip}{0.81em}
                 \setlength{\parindent}{4em}
                 \usepackage{bookmark}
@@ -79,6 +77,10 @@ latex_content = """
                 \end{document}
                 """ % (cover, latex_content)
 
+for i in range(1,len(gifDict)+1):
+	key = r'GIF-DICT-{}'.format(i)
+	latex_content = latex_content.replace(key, gifDict[key])
+
 # abaixo, o código serve para limitar o tamanho da imagem na página
 # de modo que evite que fiquem imagens ocupando páginas. As imagens
 # são tornadas estáticas, ou seja, a posição delas não mais varia de
@@ -93,4 +95,4 @@ with open(latex_name, "w") as latex_file:
         r'\includegraphics[width=0.17\textwidth, keepaspectratio]{'+ dirImg +r'brasao.png}').replace(\
         r'\begin{figure}[htbp]', r'\begin{figure}[H]'))
 
-# os.system("pdflatex %s" % (latex_name))
+os.system("pdflatex %s" % (latex_name))

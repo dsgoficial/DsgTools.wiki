@@ -39,32 +39,43 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ### Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição
 
-![Ferramenta de seleção genérica com menu de contexto](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/gifs/changelog/layer_selection.gif)
+GIF-DICT-1
+
 ### Ferramenta de área mínima agora permite rotação do gabarito
 
-![Rotação da ferramenta de área mínima](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/gifs/changelog/rotate_shape.gif)
+GIF-DICT-2
+
 ### Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas
 
-![Aquisição de linhas usando a ferramenta de ângulos retos](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/gifs/changelog/right_angle_with_lines.gif)
+GIF-DICT-3
+
 ### Ferramenta de aquisição de círculos agora permite aquisição de linhas
 
-![Aquisição de linhas usando a ferramenta de aquisição de círculos](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/gifs/changelog/circle_with_lines.gif)
+GIF-DICT-4
+
 ### Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação
 
-![Nova interface para configuração dos ajustes para a ferramenta de (Re)Classificação](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/gifs/changelog/new_field_toolbox_config.gif)
+GIF-DICT-5
+
 
 * A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
 
-![Escolha de cores para os botões da ferramenta de (Re)Classificação](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/gifs/changelog/field_toolbox_button_color.gif)
+GIF-DICT-6
+
 
 * A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
 
-![Atribuição de informações complementares para os botões da ferramenta de (Re)Classificação](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/gifs/changelog/field_toolbox_tooltip.gif)
+GIF-DICT-7
+
 
 * A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
 * A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
 * A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
-* A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulçarios de feições deverão ser abertos;
+
+GIF-DICT-8
+
+
+* A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulários de feições deverão ser abertos;
 
 ### Melhorias na Caixa de Ferramentas de Validação:
 
@@ -825,9 +836,8 @@ O `Modo de Aquisição de Feições` inicia a ferramenta ```Adicionar feição``
 
 ## Criar Moldura
 
-``` diff
-- Observação: Para bancos SpatiaLite, em vez de selecionar a conexão, seleciona-se o arquivo SQLite.
-```
+_- Observação: Para bancos SpatiaLite, em vez de selecionar a conexão, seleciona-se o arquivo SQLite.
+_
 
 No vídeo a seguir, há um exemplo de criação de molduras. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
@@ -1040,10 +1050,10 @@ Com os bancos de entrada e saída definidos só resta clicar em  `Converter`  e 
 # Requisitos Mínimos do Plugin DSG Tools
 São necessários ao funcionamento adequado do plugin os seguintes programas:
 
-- [ <img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/qgis.png" width="32"> QGIS (2.18 ou superior) ](http://www.qgis.org/en/site/)
-- [ <img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgresql.png" width="32"> PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
-- [ <img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgis.png" width="32"> PostGIS (2.0 ou superior) ](http://postgis.net/)
-- [ <img src="/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/spatialite.png" width="32"> SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
+- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/qgis_.png) QGIS (2.18 ou superior) ](http://www.qgis.org/en/site/)
+- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgresql_.png) PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
+- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/postgis_.png) PostGIS (2.0 ou superior) ](http://postgis.net/)
+- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/imagens/12-requisitos/spatialite_.png) SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
 
 __Usuários de Linux__
 
