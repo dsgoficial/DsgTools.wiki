@@ -26,9 +26,13 @@ Foi implementada no DsgTools a norma supracitada. Por se tratar de uma norma pre
 
 2. **Novo processo de validação: Unir linhas com atributos comuns**
 
+Processo de validação que compara linhas que se conectam e as une baseado nos atributos, ou seja, linhas com mesmo conjunto de atributos serão unidas. Recebe como parâmetros a lista de camadas do tipo linha a serem unidas e parâmetros de atração (_snap_) utilizados na limpeza executada como pós processo. Neste processo existe a possibilidade de rodar somente nas feições selecionadas das camadas escolhidas. Após o procedimento de união, é executado um procedimento de limpeza no dado, para eliminar possíveis problemas advindos da união. A animação abaixo ilustra a execução do processo de unir linhas.
+
 ![Unir linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/merge_lines.gif)
 
 3. **Novo processo de validação: Identificar pontas soltas**
+
+Processo de validação que serve para indicar problemas de conectividade. Recebe como parâmetros
 
 ![Identificar pontas soltas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_dangles.gif)
 
