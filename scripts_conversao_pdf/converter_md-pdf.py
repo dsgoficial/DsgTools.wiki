@@ -38,7 +38,7 @@ VERSAO_DSG_TOOLS = '3.1'
 DATA_EDICAO_MANUAL = '5 de fevereiro de 2018'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
 VERSAO_QGIS_SUPORTE = '3.0'
-EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio, 1º Ten Borba \\ 1º Ten Esperidião e 2º Sgt Wallace' # '\\' = nova linha
+EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio, 1º Ten Borba \\\\ 1º Ten Esperidião e 2º Sgt Wallace' # '\\' = nova linha
 
 print '\nConsolidação de arquivos Markdown iniciada.\n'
 
