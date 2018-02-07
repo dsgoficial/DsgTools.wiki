@@ -52,7 +52,7 @@ Processo de validação que serve para indicar problemas de conectividade. Receb
 
 ### Melhorias:
 
-1. **Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição**
+1. **Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há múltiplas opções para a seleção **
 
 ![Ferramenta de seleção genérica com menu de contexto](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/layer_selection.gif)
 
