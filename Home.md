@@ -25,6 +25,7 @@ Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma pre
 
 ### Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre
 
+![Identificar buracos e sobreposições na cobertura terrestre](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/earth_coverage_gaps_and_overlaps.gif)
 ### Novo processo de validação: Identificar buracos em layers
 
 ### Novo processo de validação: Identificar sobreposições em layers
