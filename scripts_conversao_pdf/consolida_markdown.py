@@ -1,12 +1,8 @@
 # -*- coding: utf-8 -*-
+import os
 
-"""
-    Consolidar todos os Markdown em um
-    único arquivo.
-"""
-
-
-dir_md = '../'
+dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "/../" # diretório base local
+md_dir = dirBaseLocal + r'scripts_conversao_pdf/out/consolidado.md' # md bruto de saída 
 
 dict_capt = {
     0 : "_Sidebar.md",
@@ -25,12 +21,12 @@ dict_capt = {
     13 : "Requisitos-Mínimos-do-Plugin-DSG-Tools.md"
 }   
 
-with open('./out/consolidado.md', 'wb') as out:      
+with open(md_dir, 'wb') as out:      
     for i in range(1, len(dict_capt)): # pular a sidebar
         # estruturar os começos de capítulo de acordo com o nome do arquivo
         out.write('\n# %s\n' % dict_capt[i].split('.')[0].replace('-', ' '))
         print 'Juntando arquivo', dict_capt[i].split('.')[0].replace('-', ' ')
-        with open(dir_md + dict_capt[i], 'rb') as f:
+        with open(dirBaseLocal + dict_capt[i], 'rb') as f:
             if dict_capt[i] == "Home.md":
                 line = """Welcome to the DsgTools wiki!"""
                 subs = """Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é \
