@@ -8,6 +8,8 @@ Welcome to the DsgTools wiki!
 
 ## Alterações da versão 3.1
 
+__**Acompanhando as melhorias no QGIS, o DSGTools agora possui versão mínima 2.18**__
+
 ### Novas funcionalidades:
 
 1. **Novo modelo de banco de dados: EDGV 3.0**
