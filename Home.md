@@ -81,6 +81,9 @@ Foi implementada no DsgTools a norma supracitada. Por se tratar de uma norma pre
 6. **Melhorias na Caixa de Ferramentas de Validação:**
 
 * Botão de rodar novamente o último processo de validação executado;
+
+![Botão de rodar novamente o último processo de validação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/re_run_process.gif)
+
 * A caixa de ferramentas de validação agora mostra o tempo gasto na execução do processo de validação;
 * Nova funcionalidade de limpar flags pelo tipo;
 
