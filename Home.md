@@ -8,7 +8,7 @@ Welcome to the DsgTools wiki!
 
 ## Alterações da versão 3.1
 
-__**Acompanhando as melhorias no QGIS, o DSGTools agora possui versão mínima 2.18**__
+__Acompanhando as melhorias no QGIS, o DSGTools agora possui versão mínima 2.18__
 
 ### Novas funcionalidades:
 
