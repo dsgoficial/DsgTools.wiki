@@ -34,7 +34,9 @@ Foi implementada no DsgTools a norma supracitada. Por se tratar de uma norma pre
 
 4. **Novo processo de validação: Quebrar linhas com linhas**
 
-5. **Novo processo de validação: Quebrar elementos com áreas**
+5. **Novo processo de validação: Cortar elementos utilizando áreas como referência**
+
+![Identificar pontas soltas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/overlay_areas_with_elements.gif)
 
 6. **Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre**
 

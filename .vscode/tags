@@ -1,0 +1,92 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.9~svn20110310	//
+DATA_EDICAO_MANUAL	../scripts_conversao_pdf/converter_md-pdf.py	/^DATA_EDICAO_MANUAL = '5 de fevereiro de 2018'$/;"	kind:variable	line:38
+DATA_EDICAO_MANUAL	../scripts_conversao_pdf/markdown2pdf.py	/^DATA_EDICAO_MANUAL = '5 de fevereiro de 2018'$/;"	kind:variable	line:18
+EQUIPE_EDICAO_MANUAL	../scripts_conversao_pdf/converter_md-pdf.py	/^EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio, 1º Ten Borba \\\\\\\\ 1º Ten Esperidião e 2º Sgt Wallace' # '\\\\' = nova linha$/;"	kind:variable	line:41
+EQUIPE_EDICAO_MANUAL	../scripts_conversao_pdf/markdown2pdf.py	/^EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio, 1º Ten Borba \\\\\\\\ 1º Ten Esperidião e 2º Sgt Wallace' # '\\\\' = nova linha$/;"	kind:variable	line:21
+LOCAL_EDICAO_MANUAL	../scripts_conversao_pdf/converter_md-pdf.py	/^LOCAL_EDICAO_MANUAL = 'Brasília-DF'$/;"	kind:variable	line:39
+LOCAL_EDICAO_MANUAL	../scripts_conversao_pdf/markdown2pdf.py	/^LOCAL_EDICAO_MANUAL = 'Brasília-DF'$/;"	kind:variable	line:19
+VERSAO_DSG_TOOLS	../scripts_conversao_pdf/converter_md-pdf.py	/^VERSAO_DSG_TOOLS = '3.1'$/;"	kind:variable	line:37
+VERSAO_DSG_TOOLS	../scripts_conversao_pdf/markdown2pdf.py	/^VERSAO_DSG_TOOLS = '3.1'$/;"	kind:variable	line:17
+VERSAO_QGIS_SUPORTE	../scripts_conversao_pdf/converter_md-pdf.py	/^VERSAO_QGIS_SUPORTE = '3.0'$/;"	kind:variable	line:40
+VERSAO_QGIS_SUPORTE	../scripts_conversao_pdf/markdown2pdf.py	/^VERSAO_QGIS_SUPORTE = '3.0'$/;"	kind:variable	line:20
+consolida_markdown.py	../scripts_conversao_pdf/consolida_markdown.py	1;"	kind:file	line:1
+convert_link2dir.py	../scripts_conversao_pdf/convert_link2dir.py	1;"	kind:file	line:1
+converter_md-pdf.py	../scripts_conversao_pdf/converter_md-pdf.py	1;"	kind:file	line:1
+cover	../scripts_conversao_pdf/converter_md-pdf.py	/^    replace('EQUIPE_EDICAO_MANUAL', EQUIPE_EDICAO_MANUAL)$/;"	kind:variable	line:126
+cover	../scripts_conversao_pdf/markdown2pdf.py	/^    replace('EQUIPE_EDICAO_MANUAL', EQUIPE_EDICAO_MANUAL)$/;"	kind:variable	line:61
+dict_capt	../scripts_conversao_pdf/consolida_markdown.py	/^dict_capt = {$/;"	kind:variable	line:7
+dict_capt	../scripts_conversao_pdf/converter_md-pdf.py	/^dict_capt = {$/;"	kind:variable	line:8
+dict_capt	../scripts_conversao_pdf/updateRepositoryLink.py	/^dict_capt = {$/;"	kind:variable	line:3
+dirBaseLocal	../scripts_conversao_pdf/consolida_markdown.py	/^dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "\/..\/" # diretório base local$/;"	kind:variable	line:4
+dirBaseLocal	../scripts_conversao_pdf/convert_link2dir.py	/^dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "\/..\/" # diretório base local$/;"	kind:variable	line:5
+dirBaseLocal	../scripts_conversao_pdf/converter_md-pdf.py	/^dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "\/..\/" # diretório base local$/;"	kind:variable	line:25
+dirBaseLocal	../scripts_conversao_pdf/markdown2pdf.py	/^dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "\/..\/" # diretório base local$/;"	kind:variable	line:5
+dirGif	../scripts_conversao_pdf/converter_md-pdf.py	/^			dirGif = line.split("](")[1].split(")")[0].replace(")", "").replace("\\n", "")$/;"	kind:variable	line:107
+dirGif	../scripts_conversao_pdf/markdown2pdf.py	/^			dirGif = line.split("](")[1].split(")")[0].replace(")", "").replace("\\n", "")$/;"	kind:variable	line:42
+dirImg	../scripts_conversao_pdf/convert_link2dir.py	/^dirImg = dirBaseLocal + r'imagens\/'$/;"	kind:variable	line:10
+dirImg	../scripts_conversao_pdf/converter_md-pdf.py	/^dirImg = dirBaseLocal + r'imagens\/'$/;"	kind:variable	line:30
+dirImg	../scripts_conversao_pdf/markdown2pdf.py	/^dirImg = dirBaseLocal + r'imagens\/'$/;"	kind:variable	line:10
+dir_cover	../scripts_conversao_pdf/converter_md-pdf.py	/^dir_cover = dirBaseLocal + 'scripts_conversao_pdf\/cover-template.tex'$/;"	kind:variable	line:34
+dir_cover	../scripts_conversao_pdf/markdown2pdf.py	/^dir_cover = dirBaseLocal + 'scripts_conversao_pdf\/cover-template.tex'$/;"	kind:variable	line:14
+dir_md	../scripts_conversao_pdf/updateRepositoryLink.py	/^dir_md = '\/home\/proc\/Documentos\/projetos\/conversao_manual_pdf\/DsgTools.wiki\/'$/;"	kind:variable	line:1
+file	../scripts_conversao_pdf/updateRepositoryLink.py	/^        file = f.readlines()$/;"	kind:variable	line:24
+gifDict	../scripts_conversao_pdf/converter_md-pdf.py	/^gifDict = dict() # dicionário de .GIF no texto$/;"	kind:variable	line:35
+gifDict	../scripts_conversao_pdf/markdown2pdf.py	/^gifDict = dict() # dicionário de .GIF no texto$/;"	kind:variable	line:15
+i	../scripts_conversao_pdf/converter_md-pdf.py	/^i = 1 # iniciar a contagem de .GIF$/;"	kind:variable	line:36
+i	../scripts_conversao_pdf/markdown2pdf.py	/^i = 1 # iniciar a contagem de .GIF$/;"	kind:variable	line:16
+imgPath	../scripts_conversao_pdf/converter_md-pdf.py	/^			imgPath = line.split("\\"")[1].replace(".png", "_.png")$/;"	kind:variable	line:101
+imgPath	../scripts_conversao_pdf/markdown2pdf.py	/^			imgPath = line.split("\\"")[1].replace(".png", "_.png")$/;"	kind:variable	line:36
+imgSub	../scripts_conversao_pdf/converter_md-pdf.py	/^			imgSub = line.split("\\"")[4].split(" ]")[0].replace("> ", "")$/;"	kind:variable	line:102
+imgSub	../scripts_conversao_pdf/markdown2pdf.py	/^			imgSub = line.split("\\"")[4].split(" ]")[0].replace("> ", "")$/;"	kind:variable	line:37
+img_dir_git_dsg	../scripts_conversao_pdf/convert_link2dir.py	/^img_dir_git_dsg = r'https:\/\/raw.githubusercontent.com\/wiki\/dsgoficial\/DsgTools\/' # diretório base Github$/;"	kind:variable	line:8
+img_dir_git_dsg	../scripts_conversao_pdf/converter_md-pdf.py	/^img_dir_git_dsg = r'https:\/\/raw.githubusercontent.com\/wiki\/dsgoficial\/DsgTools\/' # diretório base Github$/;"	kind:variable	line:28
+img_dir_git_dsg	../scripts_conversao_pdf/markdown2pdf.py	/^img_dir_git_dsg = r'https:\/\/raw.githubusercontent.com\/wiki\/dsgoficial\/DsgTools\/' # diretório base Github$/;"	kind:variable	line:8
+img_dir_youtube	../scripts_conversao_pdf/convert_link2dir.py	/^img_dir_youtube = r'http:\/\/img.youtube.com\/vi\/' # link base para thumbnails de vídeos no YouTube$/;"	kind:variable	line:9
+img_dir_youtube	../scripts_conversao_pdf/converter_md-pdf.py	/^img_dir_youtube = r'http:\/\/img.youtube.com\/vi\/' # link base para thumbnails de vídeos no YouTube$/;"	kind:variable	line:29
+img_dir_youtube	../scripts_conversao_pdf/markdown2pdf.py	/^img_dir_youtube = r'http:\/\/img.youtube.com\/vi\/' # link base para thumbnails de vídeos no YouTube$/;"	kind:variable	line:9
+latex_content	../scripts_conversao_pdf/converter_md-pdf.py	/^	latex_content = latex_content.replace(key, gifDict[key])$/;"	kind:variable	line:161
+latex_content	../scripts_conversao_pdf/converter_md-pdf.py	/^	latex_content = latex_file.read()$/;"	kind:variable	line:120
+latex_content	../scripts_conversao_pdf/markdown2pdf.py	/^	latex_content = latex_content.replace(key, gifDict[key])$/;"	kind:variable	line:97
+latex_content	../scripts_conversao_pdf/markdown2pdf.py	/^	latex_content = latex_file.read()$/;"	kind:variable	line:55
+latex_name	../scripts_conversao_pdf/converter_md-pdf.py	/^    latex_name = latex_name.replace(" ", "\\ ")$/;"	kind:variable	line:178
+latex_name	../scripts_conversao_pdf/converter_md-pdf.py	/^latex_name = os.path.abspath(md_dir_out).split(".md")[0] + ".tex"$/;"	kind:variable	line:33
+latex_name	../scripts_conversao_pdf/markdown2pdf.py	/^latex_name = md_dir_out.split(".md")[0] + ".tex"$/;"	kind:variable	line:13
+line	../scripts_conversao_pdf/convert_link2dir.py	/^            .replace(r'\/0', '')$/;"	kind:variable	line:25
+line	../scripts_conversao_pdf/convert_link2dir.py	/^            line = line.replace(img_dir_git_dsg, dirBaseLocal)        $/;"	kind:variable	line:20
+line	../scripts_conversao_pdf/converter_md-pdf.py	/^				line = 'GIF-DICT-0{}'.format(i)$/;"	kind:variable	line:109
+line	../scripts_conversao_pdf/converter_md-pdf.py	/^				line = 'GIF-DICT-{}'.format(i)$/;"	kind:variable	line:111
+line	../scripts_conversao_pdf/converter_md-pdf.py	/^			line = "- [ ![]({1}) {0} ]({2})\\n".format(imgSub, imgPath, link)$/;"	kind:variable	line:104
+line	../scripts_conversao_pdf/converter_md-pdf.py	/^			line = "_"$/;"	kind:variable	line:94
+line	../scripts_conversao_pdf/converter_md-pdf.py	/^			line = "_\\n"$/;"	kind:variable	line:96
+line	../scripts_conversao_pdf/converter_md-pdf.py	/^            .replace(r'\/0', '')$/;"	kind:variable	line:81
+line	../scripts_conversao_pdf/converter_md-pdf.py	/^            line = line.replace(img_dir_git_dsg, dirBaseLocal)        $/;"	kind:variable	line:76
+line	../scripts_conversao_pdf/markdown2pdf.py	/^				line = 'GIF-DICT-0{}'.format(i)$/;"	kind:variable	line:44
+line	../scripts_conversao_pdf/markdown2pdf.py	/^				line = 'GIF-DICT-{}'.format(i)$/;"	kind:variable	line:46
+line	../scripts_conversao_pdf/markdown2pdf.py	/^			line = "- [ ![]({1}) {0} ]({2})\\n".format(imgSub, imgPath, link)$/;"	kind:variable	line:39
+line	../scripts_conversao_pdf/markdown2pdf.py	/^			line = "_"$/;"	kind:variable	line:29
+line	../scripts_conversao_pdf/markdown2pdf.py	/^			line = "_\\n"$/;"	kind:variable	line:31
+line	../scripts_conversao_pdf/updateRepositoryLink.py	/^                    line = line.replace("lcoandrade", "dsgoficial")$/;"	kind:variable	line:28
+lines	../scripts_conversao_pdf/consolida_markdown.py	/^                lines = f.read().replace(line, subs)$/;"	kind:variable	line:36
+lines	../scripts_conversao_pdf/convert_link2dir.py	/^    lines = f.readlines()$/;"	kind:variable	line:13
+lines	../scripts_conversao_pdf/converter_md-pdf.py	/^                lines = f.read().replace(line, subs)$/;"	kind:variable	line:58
+lines	../scripts_conversao_pdf/converter_md-pdf.py	/^    lines = f.readlines()$/;"	kind:variable	line:69
+link	../scripts_conversao_pdf/converter_md-pdf.py	/^			link = line.split("](")[1].split(")")[0]$/;"	kind:variable	line:103
+link	../scripts_conversao_pdf/markdown2pdf.py	/^			link = line.split("](")[1].split(")")[0]$/;"	kind:variable	line:38
+markdown2pdf.py	../scripts_conversao_pdf/markdown2pdf.py	1;"	kind:file	line:1
+md	../scripts_conversao_pdf/converter_md-pdf.py	/^    md = f.readlines()$/;"	kind:variable	line:90
+md	../scripts_conversao_pdf/markdown2pdf.py	/^    md = f.readlines()$/;"	kind:variable	line:25
+md_dir	../scripts_conversao_pdf/consolida_markdown.py	/^md_dir = dirBaseLocal + r'scripts_conversao_pdf\/out\/consolidado.md' # md bruto de saída $/;"	kind:variable	line:5
+md_dir	../scripts_conversao_pdf/convert_link2dir.py	/^md_dir = dirBaseLocal + r'scripts_conversao_pdf\/out\/consolidado.md' # md bruto de saída $/;"	kind:variable	line:6
+md_dir	../scripts_conversao_pdf/converter_md-pdf.py	/^md_dir = dirBaseLocal + r'scripts_conversao_pdf\/out\/consolidado.md' # md bruto de saída $/;"	kind:variable	line:26
+md_dir	../scripts_conversao_pdf/markdown2pdf.py	/^md_dir = dirBaseLocal + r'scripts_conversao_pdf\/out\/consolidado.md' # md bruto de saída $/;"	kind:variable	line:6
+md_dir_out	../scripts_conversao_pdf/convert_link2dir.py	/^md_dir_out = dirBaseLocal + r'scripts_conversao_pdf\/out\/Manual_DSG_Tools.md' # md refinado - pronto para o início do bloco de conversão para PDF$/;"	kind:variable	line:7
+md_dir_out	../scripts_conversao_pdf/converter_md-pdf.py	/^md_dir_out = dirBaseLocal + r'scripts_conversao_pdf\/out\/Manual_DSG_Tools.md' # md refinado - pronto para o início do bloco de conversão para PDF$/;"	kind:variable	line:27
+md_dir_out	../scripts_conversao_pdf/markdown2pdf.py	/^md_dir_out = dirBaseLocal + r'scripts_conversao_pdf\/out\/Manual_DSG_Tools.md' # md refinado - pronto para o início do bloco de conversão para PDF$/;"	kind:variable	line:7
+pdf	../scripts_conversao_pdf/converter_md-pdf.py	/^pdf = latex_name.replace('.tex', '.pdf')$/;"	kind:variable	line:181
+pdf	../scripts_conversao_pdf/markdown2pdf.py	/^pdf = latex_name.replace('.tex', '.pdf')$/;"	kind:variable	line:114
+updateRepositoryLink.py	../scripts_conversao_pdf/updateRepositoryLink.py	1;"	kind:file	line:1
