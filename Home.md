@@ -32,7 +32,7 @@ Processo de validação que compara linhas que se conectam e as une baseado nos 
 
 3. **Novo processo de validação: Identificar pontas soltas**
 
-Processo de validação que serve para indicar problemas de conectividade. Recebe como parâmetros
+Processo de validação que serve para indicar problemas de conectividade. Recebe como parâmetros a camada a serem validada, o raio de busca, um parâmetro de escolha de somente os selecionados, a lista de filtros e o tipo de identificação.
 
 ![Identificar pontas soltas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_dangles.gif)
 

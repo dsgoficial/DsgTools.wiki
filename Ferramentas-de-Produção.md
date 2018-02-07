@@ -18,7 +18,7 @@ Com a seleção do banco de dados desejado é possível ver a lista de processos
 
 Todos os processos funcionam em todas as camadas existente no banco de dados selecionado. Existem processos de identificação de erros e processos de correção de erros.
 
-Os processos de identificação apenas levantam _flags_ (erros marcados para posterior análise do operador) enquanto que os processos de correção executam modificações nas camadas, deixando-as em modo edição para posterior ratificação (ou não) de correção pelo operador.
+Os processos de identificação apenas levantam _flags_ (erros marcados para posterior análise do operador) enquanto que os processos de correção executam modificações nas camadas, deixando-as em modo edição para posterior ratificação (ou não) de correção pelo operador. Todas as unidades de medida utilizadas como parâmetros nos processos de validação possuem a mesma unidade da camada original.
 
 A figura seguinte mostra os processos disponíveis e o botão para rodar os processos em destaque.
 
@@ -148,7 +148,18 @@ Quando finalizado, o processo levantará _flags_ para posterior intervenção do
 
 15. __Identificar Pontas Soltas__
 
-Esta ferramenta identifica pontas desconexas de feições em relação a uma dada classe/camada. Abaixo, temos um exemplo de aplicação do processo.
+Processo de validação que serve para indicar problemas de conectividade. Recebe como parâmetros a camada a serem validada, o raio de busca, um parâmetro de escolha de somente os selecionados, a lista de filtros e o tipo de identificação, a saber: 
+
++ `Considerar pontas soltas em linhas não segmentadas`: essa opção serve para identificar problemas de construção de rede; e 
++ `Ignorar pontas soltas em linhas não segmentadas`: esta opção serve para validar linhas que serão utilizadas para fechar áreas.
+
+O processo de identificação de pontas soltas inventaria todos os pontos de início e fim de trechos e contabiliza a conectividade entre eles. Pontos que se relacionam com apenas uma linha são candidados a pontas soltas. 
+
+Após a definição dos candidatos, é criado um _buffer_ em torno de cada candidato e por meio desse _buffer_ é feita uma consulta espacial nos filtros para determinar feições candidatas a filtro. Em seguida, em cada candidato é comparado com o buffer e o ponto candidato: se há intersecção de pelo menos um elemento filtro com o _buffer_ e o ponto candidato não toca (caso que considera as linhas não segmentadas)/intersecta (caso que ignora as linhas não segmentadas) o filtro, o ponto candidato continua na lista de possíveis erros.
+
+Por fim, é feita uma filtragem final com a própria camada para eliminar os pontos de início e fim de trecho.
+
+Abaixo, temos um exemplo de aplicação do processo.
 
 ![parâmetros utilizado na execução.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao61.png)
 
