@@ -30,7 +30,7 @@ img_dir_youtube = r'http://img.youtube.com/vi/' # link base para thumbnails de v
 dirImg = dirBaseLocal + r'imagens/'
 ## converter md-pdf
 # markdown_name = sys.argv[1] # caso dê problema de compilação de LáTeX, o script funciona melhor via linha de comando
-latex_name = md_dir_out.split(".md")[0] + ".tex"
+latex_name = os.path.abspath(md_dir_out).split(".md")[0] + ".tex"
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 gifDict = dict() # dicionário de .GIF no texto
 i = 1 # iniciar a contagem de .GIF
@@ -60,8 +60,6 @@ _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._\n\n
             else:
                 out.write(f.read())
         out.write('\n\n\\pagebreak[1]\n') # deve-se respeitar as linhas puladas
-    print 'Arquivo consolidado gerado na pasta \'out.\''
-
 
 print '\nConsolidação de arquivos Markdown concluída!\n'
 
@@ -160,7 +158,6 @@ latex_content = """
 
 # settar .gif animado como vídeo 
 for key in gifDict.keys():
-	print key, gifDict[key]
 	latex_content = latex_content.replace(key, gifDict[key])
 
 # abaixo, o código serve para limitar o tamanho da imagem na página
@@ -176,6 +173,9 @@ with open(latex_name, "w") as latex_file:
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImg +r'brasao.png}', \
         r'\includegraphics[width=0.17\textwidth, keepaspectratio]{'+ dirImg +r'brasao.png}').replace(\
         r'\begin{figure}[htbp]', r'\begin{figure}[H]'))
+
+if " " in latex_name:
+    latex_name = latex_name.replace(" ", "\ ")
 
 os.system("pdflatex %s" % (latex_name))
 pdf = latex_name.replace('.tex', '.pdf')
