@@ -1,6 +1,6 @@
 Welcome to the DsgTools wiki!
 
-[Versão em PDF do manual (v3.0.8)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais_versoes_anteriores/)
+[Versão em PDF do manual (v3.0.8)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais_versoes_anteriores/Manual_DSG_Tools-v3.0.8.pdf)
 
 [Versão em PDF do manual (mais recente).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
 
