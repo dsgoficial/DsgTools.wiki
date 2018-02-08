@@ -12,7 +12,7 @@ Welcome to the DsgTools wiki!
 
 *Acompanhando as melhorias no QGIS, o DSGTools agora possui versão mínima 2.18*
 
-### Novas funcionalidades:
+### Novas funcionalidades
 
 1. **Novo modelo de banco de dados: EDGV 3.0**
 
@@ -54,9 +54,9 @@ Em uma camada de cobertura terrestre não pode haver nem buracos nem sobreposiç
 
 8. **Novo processo de validação: Identificar sobreposições em layers**
 
-### Melhorias:
+### Melhorias
 
-1. **Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há múltiplas opções para a seleção **
+1. **Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há múltiplas opções para a seleção**
 
 ![Ferramenta de seleção genérica com menu de contexto](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/layer_selection.gif)
 
