@@ -78,6 +78,10 @@ Os parâmetros desse processo são os presentes na figura abaixo.
 
 ![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao13.png)
 
+#### __Cortar elementos utilizando áreas como referência__
+
+< TEXTO AUSENTE >
+
 #### __Desagregar geometrias__
 
 Esse processo separa multigeometrias facilitando o processamento das mesmas pelo banco de dados. Ou seja, caso se tenha um arquipélago com um único ID no banco de dados, eles serão separados criando um ID para cada ilha componente do arquipélago.
@@ -226,7 +230,7 @@ Assim, quando rodado, o processo une apenas as que possuíam atributos em comum.
 
 ![parâmetro utilizados nesta execução.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao65.png)
 
-#### __Overlay Elements with Areas__
+#### __Quebrar linhas com linhas__
 
 < TEXTO AUSENTE >
 

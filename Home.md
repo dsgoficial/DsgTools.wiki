@@ -22,7 +22,7 @@ A CONCAR (Comissão de Cartografia) disponibilizou em sua página de internet a 
 
 * [Versão preliminar dos anexos](http://www.concar.gov.br/detalheDocumentos.aspx?cod=366)
 
-Foi implementada no DsgTools a norma supracitada. Por se tratar de uma norma preliminar, o banco implementado também é preliminar, ou seja, está sujeito a correções. A implementação é uma versão beta e a migração dos dados será a cargo do usuário. Após consolidação do modelo, a equipe do DSGTools disponibilizará um conversor da versão 2.1.3 para a versão 3.0 .
+Foi implementada no DsgTools a norma supracitada. Por se tratar de uma norma preliminar, o banco implementado também é preliminar, ou seja, está sujeito a correções. A implementação é uma versão beta e a migração dos dados será a cargo do usuário. Após consolidação do modelo, a equipe do DSGTools disponibilizará um conversor da versão 2.1.3 para a versão 3.0.
 
 2. **Novo processo de validação: Unir linhas com atributos comuns**
 
@@ -30,11 +30,15 @@ Processo de validação que compara linhas que se conectam e as une baseado nos 
 
 ![Unir linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/merge_lines.gif)
 
+Para maiores informações sobre este método, visite [Unir linhas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#unir-linhas) na nossa Wiki.
+
 3. **Novo processo de validação: Identificar pontas soltas**
 
 Processo de validação que serve para indicar problemas de conectividade. Recebe como parâmetros a camada a serem validada, o raio de busca, um parâmetro de escolha de somente os selecionados, a lista de filtros e o tipo de identificação.
 
 ![Identificar pontas soltas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_dangles.gif)
+
+Para maiores informações sobre este método, visite [Identificar Pontas Soltas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#identificar-pontas-soltas) na nossa Wiki.
 
 4. **Novo processo de validação: Quebrar linhas com linhas**
 
@@ -42,11 +46,15 @@ Processo de validação que serve para aproximar linhas em um raio de atração 
 
 ![Quebrar linhas com linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/line_on_line_overlay.gif)
 
+Para maiores informações sobre este método, visite [Quebrar linhas com linhas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#quebrar-linhas-com-linhas) na nossa Wiki.
+
 5. **Novo processo de validação: Cortar elementos utilizando áreas como referência**
 
 Processo que consiste cortar um conjunto de feições de acordo com as feições da camada de referência. Existem duas opções: manter os elementos fora da referência e descartar os elementos fora da referência.
 
-![Identificar pontas soltas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/overlay_areas_with_elements.gif)
+![Cortar elementos utilizando áreas como referência](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/overlay_areas_with_elements.gif)
+
+Para maiores informações sobre este método, visite [Cortar elementos utilizando áreas como referência]() na nossa Wiki.
 
 6. **Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre**
 
