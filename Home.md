@@ -104,7 +104,7 @@ A Ferramenta de (Re)Classificação agora permite:
 
 ![Escolha de cores para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_button_color.gif)
 
-* A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
+* atribuição informações complementares (_tooltips_);
 
 ![Atribuição de informações complementares para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_tooltip.gif)
 
