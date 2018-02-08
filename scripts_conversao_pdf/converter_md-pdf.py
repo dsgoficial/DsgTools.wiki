@@ -35,7 +35,7 @@ dict_capt = {
     12 : "Converter-Banco-de-Dados.md"    
 }
 ## converter links
-dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "/../" # diretório base local
+dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + '/../' # diretório base local
 md_dir = dirBaseLocal + r'scripts_conversao_pdf/out/consolidado.md' # md bruto de saída 
 md_dir_out = dirBaseLocal + r'scripts_conversao_pdf/out/Manual_DSG_Tools.md' # md refinado - pronto para o início do bloco de conversão para PDF
 img_dir_git_dsg = r'https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/' # diretório base Github
@@ -43,14 +43,14 @@ img_dir_youtube = r'http://img.youtube.com/vi/' # link base para thumbnails de v
 dirImg = dirBaseLocal + r'imagens/'
 ## converter md-pdf
 # markdown_name = sys.argv[1] # caso dê problema de compilação de LáTeX, o script funciona melhor via linha de comando
-latex_name = os.path.abspath(md_dir_out).split(".md")[0] + ".tex"
+latex_name = os.path.abspath(md_dir_out).split('.md')[0] + '.tex'
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 #gifDict = dict() # dicionário de .GIF no texto
-GIT_CHANGE_LOG_TITLE = "## Alterações da versão 3.1" # se preenchido, removerá o changelog da Intro do PDF
+GIT_CHANGE_LOG_TITLE = '## Alterações da versão 3.1' # se preenchido, removerá o changelog da Intro do PDF
 VERSAO_DSG_TOOLS = '3.1'
 DATA_EDICAO_MANUAL = '5 de fevereiro de 2018'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
-VERSAO_QGIS_SUPORTE = '3.0'
+VERSAO_QGIS_SUPORTE = '2.18'
 EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio, 1º Ten Borba \\\\ 1º Ten Esperidião e 2º Sgt Wallace' # '\\' = nova linha
 
 print '\nConsolidação de arquivos Markdown iniciada.\n'
@@ -160,7 +160,7 @@ latex_content = """
                 \def\\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
                 \usepackage{fancyhdr}
                 \\fancypagestyle{alim}{\\fancyhf{}\\renewcommand{\headrulewidth}{0pt}\\fancyfoot[R]{
-                    \includegraphics{DIRETORIO_PNG_LICENSE}
+                    \href{http://creativecommons.org/licenses/by-nc-sa/4.0/}{\includegraphics{DIRETORIO_PNG_LICENSE}}
                 }}
                 \usepackage{float}
                 \usepackage[utf8x]{inputenc}

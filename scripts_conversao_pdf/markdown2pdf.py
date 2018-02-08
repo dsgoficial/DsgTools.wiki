@@ -67,7 +67,7 @@ latex_content = """
                 \def\\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
                 \usepackage{fancyhdr}
                 \\fancypagestyle{alim}{\\fancyhf{}\\renewcommand{\headrulewidth}{0pt}\\fancyfoot[R]{
-                    \includegraphics{DIRETORIO_PNG_LICENSE}
+                    \href{http://creativecommons.org/licenses/by-nc-sa/4.0/}{\includegraphics{DIRETORIO_PNG_LICENSE}}
                 }}
                 \usepackage{float}
                 \usepackage[utf8x]{inputenc}
