@@ -479,7 +479,7 @@ A figura seguinte mostra os processos disponíveis e o botão para rodar os proc
 
 Todos os processos necessitam de parâmetros para serem executados, eles são diferentes de acordo com cada processo, com exceção da seleção de classes. Os processos podem ser rodados em um conjunto de classes, permitindo ao usuário do DsgTools mais rapidez na correção de problemas específicos de uma dada classe.
 
-#### __Colar camada em camada__
+#### __Colar Camada em Camada__
 
 Este processo atrai uma camada para outra camada, ou seja, funciona entre camadas. Este processo é util para garantir a resolução de problemas de sobreposição e vazios (_gaps_) entre as camadas selecionadas. O processo necessita que uma classe seja determinada como referência, desta forma todas as feições da outra classe serão atraídas para a referência. A figura abaixo mostra problemas de vazio entre camadas.
 
@@ -493,7 +493,7 @@ O resultado pode ser visto na próxima figura.
 
 ![problema resolvido.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao6.png)
 
-#### __Colar geometrias__
+#### __Colar Geometrias__
 
 Processo que usa o GRASS de forma semelhante ao "Limpar geometrias", porém ele apenas executa o _snap_. Este processo funciona dentro de uma camada, não entre camadas. Na figura abaixo podemos ver uma geometria com erro de aquisição.
 
@@ -505,7 +505,7 @@ Após rodar o processo o resultado é o seguinte com os parâmetros da figura se
 
 ![geometria após o Colar (_Snap_).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao9.png)
 
-#### __Colar linhas na moldura__
+#### __Colar Linhas na Moldura__
 
 O processo de colar linhas na moldura prolonga linhas e faz o snap das mesmas para a moldura do produto. O processo densifica a moldura criando novos vértices nela que são usados no processo de fechamento de áreas usado no processo "Fechar polígonos de Cobertura Terrestre". Da mesma forma como o processo de identificação de linhas pequenas é necessário que o operador informe a tolerância para o processo e as classes que serão processadas no diálogo mostrado abaixo.
 
@@ -519,7 +519,7 @@ Gerando o resultado a seguir.
 
 ![resultado do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao12_.png)
 
-#### __Colar na grade__
+#### __Colar na Grade__
 
 Este processo funciona com o uso da função ST_SnapToGrid do PostGIS, que cola todos os pontos da geometria num grid regular. O objetivo desta ferramenta é ajustar a precisão das coordenadas. Ele é essencial para que os processamentos topológicos corretamente, para garantir que, por exemplo, duas geometrias se toquem de fato.
 
@@ -531,11 +531,19 @@ Os parâmetros desse processo são os presentes na figura abaixo.
 
 ![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao13.png)
 
-#### __Desagregar geometrias__
+#### __Cortar Elementos Utilizando Áreas como Referência__
+
+< TEXTO AUSENTE >
+
+#### __Desagregar Geometrias__
 
 Esse processo separa multigeometrias facilitando o processamento das mesmas pelo banco de dados. Ou seja, caso se tenha um arquipélago com um único ID no banco de dados, eles serão separados criando um ID para cada ilha componente do arquipélago.
 
-#### __Fechar polígonos de Cobertura Terrestre__
+#### __Dissolver Polígonos com Atributos Comuns__
+
+< TEXTO AUSENTE >
+
+#### __Fechar Polígonos de Cobertura Terrestre__
 
 Para este processo funcionar é necessário que exista uma configuração de cobertura terrestra para o banco de dados selecionado. O processo de configuração de cobertura terrestre pode ser visto em no tópico `Cobertura Terrestre`.
 
@@ -545,7 +553,7 @@ A figura a seguir mostra um exemplo de uso da ferramenta.
 
 ![comparativo antes e depois do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao14.png)
 
-#### __Forçar validade de geometrias__
+#### __Forçar Validade de Geometrias__
 
 Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda em todas as feições levantadas pelo processo "Identificar geometrias inválidas". A seguir, mostram-se o antes e depois do processo para dois casos de autointerseção.
 
@@ -553,51 +561,13 @@ Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda
 
 ![exemplo 2 de erro de autoinserção e resultado do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao16.png)
 
-#### __Identificar geometrias duplicadas__
+#### __Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre__
 
-Processo que identifica geometrias repetidas no banco de dados. Para cada geometria duplicada é levantada uma _flag_.
+< TEXTO AUSENTE >
 
-#### __Identificar geometrias inválidas__
+#### __Identificar Buracos na Camada__
 
-Este processo funciona com o uso da função `ST\_IsValid` do PostGIS. Sendo assim, polígonos com autointerseção ou conforme as figuras do método `Forçar validade de geometrias` são inválidos e, portanto, identificados por meio de _flags_.
-
-#### __Identificar geometrias não simples__
-
-O processo funciona gerando _flags_ para geometrias não simples. O conceito pode ser visto na próxima imagem, onde as feições (b) e (d) são não simples e as (a) e (c), são simples.
-
-![exemplos de geometrias simples e não simples.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao17.png)
-
-#### __Identificar linhas pequenas__
-
-Este processo funciona de maneira simples: identifica, de acordo com um comprimento limite, linhas pequenas e levanta _flags_ para cada uma delas.
-
-#### __Identificar vértices próximos a arestas__
-
-Este processo necessita da entrada de uma tolerância pelo operador para identificar os vértices que são considerados errôneos por estarem muito próximo a arestas. A entrada da tolerância é feita por meio da janela da próxima figura que é mostrada ao operador no momento da execução do processo.
-
-![parâmetros do processo `Identificar vértices próximos a arestas`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao18.png)
-
-O funcionamento pode ser exemplificado com o uso da feição mostrada na figura seguinte. O vértice em destaque com o quadrado amarelo será identificado e levantado como _flag_ por estar a uma distância menor que a tolerância da aresta presente logo abaixo dele.
-
-![funcionamento do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao19.png)
-
-#### __Identificar áreas pequenas__
-
-Processo que funciona exatamente como o `Identificar linhas pequenas`, porém a tolerância usada é a área mínima a ser comparada.
-
-#### __Identificar ângulos fora de limites__
-
-Este processo funciona identificando vértices de feições do tipo linha e área que formam ângulos fora de um limite pré-estabelecido. Este limite deve ser fornecido pelo operador no momento de execução do processo. Abaixo, pode-se ver a entrada do valor de 10° como limite.
-
-![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao20.png)
-
-Considere que a feição analisada será a da próxima figura.
-
-![feição a ser analisada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao21.png)
-
-Quando finalizado, o processo levantará _flags_ para posterior intervenção do operador, marcando os vértices mostrados na figura abaixo.
-
-![_flags_ indicadas pelo processo `Identificar ângulos fora de limites`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao22.png)
+< TEXTO AUSENTE >
 
 #### __Identificar Pontas Soltas__
 
@@ -620,19 +590,58 @@ Abaixo, temos um exemplo de aplicação do processo.
 
 ![_zoom_ em uma das _flags_ levantadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao60.png)
 
-#### __Identify Earth Coverage Gaps and Overlaps__
+
+#### __Identificar Sobreposições em Camadas__
 
 < TEXTO AUSENTE >
 
-#### __Identificar Buracos em Camadas__
+#### __Identificar Geometrias Duplicadas__
 
-< TEXTO AUSENTE >
+Processo que identifica geometrias repetidas no banco de dados. Para cada geometria duplicada é levantada uma _flag_.
 
-#### __Identificar Sobreposições__
+#### __Identificar Geometrias Inválidas__
 
-< TEXTO AUSENTE >
+Este processo funciona com o uso da função `ST\_IsValid` do PostGIS. Sendo assim, polígonos com autointerseção ou conforme as figuras do método `Forçar validade de geometrias` são inválidos e, portanto, identificados por meio de _flags_.
 
-#### __Limpar geometrias__
+#### __Identificar Geometrias não Simples__
+
+O processo funciona gerando _flags_ para geometrias não simples. O conceito pode ser visto na próxima imagem, onde as feições (b) e (d) são não simples e as (a) e (c), são simples.
+
+![exemplos de geometrias simples e não simples.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao17.png)
+
+#### __Identificar Linhas Pequenas__
+
+Este processo funciona de maneira simples: identifica, de acordo com um comprimento limite, linhas pequenas e levanta _flags_ para cada uma delas.
+
+#### __Identificar Vértices Próximos a Arestas__
+
+Este processo necessita da entrada de uma tolerância pelo operador para identificar os vértices que são considerados errôneos por estarem muito próximo a arestas. A entrada da tolerância é feita por meio da janela da próxima figura que é mostrada ao operador no momento da execução do processo.
+
+![parâmetros do processo `Identificar vértices próximos a arestas`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao18.png)
+
+O funcionamento pode ser exemplificado com o uso da feição mostrada na figura seguinte. O vértice em destaque com o quadrado amarelo será identificado e levantado como _flag_ por estar a uma distância menor que a tolerância da aresta presente logo abaixo dele.
+
+![funcionamento do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao19.png)
+
+#### __Identificar Áreas Pequenas__
+
+Processo que funciona exatamente como o `Identificar linhas pequenas`, porém a tolerância usada é a área mínima a ser comparada.
+
+#### __Identificar Ângulos Fora de Limites__
+
+Este processo funciona identificando vértices de feições do tipo linha e área que formam ângulos fora de um limite pré-estabelecido. Este limite deve ser fornecido pelo operador no momento de execução do processo. Abaixo, pode-se ver a entrada do valor de 10° como limite.
+
+![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao20.png)
+
+Considere que a feição analisada será a da próxima figura.
+
+![feição a ser analisada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao21.png)
+
+Quando finalizado, o processo levantará _flags_ para posterior intervenção do operador, marcando os vértices mostrados na figura abaixo.
+
+![_flags_ indicadas pelo processo `Identificar ângulos fora de limites`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao22.png)
+
+#### __Limpar Geometrias__
 
 Este processo funciona com o uso do GRASS, executando os seguintes passos:
 
@@ -649,7 +658,7 @@ Resumindo, problemas como os presentes na figura a seguir são resolvidos automa
 
 #### __Limpeza Topológica__
 
-Este processo é muito semelhante ao processo `Limpar geometrias`, funciona, porém, com a criação de uma camada unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo `Limpar geometrias`.
+Este processo é muito semelhante ao processo `Limpar Geometrias`, funciona, porém, com a criação de uma camada unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo `Limpar Geometrias`.
 
 A seguir, o estado inicial das camadas selecionadas:
 
@@ -665,39 +674,25 @@ Abaixo pode-se ver os parâmetros usados neste exemplo.
 
 Uma aplicação recomendada para este método é a análise da cobertura terrestre.
 
-#### __Unir linhas__
-
-Com esta ferramenta, é possível unir linhas que possuam um atributo em comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados obtidos.
-
-![seleção das feições.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao64.png)
-
-Neste exemplo, duas das três partes selecionadas, conforme imagem anterior, possuem um atributo em comum, enquanto e terceira parte, não.
-
-![tabelas de atributos das feições selecionadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao63.png) 
-
-Assim, quando rodado, o processo une apenas as que possuíam atributos em comum.
-
-![parâmetro utilizados nesta execução.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao65.png)
-
-#### __Overlay Elements with Areas__
-
-< TEXTO AUSENTE >
-
-#### __Remover feições duplicadas__
+#### __Remover Feições Duplicadas__
 
 Processo de remoção que funciona usando as _flags_ levantadas pelo processo `Identificar geometrias duplicadas`.
 
-#### __Remover geometrias vazias__
+#### __Remover Geometrias Vazias__
 
 Este funciona removendo feições cujas geometrias são nulas. Ao término do processo é possível ver em detalhes quantas feições foram removidas abrindo-se o log de mensagens do QGIS.
 
-#### __Remover linhas pequenas__
+#### __Remover Linhas Pequenas__
 
 Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar linhas pequenas`.
 
-#### __Remover áreas pequenas__
+#### __Remover Áreas Pequenas__
 
 Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar áreas pequenas`.
+
+#### __Seccionar Linhas com Linhas__
+
+< TEXTO AUSENTE >
 
 #### __Simplificação Topológica de Douglas Peucker__
 
@@ -713,11 +708,21 @@ No caso da figura mostrada anteriormente, o resultado é o visto a seguir.
 
 ![resultado do processo `Simplificação Topológica de Douglas Peucker`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao28.png)
 
-#### __Unbuild Earth Coverage__
+#### __Unir Linhas com Atributos Comuns__
 
-< TEXTO AUSENTE >
+Com esta ferramenta, é possível unir linhas que possuam um atributo em comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados obtidos.
 
-#### __Verificador de regras espaciais__
+![seleção das feições.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao64.png)
+
+Neste exemplo, duas das três partes selecionadas, conforme imagem anterior, possuem um atributo em comum, enquanto e terceira parte, não.
+
+![tabelas de atributos das feições selecionadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao63.png) 
+
+Assim, quando rodado, o processo une apenas as que possuíam atributos em comum.
+
+![parâmetro utilizados nesta execução.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao63.png)
+
+#### __Verificador de Regras Espaciais__
 
 Este processo necessita de uma configuração de regras topológicas para funcionar. Essa definição de regras é feita por meio da aba ```Regras``` na ```Caixa de ferramentas de validação```. O acesso ao editor de regras é feito por meio do botão `Mostrar editor de regras espaciais`. Ao se clicar nesse botão, a caixa de diálogo presente na figura abaixo será mostrado.
 

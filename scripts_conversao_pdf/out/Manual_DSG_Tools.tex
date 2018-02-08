@@ -1153,7 +1153,7 @@ específicos de uma dada classe.
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Colar camada em camada}
+  \textbf{Colar Camada em Camada}
 \end{enumerate}
 
 Este processo atrai uma camada para outra camada, ou seja, funciona
@@ -1192,7 +1192,7 @@ O resultado pode ser visto na próxima figura.
 \setcounter{enumi}{1}
 \tightlist
 \item
-  \textbf{Colar geometrias}
+  \textbf{Colar Geometrias}
 \end{enumerate}
 
 Processo que usa o GRASS de forma semelhante ao ``Limpar geometrias'',
@@ -1226,7 +1226,7 @@ figura seguinte temos o resultado apresentado na figura abaixo desta.
 \setcounter{enumi}{2}
 \tightlist
 \item
-  \textbf{Colar linhas na moldura}
+  \textbf{Colar Linhas na Moldura}
 \end{enumerate}
 
 O processo de colar linhas na moldura prolonga linhas e faz o snap das
@@ -1265,7 +1265,7 @@ Gerando o resultado a seguir.
 \setcounter{enumi}{3}
 \tightlist
 \item
-  \textbf{Colar na grade}
+  \textbf{Colar na Grade}
 \end{enumerate}
 
 Este processo funciona com o uso da função ST\_SnapToGrid do PostGIS,
@@ -1296,7 +1296,17 @@ Os parâmetros desse processo são os presentes na figura abaixo.
 \setcounter{enumi}{4}
 \tightlist
 \item
-  \textbf{Desagregar geometrias}
+  \textbf{Cortar Elementos Utilizando Áreas como Referência}
+\end{enumerate}
+
+\textless{} TEXTO AUSENTE \textgreater{}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{5}
+\tightlist
+\item
+  \textbf{Desagregar Geometrias}
 \end{enumerate}
 
 Esse processo separa multigeometrias facilitando o processamento das
@@ -1306,10 +1316,20 @@ ilha componente do arquipélago.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{5}
+\setcounter{enumi}{6}
 \tightlist
 \item
-  \textbf{Fechar polígonos de Cobertura Terrestre}
+  \textbf{Dissolver Polígonos com Atributos Comuns}
+\end{enumerate}
+
+\textless{} TEXTO AUSENTE \textgreater{}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{7}
+\tightlist
+\item
+  \textbf{Fechar Polígonos de Cobertura Terrestre}
 \end{enumerate}
 
 Para este processo funcionar é necessário que exista uma configuração de
@@ -1337,10 +1357,10 @@ A figura a seguir mostra um exemplo de uso da ferramenta.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{6}
+\setcounter{enumi}{8}
 \tightlist
 \item
-  \textbf{Forçar validade de geometrias}
+  \textbf{Forçar Validade de Geometrias}
 \end{enumerate}
 
 Esse processo funciona com o uso da função \texttt{ST\_MakeValid} do
@@ -1362,144 +1382,28 @@ depois do processo para dois casos de autointerseção.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{7}
-\tightlist
-\item
-  \textbf{Identificar geometrias duplicadas}
-\end{enumerate}
-
-Processo que identifica geometrias repetidas no banco de dados. Para
-cada geometria duplicada é levantada uma \emph{flag}.
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{8}
-\tightlist
-\item
-  \textbf{Identificar geometrias inválidas}
-\end{enumerate}
-
-Este processo funciona com o uso da função
-\texttt{ST\textbackslash{}\_IsValid} do PostGIS. Sendo assim, polígonos
-com autointerseção ou conforme as figuras do método
-\texttt{Forçar\ validade\ de\ geometrias} são inválidos e, portanto,
-identificados por meio de \emph{flags}.
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
 \setcounter{enumi}{9}
 \tightlist
 \item
-  \textbf{Identificar geometrias não simples}
+  \textbf{Identificar Buracos e Sobreposições em Camadas de Cobertura
+  Terrestre}
 \end{enumerate}
 
-O processo funciona gerando \emph{flags} para geometrias não simples. O
-conceito pode ser visto na próxima imagem, onde as feições (b) e (d) são
-não simples e as (a) e (c), são simples.
-
-\begin{figure}[H]
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png}
-\caption{exemplos de geometrias simples e não simples.}
-\end{figure}
+\textless{} TEXTO AUSENTE \textgreater{}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \setcounter{enumi}{10}
 \tightlist
 \item
-  \textbf{Identificar linhas pequenas}
+  \textbf{Identificar Buracos na Camada}
 \end{enumerate}
 
-Este processo funciona de maneira simples: identifica, de acordo com um
-comprimento limite, linhas pequenas e levanta \emph{flags} para cada uma
-delas.
+\textless{} TEXTO AUSENTE \textgreater{}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \setcounter{enumi}{11}
-\tightlist
-\item
-  \textbf{Identificar vértices próximos a arestas}
-\end{enumerate}
-
-Este processo necessita da entrada de uma tolerância pelo operador para
-identificar os vértices que são considerados errôneos por estarem muito
-próximo a arestas. A entrada da tolerância é feita por meio da janela da
-próxima figura que é mostrada ao operador no momento da execução do
-processo.
-
-\begin{figure}[H]
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png}
-\caption{parâmetros do processo
-\texttt{Identificar\ vértices\ próximos\ a\ arestas}.}
-\end{figure}
-
-O funcionamento pode ser exemplificado com o uso da feição mostrada na
-figura seguinte. O vértice em destaque com o quadrado amarelo será
-identificado e levantado como \emph{flag} por estar a uma distância
-menor que a tolerância da aresta presente logo abaixo dele.
-
-\begin{figure}[H]
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao19.png}
-\caption{funcionamento do processo.}
-\end{figure}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{12}
-\tightlist
-\item
-  \textbf{Identificar áreas pequenas}
-\end{enumerate}
-
-Processo que funciona exatamente como o
-\texttt{Identificar\ linhas\ pequenas}, porém a tolerância usada é a
-área mínima a ser comparada.
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{13}
-\tightlist
-\item
-  \textbf{Identificar ângulos fora de limites}
-\end{enumerate}
-
-Este processo funciona identificando vértices de feições do tipo linha e
-área que formam ângulos fora de um limite pré-estabelecido. Este limite
-deve ser fornecido pelo operador no momento de execução do processo.
-Abaixo, pode-se ver a entrada do valor de 10° como limite.
-
-\begin{figure}[H]
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png}
-\caption{parâmetros do processo.}
-\end{figure}
-
-Considere que a feição analisada será a da próxima figura.
-
-\begin{figure}[H]
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao21.png}
-\caption{feição a ser analisada.}
-\end{figure}
-
-Quando finalizado, o processo levantará \emph{flags} para posterior
-intervenção do operador, marcando os vértices mostrados na figura
-abaixo.
-
-\begin{figure}[H]
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao22.png}
-\caption{\emph{flags} indicadas pelo processo
-\texttt{Identificar\ ângulos\ fora\ de\ limites}.}
-\end{figure}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{14}
 \tightlist
 \item
   \textbf{Identificar Pontas Soltas}
@@ -1560,40 +1464,157 @@ Abaixo, temos um exemplo de aplicação do processo.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{15}
+\setcounter{enumi}{12}
 \tightlist
 \item
-  \textbf{Identify Earth Coverage Gaps and Overlaps}
+  \textbf{Identificar Sobreposições em Camadas}
 \end{enumerate}
 
 \textless{} TEXTO AUSENTE \textgreater{}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{13}
+\tightlist
+\item
+  \textbf{Identificar Geometrias Duplicadas}
+\end{enumerate}
+
+Processo que identifica geometrias repetidas no banco de dados. Para
+cada geometria duplicada é levantada uma \emph{flag}.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{14}
+\tightlist
+\item
+  \textbf{Identificar Geometrias Inválidas}
+\end{enumerate}
+
+Este processo funciona com o uso da função
+\texttt{ST\textbackslash{}\_IsValid} do PostGIS. Sendo assim, polígonos
+com autointerseção ou conforme as figuras do método
+\texttt{Forçar\ validade\ de\ geometrias} são inválidos e, portanto,
+identificados por meio de \emph{flags}.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{15}
+\tightlist
+\item
+  \textbf{Identificar Geometrias não Simples}
+\end{enumerate}
+
+O processo funciona gerando \emph{flags} para geometrias não simples. O
+conceito pode ser visto na próxima imagem, onde as feições (b) e (d) são
+não simples e as (a) e (c), são simples.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png}
+\caption{exemplos de geometrias simples e não simples.}
+\end{figure}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \setcounter{enumi}{16}
 \tightlist
 \item
-  \textbf{Identificar Buracos em Camadas}
+  \textbf{Identificar Linhas Pequenas}
 \end{enumerate}
 
-\textless{} TEXTO AUSENTE \textgreater{}
+Este processo funciona de maneira simples: identifica, de acordo com um
+comprimento limite, linhas pequenas e levanta \emph{flags} para cada uma
+delas.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \setcounter{enumi}{17}
 \tightlist
 \item
-  \textbf{Identificar Sobreposições}
+  \textbf{Identificar Vértices Próximos a Arestas}
 \end{enumerate}
 
-\textless{} TEXTO AUSENTE \textgreater{}
+Este processo necessita da entrada de uma tolerância pelo operador para
+identificar os vértices que são considerados errôneos por estarem muito
+próximo a arestas. A entrada da tolerância é feita por meio da janela da
+próxima figura que é mostrada ao operador no momento da execução do
+processo.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png}
+\caption{parâmetros do processo
+\texttt{Identificar\ vértices\ próximos\ a\ arestas}.}
+\end{figure}
+
+O funcionamento pode ser exemplificado com o uso da feição mostrada na
+figura seguinte. O vértice em destaque com o quadrado amarelo será
+identificado e levantado como \emph{flag} por estar a uma distância
+menor que a tolerância da aresta presente logo abaixo dele.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao19.png}
+\caption{funcionamento do processo.}
+\end{figure}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \setcounter{enumi}{18}
 \tightlist
 \item
-  \textbf{Limpar geometrias}
+  \textbf{Identificar Áreas Pequenas}
+\end{enumerate}
+
+Processo que funciona exatamente como o
+\texttt{Identificar\ linhas\ pequenas}, porém a tolerância usada é a
+área mínima a ser comparada.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{19}
+\tightlist
+\item
+  \textbf{Identificar Ângulos Fora de Limites}
+\end{enumerate}
+
+Este processo funciona identificando vértices de feições do tipo linha e
+área que formam ângulos fora de um limite pré-estabelecido. Este limite
+deve ser fornecido pelo operador no momento de execução do processo.
+Abaixo, pode-se ver a entrada do valor de 10° como limite.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png}
+\caption{parâmetros do processo.}
+\end{figure}
+
+Considere que a feição analisada será a da próxima figura.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao21.png}
+\caption{feição a ser analisada.}
+\end{figure}
+
+Quando finalizado, o processo levantará \emph{flags} para posterior
+intervenção do operador, marcando os vértices mostrados na figura
+abaixo.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao22.png}
+\caption{\emph{flags} indicadas pelo processo
+\texttt{Identificar\ ângulos\ fora\ de\ limites}.}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{20}
+\tightlist
+\item
+  \textbf{Limpar Geometrias}
 \end{enumerate}
 
 Este processo funciona com o uso do GRASS, executando os seguintes
@@ -1631,17 +1652,17 @@ automaticamente gerando os resultados presentes na figura posterior.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{19}
+\setcounter{enumi}{21}
 \tightlist
 \item
   \textbf{Limpeza Topológica}
 \end{enumerate}
 
 Este processo é muito semelhante ao processo
-\texttt{Limpar\ geometrias}, funciona, porém, com a criação de uma
+\texttt{Limpar\ Geometrias}, funciona, porém, com a criação de uma
 camada unificada, para que faça uso da topologia do GRASS, que será
 usada para executar a limpeza conforme descrita no processo
-\texttt{Limpar\ geometrias}.
+\texttt{Limpar\ Geometrias}.
 
 A seguir, o estado inicial das camadas selecionadas:
 
@@ -1673,56 +1694,10 @@ terrestre.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{20}
-\tightlist
-\item
-  \textbf{Unir linhas}
-\end{enumerate}
-
-Com esta ferramenta, é possível unir linhas que possuam um atributo em
-comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados
-obtidos.
-
-\begin{figure}[H]
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png}
-\caption{seleção das feições.}
-\end{figure}
-
-Neste exemplo, duas das três partes selecionadas, conforme imagem
-anterior, possuem um atributo em comum, enquanto e terceira parte, não.
-
-\begin{figure}[H]
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png}
-\caption{tabelas de atributos das feições selecionadas.}
-\end{figure}
-
-Assim, quando rodado, o processo une apenas as que possuíam atributos em
-comum.
-
-\begin{figure}[H]
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao65.png}
-\caption{parâmetro utilizados nesta execução.}
-\end{figure}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{21}
-\tightlist
-\item
-  \textbf{Overlay Elements with Areas}
-\end{enumerate}
-
-\textless{} TEXTO AUSENTE \textgreater{}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
 \setcounter{enumi}{22}
 \tightlist
 \item
-  \textbf{Remover feições duplicadas}
+  \textbf{Remover Feições Duplicadas}
 \end{enumerate}
 
 Processo de remoção que funciona usando as \emph{flags} levantadas pelo
@@ -1733,7 +1708,7 @@ processo \texttt{Identificar\ geometrias\ duplicadas}.
 \setcounter{enumi}{23}
 \tightlist
 \item
-  \textbf{Remover geometrias vazias}
+  \textbf{Remover Geometrias Vazias}
 \end{enumerate}
 
 Este funciona removendo feições cujas geometrias são nulas. Ao término
@@ -1745,7 +1720,7 @@ abrindo-se o log de mensagens do QGIS.
 \setcounter{enumi}{24}
 \tightlist
 \item
-  \textbf{Remover linhas pequenas}
+  \textbf{Remover Linhas Pequenas}
 \end{enumerate}
 
 Este processo funciona removendo feições a partir das \emph{flags}
@@ -1756,7 +1731,7 @@ levantadas pelo processo \texttt{Identificar\ linhas\ pequenas}.
 \setcounter{enumi}{25}
 \tightlist
 \item
-  \textbf{Remover áreas pequenas}
+  \textbf{Remover Áreas Pequenas}
 \end{enumerate}
 
 Este processo funciona removendo feições a partir das \emph{flags}
@@ -1765,6 +1740,16 @@ levantadas pelo processo \texttt{Identificar\ áreas\ pequenas}.
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \setcounter{enumi}{26}
+\tightlist
+\item
+  \textbf{Seccionar Linhas com Linhas}
+\end{enumerate}
+
+\textless{} TEXTO AUSENTE \textgreater{}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{27}
 \tightlist
 \item
   \textbf{Simplificação Topológica de Douglas Peucker}
@@ -1806,20 +1791,46 @@ seguir.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{27}
-\tightlist
-\item
-  \textbf{Unbuild Earth Coverage}
-\end{enumerate}
-
-\textless{} TEXTO AUSENTE \textgreater{}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
 \setcounter{enumi}{28}
 \tightlist
 \item
-  \textbf{Verificador de regras espaciais}
+  \textbf{Unir Linhas com Atributos Comuns}
+\end{enumerate}
+
+Com esta ferramenta, é possível unir linhas que possuam um atributo em
+comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados
+obtidos.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png}
+\caption{seleção das feições.}
+\end{figure}
+
+Neste exemplo, duas das três partes selecionadas, conforme imagem
+anterior, possuem um atributo em comum, enquanto e terceira parte, não.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png}
+\caption{tabelas de atributos das feições selecionadas.}
+\end{figure}
+
+Assim, quando rodado, o processo une apenas as que possuíam atributos em
+comum.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png}
+\caption{parâmetro utilizados nesta execução.}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{29}
+\tightlist
+\item
+  \textbf{Verificador de Regras Espaciais}
 \end{enumerate}
 
 Este processo necessita de uma configuração de regras topológicas para

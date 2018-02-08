@@ -40,13 +40,13 @@ Processo de validação que serve para indicar problemas de conectividade. Receb
 
 Para maiores informações sobre este método, visite [Identificar Pontas Soltas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#identificar-pontas-soltas) na nossa Wiki.
 
-4. **Novo processo de validação: Quebrar Linhas com Linhas**
+4. **Novo processo de validação: Seccionar Linhas com Linhas**
 
 Processo de validação que serve para aproximar linhas em um raio de atração e quebrar linhas nas intersecções.
 
 ![Quebrar linhas com linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/line_on_line_overlay.gif)
 
-Para maiores informações sobre este método, visite [Quebrar linhas com linhas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#quebrar-linhas-com-linhas) na nossa Wiki.
+Para maiores informações sobre este método, visite [Seccionar Linhas com Linhas]() na nossa Wiki.
 
 5. **Novo processo de validação: Cortar Elementos Utilizando Áreas como Referência**
 
@@ -68,9 +68,13 @@ Para maiores informações sobre este método, visite [Identificar buracos e sob
 
 Semelhante ao processo de identificar buracos na cobertura terrestre, porém identifica apenas buracos internos a camada.
 
+Para maiores informações sobre este método, visite [Identificar Buracos em Camadas]() na nossa Wiki.
+
 8. **Novo processo de validação: Identificar Sobreposições em Camadas**
 
 Semelhante ao processo de identificar sobreposições na cobertura terrestre, porém identifica apenas sobreposições internas a camada.
+
+Para maiores informações sobre este método, visite [Identificar Sobreposições em Camadas]() na nossa Wiki.
 
 ### Melhorias
 
