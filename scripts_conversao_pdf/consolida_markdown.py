@@ -3,6 +3,7 @@ import os
 
 dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "/../" # diretório base local
 md_dir = dirBaseLocal + r'scripts_conversao_pdf/out/consolidado.md' # md bruto de saída 
+GIT_CHANGE_LOG_TITLE = "## Alterações da versão 3.1" # se preenchido, removerá o changelog da Intro do PDF
 
 dict_capt = {
     # 0 : "_Sidebar.md", # ignorada
