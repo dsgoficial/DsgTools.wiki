@@ -78,7 +78,7 @@ Os parâmetros desse processo são os presentes na figura abaixo.
 
 ![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao13.png)
 
-#### __Cortar elementos utilizando áreas como referência__
+#### __Cortar Elementos Utilizando Áreas como Referência__
 
 < TEXTO AUSENTE >
 
@@ -150,6 +150,14 @@ Quando finalizado, o processo levantará _flags_ para posterior intervenção do
 
 ![_flags_ indicadas pelo processo `Identificar ângulos fora de limites`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao22.png)
 
+#### __Identificar Buracos em Camadas__
+
+< TEXTO AUSENTE >
+
+#### __Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre__
+
+< TEXTO AUSENTE >
+
 #### __Identificar Pontas Soltas__
 
 Processo de validação que serve para indicar problemas de conectividade. Recebe como parâmetros a camada a serem validada, o raio de busca, um parâmetro de escolha de somente os selecionados, a lista de filtros e o tipo de identificação, a saber: 
@@ -171,15 +179,7 @@ Abaixo, temos um exemplo de aplicação do processo.
 
 ![_zoom_ em uma das _flags_ levantadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao60.png)
 
-#### __Identify Earth Coverage Gaps and Overlaps__
-
-< TEXTO AUSENTE >
-
-#### __Identificar Buracos em Camadas__
-
-< TEXTO AUSENTE >
-
-#### __Identificar Sobreposições__
+#### __Identificar Sobreposições em Camadas__
 
 < TEXTO AUSENTE >
 
@@ -216,7 +216,7 @@ Abaixo pode-se ver os parâmetros usados neste exemplo.
 
 Uma aplicação recomendada para este método é a análise da cobertura terrestre.
 
-#### __Unir linhas__
+#### __Unir Linhas com Atributos Comuns__
 
 Com esta ferramenta, é possível unir linhas que possuam um atributo em comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados obtidos.
 
@@ -230,7 +230,7 @@ Assim, quando rodado, o processo une apenas as que possuíam atributos em comum.
 
 ![parâmetro utilizados nesta execução.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao65.png)
 
-#### __Quebrar linhas com linhas__
+#### __Quebrar Linhas com Linhas__
 
 < TEXTO AUSENTE >
 

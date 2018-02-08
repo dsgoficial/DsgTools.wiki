@@ -24,7 +24,7 @@ A CONCAR (Comissão de Cartografia) disponibilizou em sua página de internet a 
 
 Foi implementada no DsgTools a norma supracitada. Por se tratar de uma norma preliminar, o banco implementado também é preliminar, ou seja, está sujeito a correções. A implementação é uma versão beta e a migração dos dados será a cargo do usuário. Após consolidação do modelo, a equipe do DSGTools disponibilizará um conversor da versão 2.1.3 para a versão 3.0.
 
-2. **Novo processo de validação: Unir linhas com atributos comuns**
+2. **Novo processo de validação: Unir Linhas com Atributos Comuns**
 
 Processo de validação que compara linhas que se conectam e as une baseado nos atributos, ou seja, linhas com mesmo conjunto de atributos serão unidas. Recebe como parâmetros a lista de camadas do tipo linha a serem unidas e parâmetros de atração (_snap_) utilizados na limpeza executada como pós processo. Neste processo existe a possibilidade de rodar somente nas feições selecionadas das camadas escolhidas. Após o procedimento de união, é executado um procedimento de limpeza no dado, para eliminar possíveis problemas advindos da união. A animação abaixo ilustra a execução do processo de unir linhas.
 
@@ -32,7 +32,7 @@ Processo de validação que compara linhas que se conectam e as une baseado nos 
 
 Para maiores informações sobre este método, visite [Unir linhas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#unir-linhas) na nossa Wiki.
 
-3. **Novo processo de validação: Identificar pontas soltas**
+3. **Novo processo de validação: Identificar Pontas Soltas**
 
 Processo de validação que serve para indicar problemas de conectividade. Recebe como parâmetros a camada a serem validada, o raio de busca, um parâmetro de escolha de somente os selecionados, a lista de filtros e o tipo de identificação.
 
@@ -40,7 +40,7 @@ Processo de validação que serve para indicar problemas de conectividade. Receb
 
 Para maiores informações sobre este método, visite [Identificar Pontas Soltas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#identificar-pontas-soltas) na nossa Wiki.
 
-4. **Novo processo de validação: Quebrar linhas com linhas**
+4. **Novo processo de validação: Quebrar Linhas com Linhas**
 
 Processo de validação que serve para aproximar linhas em um raio de atração e quebrar linhas nas intersecções.
 
@@ -48,25 +48,27 @@ Processo de validação que serve para aproximar linhas em um raio de atração 
 
 Para maiores informações sobre este método, visite [Quebrar linhas com linhas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#quebrar-linhas-com-linhas) na nossa Wiki.
 
-5. **Novo processo de validação: Cortar elementos utilizando áreas como referência**
+5. **Novo processo de validação: Cortar Elementos Utilizando Áreas como Referência**
 
 Processo que consiste cortar um conjunto de feições de acordo com as feições da camada de referência. Existem duas opções: manter os elementos fora da referência e descartar os elementos fora da referência.
 
 ![Cortar elementos utilizando áreas como referência](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/overlay_areas_with_elements.gif)
 
-Para maiores informações sobre este método, visite [Cortar elementos utilizando áreas como referência]() na nossa Wiki.
+Para maiores informações sobre este método, visite [Cortar elementos utilizando áreas como referência](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#cortar-elementos-utilizando-%C3%A1reas-como-refer%C3%AAncia) na nossa Wiki.
 
-6. **Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre**
+6. **Novo processo de validação: Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre**
 
 Em uma camada de cobertura terrestre não pode haver nem buracos nem sobreposições. Devido a manipulação de dados durante a etapa de aquisição, podem ocorrer buracos e sobreposições de elementos sem que o operador perceba. Sendo assim, foi desenvolvido um processo de validação para verificar a ocorrência de buracos e sobreposições nas camadas que compõem a cobertura terrestre.
 
 ![Identificar buracos e sobreposições em camadas de cobertura terrestre](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/earth_coverage_gaps_and_overlaps.gif)
 
-7. **Novo processo de validação: Identificar buracos em layers**
+Para maiores informações sobre este método, visite [Identificar buracos e sobreposições em camadas de cobertura terrestre]() na nossa Wiki.
+
+7. **Novo processo de validação: Identificar Buracos em Camadas**
 
 Semelhante ao processo de identificar buracos na cobertura terrestre, porém identifica apenas buracos internos a camada.
 
-8. **Novo processo de validação: Identificar sobreposições em layers**
+8. **Novo processo de validação: Identificar Sobreposições em Camadas**
 
 Semelhante ao processo de identificar sobreposições na cobertura terrestre, porém identifica apenas sobreposições internas a camada.
 
@@ -92,7 +94,9 @@ Semelhante ao processo de identificar sobreposições na cobertura terrestre, po
 
 ![Nova interface para configuração dos ajustes para a ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/new_field_toolbox_config.gif)
 
-* A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
+A Ferramenta de (Re)Classificação agora permite:
+
+* escolha de cores para os botões;
 
 ![Escolha de cores para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_button_color.gif)
 
@@ -100,13 +104,13 @@ Semelhante ao processo de identificar sobreposições na cobertura terrestre, po
 
 ![Atribuição de informações complementares para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_tooltip.gif)
 
-* A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
-* A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
-* A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
+* escolher atributos a serem ignorados;
+* escolher atributos como não editáveis; e
+* atribuição de atalhos;
 
 ![Atribuição de atalhos para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_shortcut.gif)
 
-* A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulários de feições deverão ser abertos;
+* escolher na configuração quais formulários de feições deverão ser abertos;
 
 6. **Melhorias na Caixa de Ferramentas de Validação:**
 
