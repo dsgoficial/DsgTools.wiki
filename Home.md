@@ -38,6 +38,10 @@ Processo de validação que serve para indicar problemas de conectividade. Receb
 
 4. **Novo processo de validação: Quebrar linhas com linhas**
 
+Processo de validação que serve para aproximar linhas em um raio de atração e quebrar linhas nas intersecções.
+
+![Quebrar linhas com linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/line_on_line_overlay.gif)
+
 5. **Novo processo de validação: Cortar elementos utilizando áreas como referência**
 
 Processo que consiste cortar um conjunto de feições de acordo com as feições da camada de referência. Existem duas opções: manter os elementos fora da referência e descartar os elementos fora da referência.
