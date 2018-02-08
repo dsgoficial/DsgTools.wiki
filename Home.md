@@ -38,6 +38,10 @@ Processo de validação que serve para indicar problemas de conectividade. Receb
 
 4. **Novo processo de validação: Quebrar linhas com linhas**
 
+Processo de validação que serve para aproximar linhas em um raio de atração e quebrar linhas nas intersecções.
+
+![Quebrar linhas com linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/line_on_line_overlay.gif)
+
 5. **Novo processo de validação: Cortar elementos utilizando áreas como referência**
 
 Processo que consiste cortar um conjunto de feições de acordo com as feições da camada de referência. Existem duas opções: manter os elementos fora da referência e descartar os elementos fora da referência.
@@ -52,7 +56,11 @@ Em uma camada de cobertura terrestre não pode haver nem buracos nem sobreposiç
 
 7. **Novo processo de validação: Identificar buracos em layers**
 
+Semelhante ao processo de identificar buracos na cobertura terrestre, porém identifica apenas buracos internos a camada.
+
 8. **Novo processo de validação: Identificar sobreposições em layers**
+
+Semelhante ao processo de identificar sobreposições na cobertura terrestre, porém identifica apenas sobreposições internas a camada.
 
 ### Melhorias
 
