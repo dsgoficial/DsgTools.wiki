@@ -11,7 +11,7 @@ mantidos no git e são atualizados conforme o que consta neste script.
 
 Nota: há o "suporte a GIF", comentado. Caso queira utilizar os GIF no PDF,
 descomentar as linhas e adicionar "\usepackage{movie15}" ao preâmbulo do 
-LáTeX.
+LaTeX.
 """
 
 # definição de variáveis globais
@@ -206,4 +206,4 @@ if " " in latex_name:
 
 os.system("pdflatex %s" % (latex_name))
 pdf = latex_name.replace('.tex', '.pdf')
-print '\nConversão de Markdown para PDF concluída!\nArquivo .PDF criado em {}!'.format(os.path.abspath(pdf)) 
+print '\nConversão de Markdown para PDF concluída!\nArquivo .PDF criado em {}!'.format(os.path.abspath(pdf))
