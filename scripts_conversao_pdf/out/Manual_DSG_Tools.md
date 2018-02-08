@@ -669,14 +669,15 @@ Uma aplicação recomendada para este método é a análise da cobertura terrest
 
 Com esta ferramenta, é possível unir linhas que possuam um atributo em comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados obtidos.
 
-[seleção das feições.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png)
+![seleção das feições.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png)
 
 Neste exemplo, duas das três partes selecionadas, conforme imagem anterior, possuem um atributo em comum, enquanto e terceira parte, não.
-(/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png) 
+
+![tabelas de atributos das feições selecionadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png) 
 
 Assim, quando rodado, o processo une apenas as que possuíam atributos em comum.
 
-[parâmetro utilizados nesta execução.]/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao65.png)
+![parâmetro utilizados nesta execução.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao65.png)
 
 22. __Overlay Elements with Areas__
 

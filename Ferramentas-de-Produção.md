@@ -216,14 +216,15 @@ Uma aplicação recomendada para este método é a análise da cobertura terrest
 
 Com esta ferramenta, é possível unir linhas que possuam um atributo em comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados obtidos.
 
-[seleção das feições.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao63.png)
+![seleção das feições.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao64.png)
 
 Neste exemplo, duas das três partes selecionadas, conforme imagem anterior, possuem um atributo em comum, enquanto e terceira parte, não.
-(https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao64.png) 
+
+![tabelas de atributos das feições selecionadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao63.png) 
 
 Assim, quando rodado, o processo une apenas as que possuíam atributos em comum.
 
-[parâmetro utilizados nesta execução.]https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao65.png)
+![parâmetro utilizados nesta execução.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao65.png)
 
 #### __Overlay Elements with Areas__
 
