@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 
-import os, sys
+import os # , sys
 
 dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + "/../" # diretório base local
 md_dir = dirBaseLocal + r'scripts_conversao_pdf/out/consolidado.md' # md bruto de saída 
@@ -12,8 +12,7 @@ dirImg = dirBaseLocal + r'imagens/'
 # markdown_name = sys.argv[1] # caso dê problema de compilação de LáTeX, o script funciona melhor via linha de comando
 latex_name = md_dir_out.split(".md")[0] + ".tex"
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
-gifDict = dict() # dicionário de .GIF no texto
-i = 1 # iniciar a contagem de .GIF
+#gifDict = dict() # dicionário de .GIF no texto
 VERSAO_DSG_TOOLS = '3.1'
 DATA_EDICAO_MANUAL = '5 de fevereiro de 2018'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
@@ -24,7 +23,8 @@ EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio, 1º Ten Borba \\\\ 1º Ten Esperidiã
 with open(md_dir_out, 'rb') as f:
     md = f.readlines()
 with open(md_dir_out, 'wb') as f:
-	for line in md:
+	#gifNumber = 1 # iniciar a contagem de .GIF
+    for line in md:
 		if r'```diff' in line or '``` diff'in line:
 			line = "_"
 		elif r'```' in line and len(line) == 4:
@@ -37,16 +37,16 @@ with open(md_dir_out, 'wb') as f:
 			imgSub = line.split("\"")[4].split(" ]")[0].replace("> ", "")
 			link = line.split("](")[1].split(")")[0]
 			line = "- [ ![]({1}) {0} ]({2})\n".format(imgSub, imgPath, link)
-		elif ".gif" in line:
-			# converting .GIF to video type
-			dirGif = line.split("](")[1].split(")")[0].replace(")", "").replace("\n", "")
-			if i < 10:
-				line = 'GIF-DICT-0{}'.format(i)
-			else:
-				line = 'GIF-DICT-{}'.format(i)
-			gifDict[line] = r'\includemovie{1cm}{1cm}{' + dirGif + r'}'
-			line += "\n\n"
-			i += 1
+		#elif ".gif" in line:
+	    #    # converting .GIF to video type
+		#	dirGif = line.split("](")[1].split(")")[0].replace(")", "").replace("\n", "")
+		#	if gifNumber < 10:
+		#		line = 'GIF-DICT-0{}'.format(gifNumber)
+		#	else:
+		#		line = 'GIF-DICT-{}'.format(gifNumber)
+		#	gifDict[line] = r'\includemovie{1cm}{1cm}{' + dirGif + r'}'
+		#	line += "\n\n"
+		#	gifNumber += 1
 		f.write(line)
 
 os.system("pandoc -f markdown -t latex %s -o %s" % (md_dir_out, latex_name))
@@ -66,7 +66,6 @@ latex_content = """
                 \usepackage{graphicx}
                 \def\\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
                 \usepackage{float}
-                \usepackage{movie15}
                 \usepackage[utf8x]{inputenc}
                 \setlength{\parskip}{0.81em}
                 \setlength{\parindent}{4em}
@@ -92,9 +91,8 @@ latex_content = """
                 """ % (cover, latex_content)
 
 # settar .gif animado como vídeo 
-for key in gifDict.keys():
-	print key, gifDict[key]
-	latex_content = latex_content.replace(key, gifDict[key])
+#for key in gifDict.keys():
+#	latex_content = latex_content.replace(key, gifDict[key])
 
 # abaixo, o código serve para limitar o tamanho da imagem na página
 # de modo que evite que fiquem imagens ocupando páginas. As imagens
@@ -110,6 +108,9 @@ with open(latex_name, "w") as latex_file:
         r'\includegraphics[width=0.17\textwidth, keepaspectratio]{'+ dirImg +r'brasao.png}').replace(\
         r'\begin{figure}[htbp]', r'\begin{figure}[H]'))
 
+if " " in latex_name:
+    latex_name = latex_name.replace(" ", "\ ")
+
 os.system("pdflatex %s" % (latex_name))
 pdf = latex_name.replace('.tex', '.pdf')
-print '\nConversão de Markdown para PDF concluída!\nArquivo .PDF criado em {}!'.format(os.path.abspath(pdf)) 
+print '\nConversão de Markdown para PDF concluída!\nArquivo .PDF criado em {}!'.format(os.path.abspath(pdf))

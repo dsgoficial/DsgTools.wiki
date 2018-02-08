@@ -1,10 +1,23 @@
 # -*- coding: utf-8 -*-
 import os # , sys
 
+"""
+Script geral para a conversão a partir dos arquivos da Wiki do DsgTools.
+
+Este script é a junção, na sequência, dos arquivos 'consolida_mardown.py',
+'conver_link2dir.py' e 'markdown2pdf.py'.
+Para fins de teste e observação de comportamento, estes arquivos foram
+mantidos no git e são atualizados conforme o que consta neste script.
+
+Nota: há o "suporte a GIF", comentado. Caso queira utilizar os GIF no PDF,
+descomentar as linhas e adicionar "\usepackage{movie15}" ao preâmbulo do 
+LáTeX.
+"""
+
 # definição de variáveis globais
 
-    # dicionário de capítulos do manual, de forma a possibilitar a correta 
-    # ordenação dos capítulos 
+# dicionário de capítulos do manual, de forma a possibilitar a correta 
+# ordenação dos capítulos 
 dict_capt = {
     # 0 : "_Sidebar.md", # ignorada
     0 : "Home.md",
@@ -32,8 +45,7 @@ dirImg = dirBaseLocal + r'imagens/'
 # markdown_name = sys.argv[1] # caso dê problema de compilação de LáTeX, o script funciona melhor via linha de comando
 latex_name = os.path.abspath(md_dir_out).split(".md")[0] + ".tex"
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
-gifDict = dict() # dicionário de .GIF no texto
-i = 1 # iniciar a contagem de .GIF
+#gifDict = dict() # dicionário de .GIF no texto
 GIT_CHANGE_LOG_TITLE = "## Alterações da versão 3.1" # se preenchido, removerá o changelog da Intro do PDF
 VERSAO_DSG_TOOLS = '3.1'
 DATA_EDICAO_MANUAL = '5 de fevereiro de 2018'
@@ -104,7 +116,8 @@ print '\nConversão de Markdown para PDF iniciada.\n'
 with open(md_dir_out, 'rb') as f:
     md = f.readlines()
 with open(md_dir_out, 'wb') as f:
-	for line in md:
+	#gifNumber = 1 # iniciar a contagem de .GIF
+    for line in md:
 		if r'```diff' in line or '``` diff'in line:
 			line = "_"
 		elif r'```' in line and len(line) == 4:
@@ -117,16 +130,16 @@ with open(md_dir_out, 'wb') as f:
 			imgSub = line.split("\"")[4].split(" ]")[0].replace("> ", "")
 			link = line.split("](")[1].split(")")[0]
 			line = "- [ ![]({1}) {0} ]({2})\n".format(imgSub, imgPath, link)
-		elif ".gif" in line:
-			# converting .GIF to video type
-			dirGif = line.split("](")[1].split(")")[0].replace(")", "").replace("\n", "")
-			if i < 10:
-				line = 'GIF-DICT-0{}'.format(i)
-			else:
-				line = 'GIF-DICT-{}'.format(i)
-			gifDict[line] = r'\includemovie{1cm}{1cm}{' + dirGif + r'}'
-			line += "\n\n"
-			i += 1
+		#elif ".gif" in line:
+	    #    # converting .GIF to video type
+		#	dirGif = line.split("](")[1].split(")")[0].replace(")", "").replace("\n", "")
+		#	if gifNumber < 10:
+		#		line = 'GIF-DICT-0{}'.format(gifNumber)
+		#	else:
+		#		line = 'GIF-DICT-{}'.format(gifNumber)
+		#	gifDict[line] = r'\includemovie{1cm}{1cm}{' + dirGif + r'}'
+		#	line += "\n\n"
+		#	gifNumber += 1
 		f.write(line)
 
 os.system("pandoc -f markdown -t latex %s -o %s" % (md_dir_out, latex_name))
@@ -146,7 +159,6 @@ latex_content = """
                 \usepackage{graphicx}
                 \def\\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
                 \usepackage{float}
-                \usepackage{movie15}
                 \usepackage[utf8x]{inputenc}
                 \setlength{\parskip}{0.81em}
                 \setlength{\parindent}{4em}
@@ -172,8 +184,8 @@ latex_content = """
                 """ % (cover, latex_content)
 
 # settar .gif animado como vídeo 
-for key in gifDict.keys():
-	latex_content = latex_content.replace(key, gifDict[key])
+#for key in gifDict.keys():
+#	latex_content = latex_content.replace(key, gifDict[key])
 
 # abaixo, o código serve para limitar o tamanho da imagem na página
 # de modo que evite que fiquem imagens ocupando páginas. As imagens

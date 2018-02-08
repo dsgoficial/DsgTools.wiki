@@ -23,4 +23,11 @@ with open(md_dir_out, 'wb') as f:
             # caso mudem os vídeos!
             line = line.replace(img_dir_youtube, dirImg + 'youtube/')\
             .replace(r'/0', '')
+        elif "### " in line:
+            # se um novo subcapítulo for iniciado, a numeração de cabeçalhos do 4º nível
+            # deve recomeçar.             
+            count = 0
+        elif "#### " in line:
+            count += 1
+            line.replace("#### ", "{}. ".format(count))
         f.write(line)
