@@ -56,7 +56,11 @@ Em uma camada de cobertura terrestre não pode haver nem buracos nem sobreposiç
 
 7. **Novo processo de validação: Identificar buracos em layers**
 
+Semelhante ao processo de identificar buracos na cobertura terrestre, porém identifica apenas buracos internos a camada.
+
 8. **Novo processo de validação: Identificar sobreposições em layers**
+
+Semelhante ao processo de identificar sobreposições na cobertura terrestre, porém identifica apenas sobreposições internas a camada.
 
 ### Melhorias
 
