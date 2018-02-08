@@ -65,6 +65,10 @@ latex_content = """
                 \usepackage{setspace}
                 \usepackage{graphicx}
                 \def\\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+                \usepackage{fancyhdr}
+                \\fancypagestyle{alim}{\\fancyhf{}\\renewcommand{\headrulewidth}{0pt}\\fancyfoot[R]{
+                    \includegraphics{DIRETORIO_PNG_LICENSE}
+                }}
                 \usepackage{float}
                 \usepackage[utf8x]{inputenc}
                 \setlength{\parskip}{0.81em}
@@ -106,7 +110,7 @@ with open(latex_name, "w") as latex_file:
         r'\includegraphics[width=0.15\textwidth, keepaspectratio]{'+ dirImg +r'dsg.png}').replace(\
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImg +r'brasao.png}', \
         r'\includegraphics[width=0.17\textwidth, keepaspectratio]{'+ dirImg +r'brasao.png}').replace(\
-        r'\begin{figure}[htbp]', r'\begin{figure}[H]'))
+        r'\begin{figure}[htbp]', r'\begin{figure}[H]').replace('DIRETORIO_PNG_LICENSE', dirImg + 'licenca_small.png'))
 
 if " " in latex_name:
     latex_name = latex_name.replace(" ", "\ ")
