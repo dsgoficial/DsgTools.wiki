@@ -46,7 +46,7 @@ Processo de validação que serve para aproximar linhas em um raio de atração 
 
 ![Quebrar linhas com linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/line_on_line_overlay.gif)
 
-Para maiores informações sobre este método, visite [Seccionar Linhas com Linhas]() na nossa Wiki.
+Para maiores informações sobre este método, visite [Seccionar Linhas com Linhas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#seccionar-linhas-com-linhas) na nossa Wiki.
 
 5. **Novo processo de validação: Cortar Elementos Utilizando Áreas como Referência**
 
@@ -62,19 +62,19 @@ Em uma camada de cobertura terrestre não pode haver nem buracos nem sobreposiç
 
 ![Identificar buracos e sobreposições em camadas de cobertura terrestre](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/earth_coverage_gaps_and_overlaps.gif)
 
-Para maiores informações sobre este método, visite [Identificar buracos e sobreposições em camadas de cobertura terrestre]() na nossa Wiki.
+Para maiores informações sobre este método, visite [Identificar buracos e sobreposições em camadas de cobertura terrestre](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#identificar-buracos-e-sobreposi%C3%A7%C3%B5es-em-camadas-de-cobertura-terrestre) na nossa Wiki.
 
 7. **Novo processo de validação: Identificar Buracos em Camadas**
 
 Semelhante ao processo de identificar buracos na cobertura terrestre, porém identifica apenas buracos internos a camada.
 
-Para maiores informações sobre este método, visite [Identificar Buracos em Camadas]() na nossa Wiki.
+Para maiores informações sobre este método, visite [Identificar Buracos em Camadas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#identificar-buracos-na-camada) na nossa Wiki.
 
 8. **Novo processo de validação: Identificar Sobreposições em Camadas**
 
 Semelhante ao processo de identificar sobreposições na cobertura terrestre, porém identifica apenas sobreposições internas a camada.
 
-Para maiores informações sobre este método, visite [Identificar Sobreposições em Camadas]() na nossa Wiki.
+Para maiores informações sobre este método, visite [Identificar Sobreposições em Camadas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#identificar-sobreposi%C3%A7%C3%B5es-em-camadas) na nossa Wiki.
 
 ### Melhorias
 
