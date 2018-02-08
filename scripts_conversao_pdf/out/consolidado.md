@@ -1,5 +1,11 @@
 
-# Home
+# Introdução
+O plugin DSG Tools foi desenvolvido pela Diretoria de Serviço Geográfico (DSG) do Exército Brasileiro (EB) a fim de otimizar as etapas de produção cartográfica com o uso do QGIS. Este manual está dividido em subcapítulos de acordo com as funcionalidades do plugin. Tais funcionalidades são feitas em concordância com as [Normas Técnicas do Sistema Cartográfico Nacional para a INDE](http://www.geoportal.eb.mil.br/index.php/inde2) que podem ser encontradas na página do [Geoportal da DSG](http://www.geoportal.eb.mil.br/).
+
+No vídeo abaixo mostramos o processo de instalação e a visão geral do plugin.
+
+[![Visão Geral](http://img.youtube.com/vi/nrR3AQWPWWs/0.jpg)](http://www.youtube.com/watch?v=nrR3AQWPWWs)
+
 Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico [https://github.com/dsgoficial/DsgTools/wiki](https://github.com/dsgoficial/DsgTools/wiki). Abaixo, os links para o PDF atualizado e API do plugin.
 
 _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
@@ -7,122 +13,33 @@ _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
  
 
 
-[Versão em PDF do manual (v3.0.8)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais_versoes_anteriores/DsgTools_3.0.8.pdf)
+[Versão em PDF do manual (v3.0.8)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.0.8.pdf)
 
-[Versão em PDF do manual (mais recente).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
+[Versão em PDF do manual (v3.1.0) - em desenvolvimento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.1.0.pdf)
+
+[Versão em PDF do manual (v3.1.0_dev)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
 
 [API do DsgTools (para desenvolvedores).](https://dsgoficial.github.io/DSGTools-api/)
-
-## Alterações da versão 3.1
-
-### Novas funcionalidades:
-
-1. **Novo modelo de banco de dados: EDGV 3.0**
-
-A CONCAR (Comissão de Cartografia) disponibilizou em sua página de internet a versão preliminar da EDGV 3.0, a qual pode ser baixada nos seguintes links:
-
-* [Versão preliminar do texto](http://www.concar.gov.br/detalheDocumentos.aspx?cod=365)
-
-* [Versão preliminar dos anexos](http://www.concar.gov.br/detalheDocumentos.aspx?cod=366)
-
-Foi implementada no DSGTools a norma supracitada. Por se tratar de uma norma preliminar, o banco implementado também é preliminar, ou seja, está sujeito a correções. A implementação é uma versão beta e a migração dos dados será a cargo do usuário. Após consolidação do modelo, a equipe do DSGTools disponibilizará um conversor da versão 2.1.3 para a versão 3.0 .
-
-2. **Novo processo de validação: Unir linhas com atributos comuns**
-
-![Unir linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/merge_lines.gif)
-
-3. **Novo processo de validação: Identificar pontas soltas**
-
-![Identificar pontas soltas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_dangles.gif)
-
-4. **Novo processo de validação: Quebrar linhas com linhas**
-
-5. **Novo processo de validação: Quebrar elementos com áreas**
-
-6. **Novo processo de validação: Identificar buracos e sobreposições em camadas de cobertura terrestre**
-
-7. **Novo processo de validação: Identificar buracos em layers**
-
-8. **Novo processo de validação: Identificar sobreposições em layers**
-
-### Melhorias:
-
-1. **Ferramenta de seleção genérica agora abre um menu para que o usuário escolha a feição a ser selecionada quando há sobreposição**
-
-![Ferramenta de seleção genérica com menu de contexto](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/layer_selection.gif)
-
-2. **Ferramenta de área mínima agora permite rotação do gabarito**
-
-![Rotação da ferramenta de área mínima](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/rotate_shape.gif)
-
-3. **Ferramenta de aquisição em ângulos retos agora permite aquisição de linhas**
-
-![Aquisição de linhas usando a ferramenta de ângulos retos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/right_angle_with_lines.gif)
-
-4. **Ferramenta de aquisição de círculos agora permite aquisição de linhas**
-
-![Aquisição de linhas usando a ferramenta de aquisição de círculos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/circle_with_lines.gif)
-
-5. **Nova interface para configuração dos Ajustes para a Ferramenta de (Re)Classificação**
-
-![Nova interface para configuração dos ajustes para a ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/new_field_toolbox_config.gif)
-
-* A Ferramenta de (Re)Classificação agora permite escolha de cores para os botões;
-
-![Escolha de cores para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_button_color.gif)
-
-* A Ferramenta de (Re)Classificação agora permite atribuição informações complementares (_tooltips_);
-
-![Atribuição de informações complementares para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_tooltip.gif)
-
-* A Ferramenta de (Re)Classificação agora permite escolher atributos a serem ignorados;
-* A Ferramenta de (Re)Classificação agora permite escolher atributos como não editáveis;
-* A Ferramenta de (Re)Classificação agora permite atribuição de atalhos;
-
-![Atribuição de atalhos para os botões da ferramenta de (Re)Classificação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/field_toolbox_shortcut.gif)
-
-* A Ferramenta de (Re)Classificação agora permite escolher na configuração quais formulários de feições deverão ser abertos;
-
-6. **Melhorias na Caixa de Ferramentas de Validação:**
-
-* Botão de rodar novamente o último processo de validação executado;
-* A caixa de ferramentas de validação agora mostra o tempo gasto na execução do processo de validação;
-* Nova funcionalidade de limpar flags pelo tipo;
-
-![Filtrar flags pelo tipo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/clean_filtered_flags.gif)
-
-* Nova funcionalidade de limpar todas as flags;
-
-![Filtrar flags pelo tipo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/clean_all_flags.gif)
-
-* Nova funcionalidade de filtrar flags pelo tipo;
-
-![Filtrar flags pelo tipo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/filter_flags.gif)
-
-* Novo histórico de validação;
-
-![Novo histórico de validação](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/new_history.gif)
-
-* Flags agora são carregadas após a execução de processos de validação;
-
-7. **Possibilidade de associar ferramentas do DSGTools com atalhos:**
-
-![Atalhos de ferramentas do DSGTools](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/shortcut.gif)
-
-
-[**Pesquisa de qualidade do DSG Tools 3.1**](https://goo.gl/forms/wOxDMVSnsMPxK3aw1)
-
 
 
 
 \pagebreak[1]
 
-# Introdução
-O plugin DSG Tools foi desenvolvido pela Diretoria de Serviço Geográfico (DSG) do Exército Brasileiro (EB) a fim de otimizar as etapas de produção cartográfica com o uso do QGIS. Este manual está dividido em subcapítulos de acordo com as funcionalidades do plugin. Tais funcionalidades são feitas em concordância com as [Normas Técnicas do Sistema Cartográfico Nacional para a INDE](http://www.geoportal.eb.mil.br/index.php/inde2) que podem ser encontradas na página do [Geoportal da DSG](http://www.geoportal.eb.mil.br/).
+# Requisitos Mínimos do Plugin DSG Tools
+São necessários ao funcionamento adequado do plugin os seguintes programas:
 
-No vídeo abaixo mostramos o processo de instalação e a visão geral do plugin.
+- [ <img src="https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/12-requisitos/qgis.png" width="32"> QGIS (2.18 ou superior) ](http://www.qgis.org/en/site/)
+- [ <img src="https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/12-requisitos/postgresql.png" width="32"> PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
+- [ <img src="https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/12-requisitos/postgis.png" width="32"> PostGIS (2.0 ou superior) ](http://postgis.net/)
+- [ <img src="https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/12-requisitos/spatialite.png" width="32"> SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
 
-[![Visão Geral](http://img.youtube.com/vi/nrR3AQWPWWs/0.jpg)](http://www.youtube.com/watch?v=nrR3AQWPWWs)
+__Usuários de Linux__
+
+É necessário que se instale algumas dependências para o funcionamento do plugin em ambiente Linux: ```python-qt4-sql``` , ```libqt4-sql-psql``` e ```libqt4-sql-sqlite```. Basta executar as linhas de comando abaixo:
+
+- `sudo apt-get install python-qt4-sql`
+- `sudo apt-get install libqt4-sql-psql`
+- `sudo apt-get install libqt4-sql-sqlite`
 
 \pagebreak[1]
 
@@ -554,7 +471,7 @@ Com a seleção do banco de dados desejado é possível ver a lista de processos
 
 Todos os processos funcionam em todas as camadas existente no banco de dados selecionado. Existem processos de identificação de erros e processos de correção de erros.
 
-Os processos de identificação apenas levantam _flags_ (erros marcados para posterior análise do operador) enquanto que os processos de correção executam modificações nas camadas, deixando-as em modo edição para posterior ratificação (ou não) de correção pelo operador.
+Os processos de identificação apenas levantam _flags_ (erros marcados para posterior análise do operador) enquanto que os processos de correção executam modificações nas camadas, deixando-as em modo edição para posterior ratificação (ou não) de correção pelo operador. Todas as unidades de medida utilizadas como parâmetros nos processos de validação possuem a mesma unidade da camada original.
 
 A figura seguinte mostra os processos disponíveis e o botão para rodar os processos em destaque.
 
@@ -562,7 +479,7 @@ A figura seguinte mostra os processos disponíveis e o botão para rodar os proc
 
 Todos os processos necessitam de parâmetros para serem executados, eles são diferentes de acordo com cada processo, com exceção da seleção de classes. Os processos podem ser rodados em um conjunto de classes, permitindo ao usuário do DsgTools mais rapidez na correção de problemas específicos de uma dada classe.
 
-1. __Colar camada em camada__
+#### __Colar camada em camada__
 
 Este processo atrai uma camada para outra camada, ou seja, funciona entre camadas. Este processo é util para garantir a resolução de problemas de sobreposição e vazios (_gaps_) entre as camadas selecionadas. O processo necessita que uma classe seja determinada como referência, desta forma todas as feições da outra classe serão atraídas para a referência. A figura abaixo mostra problemas de vazio entre camadas.
 
@@ -576,7 +493,7 @@ O resultado pode ser visto na próxima figura.
 
 ![problema resolvido.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao6.png)
 
-2. __Colar geometrias__
+#### __Colar geometrias__
 
 Processo que usa o GRASS de forma semelhante ao "Limpar geometrias", porém ele apenas executa o _snap_. Este processo funciona dentro de uma camada, não entre camadas. Na figura abaixo podemos ver uma geometria com erro de aquisição.
 
@@ -588,7 +505,7 @@ Após rodar o processo o resultado é o seguinte com os parâmetros da figura se
 
 ![geometria após o Colar (_Snap_).](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao9.png)
 
-3. __Colar linhas na moldura__
+#### __Colar linhas na moldura__
 
 O processo de colar linhas na moldura prolonga linhas e faz o snap das mesmas para a moldura do produto. O processo densifica a moldura criando novos vértices nela que são usados no processo de fechamento de áreas usado no processo "Fechar polígonos de Cobertura Terrestre". Da mesma forma como o processo de identificação de linhas pequenas é necessário que o operador informe a tolerância para o processo e as classes que serão processadas no diálogo mostrado abaixo.
 
@@ -602,7 +519,7 @@ Gerando o resultado a seguir.
 
 ![resultado do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao12_.png)
 
-4. __Colar na grade__
+#### __Colar na grade__
 
 Este processo funciona com o uso da função ST_SnapToGrid do PostGIS, que cola todos os pontos da geometria num grid regular. O objetivo desta ferramenta é ajustar a precisão das coordenadas. Ele é essencial para que os processamentos topológicos corretamente, para garantir que, por exemplo, duas geometrias se toquem de fato.
 
@@ -614,11 +531,11 @@ Os parâmetros desse processo são os presentes na figura abaixo.
 
 ![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao13.png)
 
-5. __Desagregar geometrias__
+#### __Desagregar geometrias__
 
 Esse processo separa multigeometrias facilitando o processamento das mesmas pelo banco de dados. Ou seja, caso se tenha um arquipélago com um único ID no banco de dados, eles serão separados criando um ID para cada ilha componente do arquipélago.
 
-6. __Fechar polígonos de Cobertura Terrestre__
+#### __Fechar polígonos de Cobertura Terrestre__
 
 Para este processo funcionar é necessário que exista uma configuração de cobertura terrestra para o banco de dados selecionado. O processo de configuração de cobertura terrestre pode ser visto em no tópico `Cobertura Terrestre`.
 
@@ -628,7 +545,7 @@ A figura a seguir mostra um exemplo de uso da ferramenta.
 
 ![comparativo antes e depois do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao14.png)
 
-7. __Forçar validade de geometrias__
+#### __Forçar validade de geometrias__
 
 Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda em todas as feições levantadas pelo processo "Identificar geometrias inválidas". A seguir, mostram-se o antes e depois do processo para dois casos de autointerseção.
 
@@ -636,25 +553,25 @@ Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda
 
 ![exemplo 2 de erro de autoinserção e resultado do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao16.png)
 
-8. __Identificar geometrias duplicadas__
+#### __Identificar geometrias duplicadas__
 
 Processo que identifica geometrias repetidas no banco de dados. Para cada geometria duplicada é levantada uma _flag_.
 
-9. __Identificar geometrias inválidas__
+#### __Identificar geometrias inválidas__
 
 Este processo funciona com o uso da função `ST\_IsValid` do PostGIS. Sendo assim, polígonos com autointerseção ou conforme as figuras do método `Forçar validade de geometrias` são inválidos e, portanto, identificados por meio de _flags_.
 
-10. __Identificar geometrias não simples__
+#### __Identificar geometrias não simples__
 
 O processo funciona gerando _flags_ para geometrias não simples. O conceito pode ser visto na próxima imagem, onde as feições (b) e (d) são não simples e as (a) e (c), são simples.
 
 ![exemplos de geometrias simples e não simples.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao17.png)
 
-11. __Identificar linhas pequenas__
+#### __Identificar linhas pequenas__
 
 Este processo funciona de maneira simples: identifica, de acordo com um comprimento limite, linhas pequenas e levanta _flags_ para cada uma delas.
 
-12. __Identificar vértices próximos a arestas__
+#### __Identificar vértices próximos a arestas__
 
 Este processo necessita da entrada de uma tolerância pelo operador para identificar os vértices que são considerados errôneos por estarem muito próximo a arestas. A entrada da tolerância é feita por meio da janela da próxima figura que é mostrada ao operador no momento da execução do processo.
 
@@ -664,11 +581,11 @@ O funcionamento pode ser exemplificado com o uso da feição mostrada na figura 
 
 ![funcionamento do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao19.png)
 
-13. __Identificar áreas pequenas__
+#### __Identificar áreas pequenas__
 
 Processo que funciona exatamente como o `Identificar linhas pequenas`, porém a tolerância usada é a área mínima a ser comparada.
 
-14. __Identificar ângulos fora de limites__
+#### __Identificar ângulos fora de limites__
 
 Este processo funciona identificando vértices de feições do tipo linha e área que formam ângulos fora de um limite pré-estabelecido. Este limite deve ser fornecido pelo operador no momento de execução do processo. Abaixo, pode-se ver a entrada do valor de 10° como limite.
 
@@ -682,31 +599,40 @@ Quando finalizado, o processo levantará _flags_ para posterior intervenção do
 
 ![_flags_ indicadas pelo processo `Identificar ângulos fora de limites`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao22.png)
 
-15. __Identificar Pontas Soltas__
+#### __Identificar Pontas Soltas__
 
-Esta ferramenta identifica pontas desconexas de feições em relação a uma dada classe/camada.
+Processo de validação que serve para indicar problemas de conectividade. Recebe como parâmetros a camada a serem validada, o raio de busca, um parâmetro de escolha de somente os selecionados, a lista de filtros e o tipo de identificação, a saber: 
+
++ `Considerar pontas soltas em linhas não segmentadas`: essa opção serve para identificar problemas de construção de rede; e 
++ `Ignorar pontas soltas em linhas não segmentadas`: esta opção serve para validar linhas que serão utilizadas para fechar áreas.
+
+O processo de identificação de pontas soltas inventaria todos os pontos de início e fim de trechos e contabiliza a conectividade entre eles. Pontos que se relacionam com apenas uma linha são candidados a pontas soltas. 
+
+Após a definição dos candidatos, é criado um _buffer_ em torno de cada candidato e por meio desse _buffer_ é feita uma consulta espacial nos filtros para determinar feições candidatas a filtro. Em seguida, em cada candidato é comparado com o buffer e o ponto candidato: se há intersecção de pelo menos um elemento filtro com o _buffer_ e o ponto candidato não toca (caso que considera as linhas não segmentadas)/intersecta (caso que ignora as linhas não segmentadas) o filtro, o ponto candidato continua na lista de possíveis erros.
+
+Por fim, é feita uma filtragem final com a própria camada para eliminar os pontos de início e fim de trecho.
 
 Abaixo, temos um exemplo de aplicação do processo.
 
-![parâmetros utilizado na execução.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao60.png)
+![parâmetros utilizado na execução.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao61.png)
 
 ![resultado da execução.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao62.png)
 
-![_zoom_ em uma das _flags_ levantadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao61.png)
+![_zoom_ em uma das _flags_ levantadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao60.png)
 
-16. __Identify Earth Coverage Gaps and Overlaps__
-
-< TEXTO AUSENTE >
-
-17. __Identify Layer Gaps__
+#### __Identify Earth Coverage Gaps and Overlaps__
 
 < TEXTO AUSENTE >
 
-__Identify Overlaps__
+#### __Identificar Buracos em Camadas__
 
 < TEXTO AUSENTE >
 
-18. __Limpar geometrias__
+#### __Identificar Sobreposições__
+
+< TEXTO AUSENTE >
+
+#### __Limpar geometrias__
 
 Este processo funciona com o uso do GRASS, executando os seguintes passos:
 
@@ -721,7 +647,7 @@ Resumindo, problemas como os presentes na figura a seguir são resolvidos automa
 
 ![feições da figura anterior após a aplicação do processo `Limpar geometrias`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao23_resultados.png)
 
-19. __Limpeza Topológica__
+#### __Limpeza Topológica__
 
 Este processo é muito semelhante ao processo `Limpar geometrias`, funciona, porém, com a criação de uma camada unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo `Limpar geometrias`.
 
@@ -739,7 +665,7 @@ Abaixo pode-se ver os parâmetros usados neste exemplo.
 
 Uma aplicação recomendada para este método é a análise da cobertura terrestre.
 
-20. __Unir linhas__
+#### __Unir linhas__
 
 Com esta ferramenta, é possível unir linhas que possuam um atributo em comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados obtidos.
 
@@ -752,27 +678,27 @@ Assim, quando rodado, o processo une apenas as que possuíam atributos em comum.
 
 [parâmetro utilizados nesta execução.]https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao65.png)
 
-21. __Overlay Elements with Areas__
+#### __Overlay Elements with Areas__
 
 < TEXTO AUSENTE >
 
-22. __Remover feições duplicadas__
+#### __Remover feições duplicadas__
 
 Processo de remoção que funciona usando as _flags_ levantadas pelo processo `Identificar geometrias duplicadas`.
 
-23. __Remover geometrias vazias__
+#### __Remover geometrias vazias__
 
 Este funciona removendo feições cujas geometrias são nulas. Ao término do processo é possível ver em detalhes quantas feições foram removidas abrindo-se o log de mensagens do QGIS.
 
-24. __Remover linhas pequenas__
+#### __Remover linhas pequenas__
 
 Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar linhas pequenas`.
 
-25. __Remover áreas pequenas__
+#### __Remover áreas pequenas__
 
 Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar áreas pequenas`.
 
-26. __Simplificação Topológica de Douglas Peucker__
+#### __Simplificação Topológica de Douglas Peucker__
 
 Este processo permite que o algoritmo de simplificação Douglas Peucker seja executado de maneira topólogica em múltiplas camadas. Todas as camadas selecionadas são unificadas para formarem uma única estrutura topológica antes da execução do algoritmo. Esta unificação permite que a simplificação não gere problemas de sobreposição ou vazios entre as camadas selecionadas. Na figura abaixo é possível ver um exemplo de camadas antes da execução do algoritmo.
 
@@ -786,11 +712,11 @@ No caso da figura mostrada anteriormente, o resultado é o visto a seguir.
 
 ![resultado do processo `Simplificação Topológica de Douglas Peucker`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao28.png)
 
-27. __Unbuild Earth Coverage__
+#### __Unbuild Earth Coverage__
 
 < TEXTO AUSENTE >
 
-28. __Verificador de regras espaciais__
+#### __Verificador de regras espaciais__
 
 Este processo necessita de uma configuração de regras topológicas para funcionar. Essa definição de regras é feita por meio da aba ```Regras``` na ```Caixa de ferramentas de validação```. O acesso ao editor de regras é feito por meio do botão `Mostrar editor de regras espaciais`. Ao se clicar nesse botão, a caixa de diálogo presente na figura abaixo será mostrado.
 
@@ -1080,23 +1006,5 @@ Com a escolha feita, deve se escolher o banco de entrada e o banco de saída. De
 Com os bancos de entrada e saída definidos só resta clicar em  `Converter`  e esperar o processamento. Dependendo do tamanho o banco o processo pode levar diversos minutos. Após a conversão aparecerá um resumo das atividades executadas para o usuário verificar se tudo foi convertido corretamente.
 
 ![log de conversão.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/11-conv_bd/converter3.png)
-
-\pagebreak[1]
-
-# Requisitos Mínimos do Plugin DSG Tools
-São necessários ao funcionamento adequado do plugin os seguintes programas:
-
-- [ <img src="https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/12-requisitos/qgis.png" width="32"> QGIS (2.18 ou superior) ](http://www.qgis.org/en/site/)
-- [ <img src="https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/12-requisitos/postgresql.png" width="32"> PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
-- [ <img src="https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/12-requisitos/postgis.png" width="32"> PostGIS (2.0 ou superior) ](http://postgis.net/)
-- [ <img src="https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/12-requisitos/spatialite.png" width="32"> SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
-
-__Usuários de Linux__
-
-É necessário que se instale algumas dependências para o funcionamento do plugin em ambiente Linux: ```python-qt4-sql``` , ```libqt4-sql-psql``` e ```libqt4-sql-sqlite```. Basta executar as linhas de comando abaixo:
-
-- `sudo apt-get install python-qt4-sql`
-- `sudo apt-get install libqt4-sql-psql`
-- `sudo apt-get install libqt4-sql-sqlite`
 
 \pagebreak[1]
