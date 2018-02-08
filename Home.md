@@ -6,7 +6,7 @@ Welcome to the DsgTools wiki!
 
 [Versão em PDF do manual (v3.1.0_dev)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
 
-[API do DsgTools (para desenvolvedores).](https://dsgoficial.github.io/DSGTools-api/)
+[API do DsgTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/)
 
 ## Alterações da versão 3.1
 
