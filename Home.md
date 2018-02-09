@@ -54,7 +54,7 @@ Processo que consiste cortar um conjunto de feições de acordo com as feições
 
 ![Cortar elementos utilizando áreas como referência](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/overlay_areas_with_elements.gif)
 
-Para maiores informações sobre este método, visite [Cortar elementos utilizando áreas como referência](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#cortar-elementos-utilizando-%C3%A1reas-como-refer%C3%AAncia) na nossa Wiki.
+Para maiores informações sobre este método, visite [Cortar elementos utilizando áreas como referência](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#cortar-elementos-utilizando-%C3%81reas-como-refer%C3%AAncia) na nossa Wiki.
 
 6. **Novo processo de validação: Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre**
 
