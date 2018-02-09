@@ -30,7 +30,7 @@ Processo de validação que compara linhas que se conectam e as une baseado nos 
 
 ![Unir linhas](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/merge_lines.gif)
 
-Para maiores informações sobre este método, visite [Unir linhas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#unir-linhas) na nossa Wiki.
+Para maiores informações sobre este método, visite [Unir linhas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#unir-linhas-com-atributos-comuns) na nossa Wiki.
 
 3. **Novo processo de validação: Identificar Pontas Soltas**
 
