@@ -20,25 +20,25 @@ Ferramentas que interage com layers Raster carregadas em canvas.
 
 1.1 **DSGTools: Band tool**
 
-Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster escolhido. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/band_tool_button.png).
+Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster escolhido. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/band_tool_button.png).
 
 ![Band tool](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/band_tool.gif)
 
 1.2 **DSGTools: Dynamic histogram view**
 
-Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels presentes no presente quadro de visualização. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view_button.png).
+Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels presentes no presente quadro de visualização. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/dynamic_histogram_view_button.png).
 
 ![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view.gif)
 
 2. **DSGTools: Flip Line Tool**
 
-Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/flip_line_tool_button.png).
+Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/flip_line_tool_button.png).
 
 ![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/flip_line_tool.gif)
 
 3. **DSGTools: Free Hand Acquisistion**
 
-A fim de facilitar a aquisição de novas feições, esta nova ferramenta, desenvolvida pelo contribuidor Jossan Costa ([@jossanCosta](https://github.com/jossanCosta)), adquire feições a partir do movimento do mouse, sem a necessidade de cliques. Para utilizá-la, basta, após iniciar o modo de edição da camada a ter a feição adquirida, clicar em ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition_button.png).
+A fim de facilitar a aquisição de novas feições, esta nova ferramenta, desenvolvida pelo contribuidor Jossan Costa ([@jossanCosta](https://github.com/jossanCosta)), adquire feições a partir do movimento do mouse, sem a necessidade de cliques. Para utilizá-la, basta, após iniciar o modo de edição da camada a ter a feição adquirida, clicar em ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/free_hand_acquisition_button.png).
 
 ![Free Hand Acquisition](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition.gif)
 
@@ -59,7 +59,28 @@ Parâmetros do método:
 Sobre o uso:
 O ideal é que a classificação de nós (opção `Classify Nodes On Database`) da rede só seja executada duas vezes: na primeira e na última, após não haver mais erros apontados pelo processo. Isto porque um dos passos da validação é justamente o de coerência de fluxo com tipo de nó em banco (pode ser que o operador, inadvertidamente, altere uma linha conectada a um ponto de moldura, por exemplo). Lembrando que, a princípio, o método é recursivo e deve ser repetido após cada conserto dos trechos indicados como _flags_.
 
-![Direcionamento de rede hidrográfica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition.gif)
+![Direcionamento de rede hidrográfica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog_preview/network_directioning.gif)
+
+### Melhorias
+
+1. **DSGTools: Ferramenta de Seleção Genérica**
+
++ **Rubberband destancando feições**: as feições que serão afetadas pela ação embaixo do cursor do mouse no menu de contexto são iluminadas por uma rubberband;
++ **Novo agrupamento do menu de contexto**: o menu de contexto se adapata às feições presentes na região de seleção aplicada, de acordo com o estado de seleção das feições e da quantidade de classes distintas; e
++ **Seleção de classes de mesma primitiva**: quando há a contínua seleção de feições, as demais feições que poderão ser selecionadas dependem da primitiva mais forte (ponto > linha > polígono) do conjunto de feições já selecionadas (e.g. se houver uma classe do tipo "ponto", apenas pontos poderão ser selecionados complementarmente).
+
+![Ferramenta de seleção genérica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog_preview/network_directioning.gif)
+
+2. **Validation Toolbox**
+
++ **Identificar Pontas Livres**: processo possui o parâmetro "Raio de busca" marcado como opcional;
++ **Filtro de flags dos processos de validação**: o filtro permite filtragem por processo **e** classe;
++ **Checar Regras Espaciais**: processo permite o não preenchimento da cardinalidade da regra (há casos em que a ocorrência da regra independe da cardinalidade); e
++ **Log de processos de validação**: o log exposto no QGIS foi alterado e faz parte do log apresentado no histórico e o histórico pode ser filtrado por usuário (que executou o processo).
+
+3. **Options**
+
+Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Genérica` e `DSGTools: Free Hand Acquisistion` definidos acessando `Ferramentas DSG` > `Options`.
 
 ## Alterações da versão 3.1
 
