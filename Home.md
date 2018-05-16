@@ -18,31 +18,31 @@ As seguintes ferramentas estão planejadas para disponibilização a partir da v
 
 Ferramentas que interage com layers Raster carregadas em canvas.
 
-1.1 - DSGTools: Band tool
+1.1 **DSGTools: Band tool**
 
 Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster escolhido. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/band_tool_button.png).
 
 ![Band tool](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/band_tool.gif)
 
-1.2 - DSGTools: Dynamic histogram view
+1.2 **DSGTools: Dynamic histogram view**
 
 Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels presentes no presente quadro de visualização. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view_button.png).
 
 ![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view.gif)
 
-2 - DSGTools: Flip Line Tool
+2. **DSGTools: Flip Line Tool**
 
 Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/flip_line_tool_button.png).
 
 ![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/flip_line_tool.gif)
 
-3 - DSGTools: Free Hand Acquisistion
+3. **DSGTools: Free Hand Acquisistion**
 
 A fim de facilitar a aquisição de novas feições, esta nova ferramenta, desenvolvida pelo contribuidor Jossan Costa ([@jossanCosta](https://github.com/jossanCosta)), adquire feições a partir do movimento do mouse, sem a necessidade de cliques. Para utilizá-la, basta, após iniciar o modo de edição da camada a ter a feição adquirida, clicar em ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition_button.png).
 
 ![Free Hand Acquisition](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition.gif)
 
-4 - DSGTools: Validation Toolbox
+4. **DSGTools: Validation Toolbox**
 
 Um novo processo foi adicionado à Caixa de Validação do DSGTools: `Hidrography Network Directioning`. O processo direciona uma rede de hidrografia, apontando erros de inconsistência de fluxo.
 
