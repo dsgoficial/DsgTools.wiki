@@ -8,6 +8,59 @@ Welcome to the DsgTools wiki!
 
 [API do DsgTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
 
+## Alterações PREVISTAS para a versão 3.2
+
+As seguintes ferramentas estão planejadas para disponibilização a partir da versão 3.2 do DSGTools. Algumas delas já estão disponíveis por meio do _branch_ de desenvolvimento: 3.2_dev.
+
+### Novas funcionalidades
+
+1. **Raster Info Tool**
+
+Ferramentas que interage com layers Raster carregadas em canvas.
+
+1.1 - DSGTools: Band tool
+
+Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster escolhido. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/band_tool_button.png).
+
+![Band tool](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/band_tool.gif)
+
+1.2 - DSGTools: Dynamic histogram view
+
+Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels presentes no presente quadro de visualização. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view_button.png).
+
+![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view.gif)
+
+2 - DSGTools: Flip Line Tool
+
+Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/flip_line_tool_button.png).
+
+![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/flip_line_tool.gif)
+
+3 - DSGTools: Free Hand Acquisistion
+
+A fim de facilitar a aquisição de novas feições, esta nova ferramenta, desenvolvida pelo contribuidor Jossan Costa ([@jossanCosta](https://github.com/jossanCosta)), adquire feições a partir do movimento do mouse, sem a necessidade de cliques. Para utilizá-la, basta, após iniciar o modo de edição da camada a ter a feição adquirida, clicar em ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition_button.png).
+
+![Free Hand Acquisition](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition.gif)
+
+4 - DSGTools: Validation Toolbox
+
+Um novo processo foi adicionado à Caixa de Validação do DSGTools: `Hidrography Network Directioning`. O processo direciona uma rede de hidrografia, apontando erros de inconsistência de fluxo.
+
+Parâmetros do método:
+
+- `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
+- `Classify Nodes On Database`: indica se, caso já exista uma tabela de nós no banco, deverá ser feita a reclassificação dos nós em banco;
+- `Select Reference Layer`: camada de referência do banco (normalmente é a moldura);
+- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
+- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
+- `Only Selected`: orientar somente as feições da rede selecionadas (**tem que ter** um nó de inicío de trecho, senão o processo não irá varrer a rede); e
+- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
+
+Sobre o uso:
+O ideal é que a classificação de nós (opção `Classify Nodes On Database`) da rede só seja executada duas vezes: na primeira e na última, após não haver mais erros apontados pelo processo. Isto porque um dos passos da validação é justamente o de coerência de fluxo com tipo de nó em banco (pode ser que o operador, inadvertidamente, altere uma linha conectada a um ponto de moldura, por exemplo). Lembrando que, a princípio, o método é recursivo e deve ser repetido após cada conserto dos trechos indicados como _flags_.
+
+![Direcionamento de rede hidrográfica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition.gif)
+
 ## Alterações da versão 3.1
 
 *Acompanhando as melhorias no QGIS, o DSGTools agora possui versão mínima 2.18*
