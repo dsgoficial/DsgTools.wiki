@@ -66,8 +66,9 @@ O ideal é que a classificação de nós (opção `Classify Nodes On Database`) 
 1. **DSGTools: Ferramenta de Seleção Genérica**
 
 + **Rubberband destancando feições**: as feições que serão afetadas pela ação embaixo do cursor do mouse no menu de contexto são iluminadas por uma rubberband;
-+ **Novo agrupamento do menu de contexto**: o menu de contexto se adapata às feições presentes na região de seleção aplicada, de acordo com o estado de seleção das feições e da quantidade de classes distintas; e
-+ **Seleção de classes de mesma primitiva**: quando há a contínua seleção de feições, as demais feições que poderão ser selecionadas dependem da primitiva mais forte (ponto > linha > polígono) do conjunto de feições já selecionadas (e.g. se houver uma classe do tipo "ponto", apenas pontos poderão ser selecionados complementarmente).
++ **Novo agrupamento do menu de contexto**: o menu de contexto se adapata às feições presentes na região de seleção aplicada, de acordo com o estado de seleção das feições e da quantidade de classes distintas;
++ **Seleção de classes de mesma primitiva**: quando há a contínua seleção de feições, as demais feições que poderão ser selecionadas dependem da primitiva mais forte (ponto > linha > polígono) do conjunto de feições já selecionadas (e.g. se houver uma classe do tipo "ponto", apenas pontos poderão ser selecionados complementarmente); e
++ **Otimização de performance**: ferramenta teve seu algoritmo de seleção otimizado, de forma a melhorar o tempo de execução.
 
 ![Ferramenta de seleção genérica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog_preview/network_directioning.gif)
 
