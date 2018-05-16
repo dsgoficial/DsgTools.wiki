@@ -53,7 +53,7 @@ Parâmetros do método:
 - `Select Reference Layer`: camada de referência do banco (normalmente é a moldura);
 - `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
 - `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
-- `Only Selected`: orientar somente as feições da rede selecionadas (**tem que ter** um nó de inicío de trecho, senão o processo não irá varrer a rede); e
+- `Only Selected`: orientar somente as feições da rede selecionadas; e
 - `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
 
 Sobre o uso:
