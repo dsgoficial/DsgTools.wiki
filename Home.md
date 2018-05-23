@@ -30,6 +30,12 @@ Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels pres
 
 ![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view.gif)
 
+1.3 **DSGTools: Set Point Value From Raster**
+
+Ferramenta que atributa um campo de feição de primitiva do tipo ponto com o valor do pixel correspondente à sua posição de um raster. A ferramenta pode ser utilizada tanto para adquirir um ponto - por meio de um clique em tela -, ou (re)atributa um conjunto de pontos que for selecionados dentro de uma _bounding box_ criada ao arrastar o mouse e segurando o clique esquerdo do mouse ao se segura a tecla _SHIFT_. A ferramenta é acionada por meio do botão  ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/set_point_value_from_raster_button.png).
+
+![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/set_point_value_from_raster.gif)
+
 2. **DSGTools: Flip Line Tool**
 
 Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/flip_line_tool_button.png).
