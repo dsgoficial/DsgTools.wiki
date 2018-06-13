@@ -108,6 +108,24 @@ Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda
 
 ![exemplo 2 de erro de autoinserção e resultado do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao16.png)
 
+#### __Hydrography Network Directioning__
+
+Processo que direciona a rede hidrográfica.
+
+Parâmetros do método:
+
+- `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
+- `Classify Nodes On Database`: indica se, caso já exista uma tabela de nós no banco, deverá ser feita a reclassificação dos nós em banco;
+- `Select Reference Layer`: camada de referência do banco (normalmente é a moldura);
+- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
+- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
+- `Only Selected`: orientar somente as feições da rede selecionadas; e
+- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
+
+Para o correto direcionamento, é necessário que o usuário cheque o sentido de todas linhas da rede hidrográfica com a moldura de hidrografia com a moldura, uma vez que estes serão tomados como condição de contorno. Caso a opção `Classify Nodes On Database` seja marcada, o processo tentará executar a auto-correção de *flags*.
+
+Neste processo são criados os nós da rede de hidrografia.
+
 #### __Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre__
 
 < TEXTO AUSENTE >
