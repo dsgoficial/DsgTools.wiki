@@ -2,9 +2,9 @@ Welcome to the DsgTools wiki!
 
 [Versão em PDF do manual (v3.0.8)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.0.8.pdf)
 
-[Versão em PDF do manual (v3.1.0) - em desenvolvimento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.1.0.pdf)
+[Versão em PDF do manual (v3.1.0)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.1.pdf)
 
-[Versão em PDF do manual (v3.1.0_dev)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
+[Versão em PDF do manual (v3.2_dev)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
 
 [API do DsgTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
 

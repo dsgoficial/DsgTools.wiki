@@ -4,7 +4,7 @@ O plugin DSG Tools foi desenvolvido pela Diretoria de Serviço Geográfico (DSG)
 
 No vídeo abaixo mostramos o processo de instalação e a visão geral do plugin.
 
-[![Visão Geral](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/youtube/nrR3AQWPWWs.jpg)](http://www.youtube.com/watch?v=nrR3AQWPWWs)
+[![Visão Geral](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/youtube/nrR3AQWPWWs.jpg)](http://www.youtube.com/watch?v=nrR3AQWPWWs)
 
 Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico [https://github.com/dsgoficial/DsgTools/wiki](https://github.com/dsgoficial/DsgTools/wiki). Abaixo, os links para o PDF atualizado e API do plugin.
 
@@ -19,7 +19,90 @@ _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
 
 [Versão em PDF do manual (v3.1.0_dev)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
 
-[API do DsgTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/)
+[API do DsgTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
+
+## Alterações PREVISTAS para a versão 3.2
+
+Visando a constante evolução e otimização das linhas de produção cartográfica, o DSGTools terá novas funcionalidades, melhorias de uso e performance de ferramentas além de correção de _bugs_.
+
+As seguintes ferramentas estão planejadas para disponibilização a partir da versão 3.2 do DSGTools. Algumas delas já estão disponíveis por meio do _branch_ de desenvolvimento: 3.2_dev.
+
+### Novas funcionalidades
+
+1. **Raster Info Tool**
+
+Ferramentas que interage com layers Raster carregadas em canvas.
+
+1.1 **DSGTools: Band tool**
+
+Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster escolhido. Para ativá-la, basta acessá-la na barra de ferramentas por meio da `Raster Info Tool`, clicando no ícone ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/band_tooltip_button.png).
+
+![Band tool](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/band_tool.gif)
+
+1.2 **DSGTools: Dynamic histogram view**
+
+Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels presentes no presente quadro de visualização. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/dynamic_histogram_view_button.png).
+
+![Dynamic histogram view](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/dynamic_histogram_view.gif)
+
+1.3 **DSGTools: Set Point Value From Raster**
+
+Ferramenta que atributa um campo de feição de primitiva do tipo ponto com o valor do pixel correspondente à sua posição de um raster. A ferramenta pode ser utilizada tanto para adquirir um ponto - por meio de um clique em tela -, ou (re)atributa um conjunto de pontos que for selecionados dentro de uma _bounding box_ criada ao arrastar o mouse e segurando o clique esquerdo do mouse ao se segura a tecla _SHIFT_. A ferramenta é acionada por meio do botão  ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/set_point_value_from_raster_button.png).
+
+![Dynamic histogram view](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/set_point_value_from_raster.gif)
+
+2. **DSGTools: Flip Line Tool**
+
+Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio do botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/flip_line_tool_button.png).
+
+![Flip Line Tool](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/flip_line_tool.gif)
+
+3. **DSGTools: Free Hand Acquisistion**
+
+A fim de facilitar a aquisição de novas feições, esta nova ferramenta, desenvolvida pelo contribuidor Jossan Costa ([@jossanCosta](https://github.com/jossanCosta)), adquire feições a partir do movimento do mouse, sem a necessidade de cliques. Para utilizá-la, basta, após iniciar o modo de edição da camada a ter a feição adquirida, clicar em ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/free_hand_acquisition_button.png).
+
+![Free Hand Acquisition](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/free_hand_acquisition.gif)
+
+4. **DSGTools: Validation Toolbox**
+
+Um novo processo foi adicionado à Caixa de Validação do DSGTools: `Hidrography Network Directioning`. O processo direciona uma rede de hidrografia, apontando erros de inconsistência de fluxo.
+
+Parâmetros do método:
+
+- `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
+- `Classify Nodes On Database`: indica se, caso já exista uma tabela de nós no banco, deverá ser feita a reclassificação dos nós em banco;
+- `Select Reference Layer`: camada de referência do banco (normalmente é a moldura);
+- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
+- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
+- `Only Selected`: orientar somente as feições da rede selecionadas; e
+- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
+
+Sobre o uso:
+O ideal é que a classificação de nós (opção `Classify Nodes On Database`) da rede só seja executada duas vezes: na primeira e na última, após não haver mais erros apontados pelo processo. Isto porque um dos passos da validação é justamente o de coerência de fluxo com tipo de nó em banco (pode ser que o operador, inadvertidamente, altere uma linha conectada a um ponto de moldura, por exemplo). Lembrando que, a princípio, o método é recursivo e deve ser repetido após cada conserto dos trechos indicados como _flags_.
+
+![Direcionamento de rede hidrográfica](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gif/changelog_preview/network_directioning.gif)
+
+### Melhorias
+
+1. **DSGTools: Ferramenta de Seleção Genérica**
+
++ **Rubberband destancando feições**: as feições que serão afetadas pela ação embaixo do cursor do mouse no menu de contexto são iluminadas por uma rubberband;
++ **Novo agrupamento do menu de contexto**: o menu de contexto se adapata às feições presentes na região de seleção aplicada, de acordo com o estado de seleção das feições e da quantidade de classes distintas;
++ **Seleção de classes de mesma primitiva**: quando há a contínua seleção de feições, as demais feições que poderão ser selecionadas dependem da primitiva mais forte (ponto > linha > polígono) do conjunto de feições já selecionadas (e.g. se houver uma classe do tipo "ponto", apenas pontos poderão ser selecionados complementarmente); e
++ **Otimização de performance**: ferramenta teve seu algoritmo de seleção otimizado, de forma a melhorar o tempo de execução.
+
+![Ferramenta de seleção genérica](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gif/changelog_preview/network_directioning.gif)
+
+2. **Validation Toolbox**
+
++ **Identificar Pontas Livres**: processo possui o parâmetro "Raio de busca" marcado como opcional;
++ **Filtro de flags dos processos de validação**: o filtro permite filtragem por processo **e** classe;
++ **Checar Regras Espaciais**: processo permite o não preenchimento da cardinalidade da regra (há casos em que a ocorrência da regra independe da cardinalidade); e
++ **Log de processos de validação**: o log exposto no QGIS foi alterado e faz parte do log apresentado no histórico e o histórico pode ser filtrado por usuário (que executou o processo).
+
+3. **Options**
+
+Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Genérica` e `DSGTools: Free Hand Acquisistion` definidos acessando `Ferramentas DSG` > `Options`.
 
 
 
@@ -28,10 +111,10 @@ _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
 # Requisitos Mínimos do Plugin DSG Tools
 São necessários ao funcionamento adequado do plugin os seguintes programas:
 
-- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/12-requisitos/qgis_.png) QGIS (2.18 ou superior) ](http://www.qgis.org/en/site/)
-- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/12-requisitos/postgresql_.png) PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
-- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/12-requisitos/postgis_.png) PostGIS (2.0 ou superior) ](http://postgis.net/)
-- [ ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/12-requisitos/spatialite_.png) SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
+- [ ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/12-requisitos/qgis_.png) QGIS (2.18 ou superior) ](http://www.qgis.org/en/site/)
+- [ ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/12-requisitos/postgresql_.png) PostgreSQL (9.3 ou superior) ](http://www.postgresql.org/)
+- [ ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/12-requisitos/postgis_.png) PostGIS (2.0 ou superior) ](http://postgis.net/)
+- [ ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/12-requisitos/spatialite_.png) SpatiaLite (4.2.0 ou superior) ](https://www.gaia-gis.it/fossil/libspatialite/index)
 
 __Usuários de Linux__
 
@@ -46,14 +129,14 @@ __Usuários de Linux__
 # Catálogo de Servidores
 Abaixo, tem-se informações acerca das ferramentas de servidores disponibilizadas pelo DsgTools.
 
-![ferramentas de catálogo de servidores.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
+![ferramentas de catálogo de servidores.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png)
 
 
 ## Configurar Servidores
 
 Aqui é possível ver um vídeo mostrando como realizar a configuração de servidores. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
-[![Configurar Sevidor 1](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/youtube/7jUluKrOz44.jpg)](http://www.youtube.com/watch?v=7jUluKrOz44)
+[![Configurar Sevidor 1](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/youtube/7jUluKrOz44.jpg)](http://www.youtube.com/watch?v=7jUluKrOz44)
 
 Para se iniciar o uso do plugin os servidores de banco de dados devem ser catalogados. Este catálogo é feito no menu:
 
@@ -61,27 +144,27 @@ Para se iniciar o uso do plugin os servidores de banco de dados devem ser catalo
 
 A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar ( `Adicionar` ), remover ( `Remover` ), editar ( `Editar` ) e testar ( `Testar` ) uma nova conexão.
 
-![janela de configuração de bancos de dados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png)
+![janela de configuração de bancos de dados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png)
 
 A janela a seguir é aberta quando se clica em `Adicionar` ou `Editar` . Deve-se preencher um nome para a identificação do servidor (a critério do usuário), o endereço do servidor (endereço IP ou localhost em caso de servido local), a porta de acesso, além de usuário e senha de acesso.
 
-![adicionando uma conexão com servidor.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
+![adicionando uma conexão com servidor.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png)
 
 Quando configurado, o servidor aparecerá na lista de servidores conforme a imagem a seguir. Após a configuração, é possível testar a conexão clicando-se em `Testar` .
 
-![conexão com servidor criado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
+![conexão com servidor criado.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png)
 
 ## Gerenciar bancos de dados de um servidor
 
 Por meio desta ferramenta, um administrador de bancos de dados pode gerir bancos de dados criados _ou não_ pelo DsgTools, clicando em `Ferramentas DSG` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
 
-![ferramenta de gestão de bancos de dados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
+![ferramenta de gestão de bancos de dados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
 
 O primeiro passo para iniciar o gerenciamento é selecionar um servidor. Após isso deve-se selecionar os bancos que serão gerenciados (múltiplos bancos podem ser selecionados simultaneamente).
 
 Após selecionar um servidor, deve ser escolhida uma versão de banco de dados. O DSTools permite trabalhar com bancos ET-EDGV 2.1.3, ET-EDGV Fter 2ª Edição e bancos não ET-EDGV. Desde a versão 3.0 o DSGTools permite acesso a qualquer banco PostGIS, tornando o DsgTools uma ferramenta genérica no que diz respeito a bancos PostGIS. A figura mostra o caso da seleção de bancos EDGV 2.1.3.
 
-![seleção de bancos EDGV 2.1.3.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/6-catalogo_de_servidores.png)
+![seleção de bancos EDGV 2.1.3.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/6-catalogo_de_servidores.png)
 
 Os botões em destaque no meio do diálogo acima permitem, respectivamente, gerenciar tudo, gerenciar somente os bancos selecionados, remover somente os selecionados da gestão e remover todos os bancos da gestão.
 
@@ -91,7 +174,7 @@ Após a seleção é possível acessar abas com funcionalidades específicas, ca
 
 Ao se iniciar a administração de um banco de dados, a janela deve se assemelhar à da Fig. 7.
 
-![administração de banco de dados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/7-catalogo_de_servidores.png)
+![administração de banco de dados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/7-catalogo_de_servidores.png)
 
 Nela é possível:
 
@@ -103,7 +186,7 @@ Nela é possível:
 
 A figura 8 mostra o que se obtém ao se clicar nesta aba.
 
-![gerenciamento de estilos.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/8-catalogo_de_servidores.png)
+![gerenciamento de estilos.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/8-catalogo_de_servidores.png)
 
 Nesta aba é possível `Importar estilos` para o banco selecionado e `Deletar estilo`s do banco selecionado.
 
@@ -111,7 +194,7 @@ Nesta aba é possível `Importar estilos` para o banco selecionado e `Deletar es
 
 O sistema de gerenciamento de permissões do DsgTools evoluiu na versão 3.0, ficando mais amigável ao usuário. Vejamos as diferenças implementadas. A figura 9 mostra a situação inicial da aba de permissões.
 
-![gerenciamento de permissões.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/9-catalogo_de_servidores.png)
+![gerenciamento de permissões.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/9-catalogo_de_servidores.png)
 
 
 Nos itens seguintes serão abordadas cada uma das ferramentas desta aba.
@@ -120,16 +203,16 @@ Nos itens seguintes serão abordadas cada uma das ferramentas desta aba.
 
 No botão `Gerenciar usuários` é possível criar, remover e mudar senha de usuários no PostgreSQL. Ao se clicar no botão se obtém o diálogo mostrado na figura 10.
 
-![gerenciando usuários.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/10-catalogo_de_servidores.png)
+![gerenciando usuários.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/10-catalogo_de_servidores.png)
 
 Ao se clicar em `Criar Usuário` se obtém o seguinte:
 
-![criação de usuários.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/11-catalogo_de_servidores.png)
+![criação de usuários.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/11-catalogo_de_servidores.png)
 
 A criação de usuários é direta e simples, basta entrar com os dados solicitados e clicar em `Criar Usuário`.
 Ao se clicar em `Alterar Senha` se obtém o seguinte:
 
-![alterarando senha de usuários.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/12-catalogo_de_servidores.png)
+![alterarando senha de usuários.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/12-catalogo_de_servidores.png)
 
 Basta entrar com a senha nova e repetir a mesma para garantir que os dados foram entrados corretamente e clicar em `Alterar Senha`.
 
@@ -139,77 +222,77 @@ Finalizando, para se remover usuários basta selecionar pelo menos um e clicar e
 
 Ao se clicar em Gerenciar Perfis se obtém o seguinte:
 
-![editando permissões.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/13-catalogo_de_servidores.png)
+![editando permissões.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/13-catalogo_de_servidores.png)
 
 Neste diálogo é possível criar e apagar modelos de permissões e salvar mudanças ou reverter tudo ao estado original. Para se criar um perfil deve-se clicar em `Criar Perfil` e posteriormente deve-se selecionar o banco que será usado como base para a criação do modelo de permissões. Preencha o campo `Nome da Propriedade` com o nome desejado para o modelo de permissões. No exemplo abaixo é mostrado a criação de um modelo de permissões para hidrografia.
 
-![modelo de permissão para hidrografia.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/14-catalogo_de_servidores.png)
+![modelo de permissão para hidrografia.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/14-catalogo_de_servidores.png)
 
 Ao se confirmar a escolha é possível ver a seguinte figura onde é possível definir que partes do banco terão permissões de leitura e/ou escrita. No caso em questão se deseja que seja possível ler tudo e somente escrever na categoria hidrografia. A figura 14 mostra o resultado esperado.
 
-![permissões de leitura total e escrita em hidrografia.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/15-catalogo_de_servidores.png)
+![permissões de leitura total e escrita em hidrografia.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/15-catalogo_de_servidores.png)
 
 Após terminar de editar o modelo basta clicar em `Salvar mudanças no perfil` para terminar a edição. Agora a permissão está disponível para ser aplicada aos usuários do banco, isso pode ser visto na figura 16.
 
-![modelo de permissão disponível.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/16-catalogo_de_servidores.png)
+![modelo de permissão disponível.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/16-catalogo_de_servidores.png)
 
 Para seguir, resta aplicar o modelo de permissões criado a algum usuário, para tanto deve se clicar com o botão direito do mouse no modelo criado para ter acesso à opção `Gerenciar Permissões de Usuários` .
 
-![gerenciando permissões de usuário.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/17-catalogo_de_servidores.png)
+![gerenciando permissões de usuário.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/17-catalogo_de_servidores.png)
 
 Ao se clicar no menu mostrado se obtém o seguinte:
 
-![gerenciando permissões de usuário.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/18-catalogo_de_servidores.png)
+![gerenciando permissões de usuário.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/18-catalogo_de_servidores.png)
 
 Os botões centrais funcionam conforme já mencionado anteriormente. Basta selecionar os usuários aos quais se deseja atribuir o modelo de permissão selecionado e clicar em `Aplicar Mudanças` para concluir, como se pode ver na figura abaixo. Neste diálogo é possível atribuir e desatribuir usuários de maneira unificada.
 
-![atribuindo permissões.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/19-catalogo_de_servidores.png)
+![atribuindo permissões.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/19-catalogo_de_servidores.png)
 
 Agora é possível ver na figura 19 que o usuário _usuario\_1_ possui a permissão para ler todo o banco real1, porém só possui permissão para escrever nas classes da categoria de hidrografia.
 
-![permissão atribuida.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/20-catalogo_de_servidores.png)
+![permissão atribuida.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/20-catalogo_de_servidores.png)
 
 Na janela da figura 17 é possível gerenciar permissões de usuários de maneira unificada, porém caso se deseje revogar permissões de um usuário específico é possível clicar com o botão direito nele e clicar `Revogar usuário` como se pode ver na figura abaixo.
 
-![revogando usuário específico.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/21-catalogo_de_servidores.png)
+![revogando usuário específico.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/21-catalogo_de_servidores.png)
 
 **Importação/Exportação**
 
 Esta aba também permite que modelos de permissões sejam importados e exportados, essas opções são acessadas pelos botões presentes ao lado como se pode ver na figura abaixo.
 
-![botões de importação/exportação.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/22-catalogo_de_servidores.png)
+![botões de importação/exportação.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/22-catalogo_de_servidores.png)
 
 ### Cobertura Terrestre
 
 Esta aba permite que sejam criados ajustes de cobertura terrestre que possibilitam a aquisição de feições por meio da abordagem de linha/centróide. A situação inicial desta aba pode ser vista na figura abaixo.
 
-![ajustes de cobertura terrestre.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/23-catalogo_de_servidores.png)
+![ajustes de cobertura terrestre.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/23-catalogo_de_servidores.png)
 
 **Criar ajuste**
 
 Os ajustes de cobertura terrestre dependem da seleção de um banco de dados que será utilizado como base conforme visto na figura 13. Supondo que o nome do ajuste em questão tenha sido definido como _linha\_centroide_, se obtém o seguinte (após a seleção do banco e definição de nome de propriedade):
 
-![criando ajuste de cobertura terrestre.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/24-catalogo_de_servidores.png)
+![criando ajuste de cobertura terrestre.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/24-catalogo_de_servidores.png)
 
 Vamos supor que se deseja iniciar um ajuste do zero, para tanto se deve clicar em `Cancelar`, isso mostrará a seguinte janela:
 
-![criando o ajuste.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/25-catalogo_de_servidores.png)
+![criando o ajuste.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/25-catalogo_de_servidores.png)
 
 Para iniciar o ajuste, deve-se escolher a classe de moldura. Ao se escrever o nome as camadas possíveis são filtradas. Para bancos EDGV basta escrever moldura, selecionar a classe _public.aux\_moldura\_a_ e clicar em `Avançar` para ter acesso ao seguinte:
 
-![classes do tipo área que compõem a cobertura terrestre.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/26-catalogo_de_servidores.png)
+![classes do tipo área que compõem a cobertura terrestre.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/26-catalogo_de_servidores.png)
 
 As classes que formam a cobertura terrestre devem ser selecionadas nesta janela com o uso dos botões presentes no meio da janela como já visto anteriormente.
 
-![seleção de classes.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/27-catalogo_de_servidores.png)
+![seleção de classes.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/27-catalogo_de_servidores.png)
 
 Clicando em `Avançar` passamos para o próximo passo como se pode ver abaixo.
 
-![seleção de linhas de cobertura terrestre.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/28-catalogo_de_servidores.png)
+![seleção de linhas de cobertura terrestre.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/28-catalogo_de_servidores.png)
 
 Da mesma forma, selecione as linhas que fecham a cobertura terrestre e clique em `Avançar` para ter acesso ao mostrado abaixo.
 
-![terminando o ajuste de cobertura terrestre.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/29-catalogo_de_servidores.png)
+![terminando o ajuste de cobertura terrestre.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/29-catalogo_de_servidores.png)
 
 Para finalizar selecione quais delimitadores de fato fecham as áreas da cobertura terrestre clicando nas caixa de seleção mostradas na figura 29. Para finalizar clique em `Terminar` para voltar.
 
@@ -233,7 +316,7 @@ Permite desinstalar os ajustes já criados nos bancos selecionados.
 
 É possível remover todas os ajustes de cobertura terrestre de um dado banco com por meio do menu que aparece ao se clicar com o botão direito no banco desejado, basta clicar em Uninstall all settings from selected database e confirmar a escolha. Isto pode ser visto na figura abaixo.
 
-![opções de cobertura terrestre para o banco selecionado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/30-catalogo_de_servidores.png)
+![opções de cobertura terrestre para o banco selecionado.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/30-catalogo_de_servidores.png)
 
 Ao se clicar em `Manage settings from selected database` é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
 
@@ -242,7 +325,7 @@ Ao se clicar em `Manage settings from selected database` é possível fazer a es
 
 Para se acessar o menu dos ajustes de cobertura terrestre é necessário clicar com o botão direito no ajuste instalado. O menu pode ser visto na figura a seguir.
 
-![menu de contexto dos ajustes de cobertura instalados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/31-catalogo_de_servidores.png)
+![menu de contexto dos ajustes de cobertura instalados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/31-catalogo_de_servidores.png)
 
 O menu contém as seguintes opções:
 
@@ -260,7 +343,7 @@ Importam ou exportam configurações da Cobertura Terrestre a partir de arquivo 
 
 Aqui, ajustes de reclassificação de feições podem ser definidos, de modo que feições de uma camada sejam reclassificadas ("movidas") para outra camada de acordo com atributos já pré-estabelecidos pelo usuário. Estes ajustes são muito úteis durante a etapa de reambulação, onde o operador pode, de maneira automatizada, reclassificar feições desconhecidas com apenas um clique de um botão. Para criar um ajuste, deve-se primeiramente clicar em `Criar Ajuste` e selecionar um banco para ser usado como base. Com o banco base selecionado, surge uma caixa de diálogo conforme a Fig. 32.
 
-![ajustes de reclassificação.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/32-catalogo_de_servidores.png)
+![ajustes de reclassificação.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/32-catalogo_de_servidores.png)
 
 A janela de configuração é dividida em partes (figura 32), quais sejam:
 
@@ -275,13 +358,13 @@ A janela de configuração é dividida em partes (figura 32), quais sejam:
 
 Para iniciar uma nova configuração o usuário deve inicialmente selecionar as classes que se quer definir na configuração de reclassificação, para tanto, podemos usar o `Filtro` e buscar, por exemplo, a classe trecho rodoviário para que possamos criar botões para reclassificar rodovias federais (botão com nome BR) e rodovias estaduais (botão com nome RJ). Na figura abaixo vemos o caso da criação do botão BR. Após definir os valores dos atributos, basta ao usuário clicar no botão `Adicionar/Atualizar` logo abaixo dos atributos para chegar ao resultado da figura 33.
 
-![ajustes para rodovia federal.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/33-catalogo_de_servidores.png)
+![ajustes para rodovia federal.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/33-catalogo_de_servidores.png)
 
 Seguindo em frente, podemos fazer o mesmo para rodovias estaduais para o Estado do Rio de Janeiro.
 
 Finalizando a criação da configuração de reclassificação basta ao usuário clicar em OK. Agora o ajuste de reclassificação está disponível e pode ser visto clicando-se no botão em destaque na figura abaixo.
 
-![acessando o ajuste de reclassificação.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/34-catalogo_de_servidores.png)
+![acessando o ajuste de reclassificação.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/34-catalogo_de_servidores.png)
 
 
 **Apagar ajuste**
@@ -303,7 +386,7 @@ Permite desinstalar os ajustes já criados nos bancos selecionados.
 
 É possível remover todos os ajustes de reclassifição de um dado banco por meio do menu que aparece ao se clicar com o botão direito no banco desejado, basta clicar em `Uninstall all settings from selected database` e confirmar a escolha. Isto pode ser visto na figura abaixo.
 
-![opções de reclassificação de feições para o banco selecionado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/35-catalogo_de_servidores.png)
+![opções de reclassificação de feições para o banco selecionado.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/35-catalogo_de_servidores.png)
 
 Ao se clicar em `Manage settings from selected database` é possível fazer a escolha do que se deseja instalar ou desinstalar do banco selecionado.
 
@@ -312,7 +395,7 @@ Ao se clicar em `Manage settings from selected database` é possível fazer a es
 
 Para se acessar o menu dos ajustes de reclassificação de feições é necessário clicar com o botão direito no ajuste instalado. O menu pode ser visto na figura a seguir.
 
-![menu de contexto dos ajustes de cobertura instalados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/36-catalogo_de_servidores.png)
+![menu de contexto dos ajustes de cobertura instalados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/36-catalogo_de_servidores.png)
 
 O menu contém as seguintes opções:
 
@@ -330,7 +413,7 @@ Importam ou exportam configurações de reclassificação a partir de arquivo lo
 # Ferramentas de Banco de Dados
 Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necessário um banco de dados. O plugin permite que sejam criados bancos de dados seguindo esta norma em PostGIS e em Spatialite, além de permitir gerenciamento de usuários dos bancos PostGIS criados.
 
-![ferramentas de banco de dados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
+![ferramentas de banco de dados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
 
 ## Criar PostGIS
 
@@ -343,7 +426,7 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 - escolha de um sistema de referência espacial ( `SRS:` ); e
 - seleção da versão da ET-EDGV ( `Versão da EDGV:` ) que será usada para a criação do banco de dados.
 
-![criação de um banco PostGIS.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
+![criação de um banco PostGIS.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
 
 ## Criar SpatiaLite
 
@@ -354,13 +437,13 @@ A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 - definição de um nome do arquivo SQLite( `Nome do Arquivo` ); e
 - seleção da versão da versão da ET-EDGV ( `Versão EDGV` ) que será usada para a criação do banco de dados.
 
-![criação de um banco SpatiaLite.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png)
+![criação de um banco SpatiaLite.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png)
 
 ## Criação de Banco de Dados em Lote
 
 Visando os grandes produtores de geoinformação o DsgTools permite a criação de bancos de dados em lote, como se pode ver na figura abaixo, facilitando a criação de bancos para grandes projetos.
 
-![criação de um lote de bancos de dados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/4-ferramentas_de_bd.png)
+![criação de um lote de bancos de dados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/4-ferramentas_de_bd.png)
 
 Existem duas opções para criação de bancos em lote, elas são abordadas nos itens a seguir.
 
@@ -368,23 +451,23 @@ Existem duas opções para criação de bancos em lote, elas são abordadas nos 
 
 A criação de bancos com esta opção é feita com a seleção de um arquivo __.csv__ com os nomes dos bancos que serão criados, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo e prefixo. A figura abaixo mostra o estado inicial do diálogo.
 
-![criação de bancos em lote a partir de arquivo .CSV.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/5-ferramentas_de_bd.png)
+![criação de bancos em lote a partir de arquivo .CSV.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/5-ferramentas_de_bd.png)
 
 O arquivo __.csv__ com os nomes dos bancos deve possuir um nome de banco por linha.
 
 A figura abaixo mostra um exemplo de seleção de parâmetros para criação de bancos. Vale lembrar que caso os nomes dos bancos sejam MI (como no exemplo abaixo) as molduras serão automaticamente criadas para agilizar o processo de criação de áreas de trabalho.
 
-![exemplo de parâmetros para a criação de bancos em lote a partir de arquivo ___.csv___.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png)
+![exemplo de parâmetros para a criação de bancos em lote a partir de arquivo ___.csv___.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png)
 
 ### Criar bancos de dados baseados em um padrão autoincrementado
 
 A criação de bancos com esta opção é feita com a seleção do número de bancos que se deseja criar, seleção de um sistema de referência espacial, seleção da versão da EDGV e com as definições de sufixo, nome base e prefixo. A incrementação dos bancos será feita inserindo, no nome do banco de dados, o número do banco que está sendo criado. A figura abaixo mostra o estado inicial da caixa de diálogo.
 
-![criação de bancos em lote a partir de padrão autoincrementado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/7-ferramentas_de_bd.png)
+![criação de bancos em lote a partir de padrão autoincrementado.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/7-ferramentas_de_bd.png)
 
 A figura abaixo mostra um exemplo de seleção de parâmetros para a criação dos bancos de dados.
 
-![exemplo de parâmetros para a criação de bancos em lote a partir de padrão autoincrementado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/8-ferramentas_de_bd.png)
+![exemplo de parâmetros para a criação de bancos em lote a partir de padrão autoincrementado.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/8-ferramentas_de_bd.png)
 
 Como resultado do exemplo da figura será criado os seguintes bancos de dados:
 	    
@@ -399,41 +482,41 @@ Como resultado do exemplo da figura será criado os seguintes bancos de dados:
 # Ferramentas de Camadas
 Com estas ferramentas, é possível manipular camadas a partir de um banco de dados. Este conjunto de ferramentas do DsgTools permite que o usuário carregue camadas por categoria ou por classe, além de carregar estruturas auxiliares, ou seja, ajustes de cobertura terrestre. Esse menu pode ser acessado conforme mostrado na figura abaixo.
 
-![ferramentas de camadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas1.png)
+![ferramentas de camadas.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas1.png)
 
 ## Carregar camadas
 
 O `Carregar camadas` permite que camadas de diversos bancos de dados sejam carregados simultaneamente. A figura abaixo mostra o diálogo de carregamento vazio.
 
-![janela de carregamento de camadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas2.png)
+![janela de carregamento de camadas.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas2.png)
 
 Inicialmente, deve ser feito a seleção dos bancos de dados desejados (podendo ser PostGIS ou Spatialite). Vamos supor o carregamento de camadas de bancos EDGV 2.1.3 para o servidor "localhost". Isso pode ser visto na figura abaixo.
 
-![seleção de um servidor.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas3.png)
+![seleção de um servidor.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas3.png)
 
 Podem ser selecionados múltiplos bancos, no caso da figura abaixo foi selecionado o banco _testes_. Usando os botões `>>`, `>`, `<`, `<<` é possível, respectivamente, carregar todos os bancos, carregar somente os selecionados, descarregar selecionados e descarregar todos os bancos previamente carregados. Após a seleção, é possível ver logo abaixo a opção de visualização das camadas disponíveis. Pode-se selecionar categorias (carregando-se, assim, todas as classes desta camada) ou classes.
 
-![seleção de camadas de um banco de dados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas4.png)
+![seleção de camadas de um banco de dados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas4.png)
 
 Da mesma forma como a seleção de bancos de dados, a seleção de categorias e classes funciona com o uso dos botões `>>`, `>`, `<`, `<<` presentes na parte inferior do diálogo, onde é possível, respectivamente, carregar todas as categorias/classes, carregar somente uma categoria/classe, descarregar uma categoria/classe e descarregar todas as categoria/classe previamente carregadas.
 
 É possível selecionar estilos, previamente instalados, que se desejam carregar juntamente com as camadas. No caso da figura 48 serão carregadas todas as categorias do banco selecionado, mas somente as classes que já possuem elementos.
 
-![camadas carregadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas5.png)
+![camadas carregadas.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas5.png)
 
 ## Carregar estrutura auxiliar
 
 Esta ferramenta permite que ajustes de cobertura terrestres sejam carregados como camadas no QGIS para que o operador possa realizar a aquisição de centróides e linhas delimitadoras. Ao ser selecionado, o usuário verá a seguinte caixa de diálogo:
 
-![carregando estrutura auxiliar.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas6.png)
+![carregando estrutura auxiliar.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas6.png)
 
 Basta selecionar o banco desejado e caso haja um ajuste de cobertura definido para ele será possível vê-lo como na figura mostrada a seguir.
 
-![mostrando ajuste de cobertura terrestre.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas7.png)
+![mostrando ajuste de cobertura terrestre.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas7.png)
 
 Clicando-se em `OK`, o DsgTools carregará as estruturas auxiliares, conforme a figura 52.
 
-![estruturas auxiliares carregada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas8.png)
+![estruturas auxiliares carregada.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas8.png)
 
 \pagebreak[1]
 
@@ -446,24 +529,24 @@ O plugin permite a visualização de:
 * __Camadas de cobertura__: estão disponíveis as coberturas terrestres Landsat 7 e RapidEye; e
 * __Índices de Produtos__: arquivos raster ilustrando as cartas topográficas e vetoriais disponíveis no BDGEx do território brasileiro nas escalas 1:25.000 a 1:250.000.
 
-![acesso ao BDGEx pelo DsgTools.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/5-bdgex/bdgex1.png)
+![acesso ao BDGEx pelo DsgTools.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/5-bdgex/bdgex1.png)
 
 \pagebreak[1]
 
 # Ferramentas de Produção
 Um conjunto de ferramentas de produção está sendo adicionado ao DsgTools, de forma que possam auxiliar os usuários em suas atividades de produção de geoinformação.
 
-![ferramentas de produção.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao1.png)
+![ferramentas de produção.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao1.png)
 
 ## Realizar Validação de Banco de Dados
 
-As ferramentas de validação atualmente disponíveis são capazes de identificar e resolver diversos problemas geométricos que ocorrem no processo de produção de geoinformação vetorial. Essas ferramentas são um primeiro passo na garantia da qualidade geométrica. Elas podem ser acessadas pelo menu principal ou pelo botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao.png). Nos itens seguintes será mostrado o objetivo de cada ferramenta e como usá-las.
+As ferramentas de validação atualmente disponíveis são capazes de identificar e resolver diversos problemas geométricos que ocorrem no processo de produção de geoinformação vetorial. Essas ferramentas são um primeiro passo na garantia da qualidade geométrica. Elas podem ser acessadas pelo menu principal ou pelo botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao.png). Nos itens seguintes será mostrado o objetivo de cada ferramenta e como usá-las.
 
 ### Visão Geral
 
 O primeiro passo para usar as ferramentas de validação é selecionar o banco de dados EDGV que se deseja validar geometricamente. Isso se faz clicando no botão "Abrir" como se pode ver na figura seguinte.
 
-![escolhendo um banco.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao2.png)
+![escolhendo um banco.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao2.png)
 
 Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 30 (trinta) processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
 
@@ -475,7 +558,7 @@ Os processos de identificação apenas levantam _flags_ (erros marcados para pos
 
 A figura seguinte mostra os processos disponíveis e o botão para rodar os processos em destaque.
 
-![processos disponíveis.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao3.png)
+![processos disponíveis.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao3.png)
 
 Todos os processos necessitam de parâmetros para serem executados, eles são diferentes de acordo com cada processo, com exceção da seleção de classes. Os processos podem ser rodados em um conjunto de classes, permitindo ao usuário do DsgTools mais rapidez na correção de problemas específicos de uma dada classe.
 
@@ -483,41 +566,41 @@ Todos os processos necessitam de parâmetros para serem executados, eles são di
 
 Este processo atrai uma camada para outra camada, ou seja, funciona entre camadas. Este processo é util para garantir a resolução de problemas de sobreposição e vazios (_gaps_) entre as camadas selecionadas. O processo necessita que uma classe seja determinada como referência, desta forma todas as feições da outra classe serão atraídas para a referência. A figura abaixo mostra problemas de vazio entre camadas.
 
-![problemas de gap e sobreposição.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao4.png)
+![problemas de gap e sobreposição.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao4.png)
 
 Para resolver este problema o processo será rodado com os parâmetros presentes na figura abaixo.
 
-![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao5.png)
+![parâmetros do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao5.png)
 
 O resultado pode ser visto na próxima figura.
 
-![problema resolvido.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao6.png)
+![problema resolvido.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao6.png)
 
 2. __Colar Geometrias__
 
 Processo que usa o GRASS de forma semelhante ao "Limpar geometrias", porém ele apenas executa o _snap_. Este processo funciona dentro de uma camada, não entre camadas. Na figura abaixo podemos ver uma geometria com erro de aquisição.
 
-![geometria com erro.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao7.png)
+![geometria com erro.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao7.png)
 
 Após rodar o processo o resultado é o seguinte com os parâmetros da figura seguinte temos o resultado apresentado na figura abaixo desta.
 
-![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao8.png)
+![parâmetros do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao8.png)
 
-![geometria após o Colar (_Snap_).](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao9.png)
+![geometria após o Colar (_Snap_).](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao9.png)
 
 3. __Colar Linhas na Moldura__
 
 O processo de colar linhas na moldura prolonga linhas e faz o snap das mesmas para a moldura do produto. O processo densifica a moldura criando novos vértices nela que são usados no processo de fechamento de áreas usado no processo "Fechar polígonos de Cobertura Terrestre". Da mesma forma como o processo de identificação de linhas pequenas é necessário que o operador informe a tolerância para o processo e as classes que serão processadas no diálogo mostrado abaixo.
 
-![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao10.png)
+![parâmetros do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao10.png)
 
 O funcionamento do processo trabalha em situações como a presente na imagem seguinte.
 
-![funcionamento do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao11_.png)
+![funcionamento do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao11_.png)
 
 Gerando o resultado a seguir.
 
-![resultado do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao12_.png)
+![resultado do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao12_.png)
 
 4. __Colar na Grade__
 
@@ -525,11 +608,11 @@ Este processo funciona com o uso da função ST_SnapToGrid do PostGIS, que cola 
 
 Sem o uso desse processo, mesmo que duas geometrias teoricamente se toquem (por terem sido adquiridas com o snap do QGIS ligado), não é possível obter o resultado esperado de uma relação de "toca" por exemplo.
 
-Resumindo, esse processo deve ser rodado para, por exemplo, transformar uma coordenada com 17 casas decimais para uma coordenada com apenas 3 casa decimais (ficando limitada aos milímetros, o que é suficiente).
+Resumindo, esse processo deve ser rodado para, por exemplo, transformar uma coordenada com 17 casas decimais para uma coordenada com apenas 3 casa decimais.
 
 Os parâmetros desse processo são os presentes na figura abaixo.
 
-![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao13.png)
+![parâmetros do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao13.png)
 
 5. __Cortar Elementos Utilizando Áreas como Referência__
 
@@ -551,25 +634,43 @@ O processo funciona realizando a criação de polígonos delimitados por feiçõ
 
 A figura a seguir mostra um exemplo de uso da ferramenta.
 
-![comparativo antes e depois do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao14.png)
+![comparativo antes e depois do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao14.png)
 
 9. __Forçar Validade de Geometrias__
 
 Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda em todas as feições levantadas pelo processo "Identificar geometrias inválidas". A seguir, mostram-se o antes e depois do processo para dois casos de autointerseção.
 
-![exemplo 1 de erro de autoinserção e resultado do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao15.png)
+![exemplo 1 de erro de autoinserção e resultado do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao15.png)
 
-![exemplo 2 de erro de autoinserção e resultado do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao16.png)
+![exemplo 2 de erro de autoinserção e resultado do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao16.png)
 
-10. __Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre__
+10. __Hydrography Network Directioning__
+
+Processo que direciona a rede hidrográfica.
+
+Parâmetros do método:
+
+- `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
+- `Classify Nodes On Database`: indica se, caso já exista uma tabela de nós no banco, deverá ser feita a reclassificação dos nós em banco;
+- `Select Reference Layer`: camada de referência do banco (normalmente é a moldura);
+- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
+- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
+- `Only Selected`: orientar somente as feições da rede selecionadas; e
+- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
+
+Para o correto direcionamento, é necessário que o usuário cheque o sentido de todas linhas da rede hidrográfica com a moldura de hidrografia com a moldura, uma vez que estes serão tomados como condição de contorno. Caso a opção `Classify Nodes On Database` seja marcada, o processo tentará executar a auto-correção de *flags*.
+
+Neste processo são criados os nós da rede de hidrografia.
+
+11. __Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre__
 
 < TEXTO AUSENTE >
 
-11. __Identificar Buracos na Camada__
+12. __Identificar Buracos na Camada__
 
 < TEXTO AUSENTE >
 
-12. __Identificar Pontas Soltas__
+13. __Identificar Pontas Soltas__
 
 Processo de validação que serve para indicar problemas de conectividade. Recebe como parâmetros a camada a serem validada, o raio de busca, um parâmetro de escolha de somente os selecionados, a lista de filtros e o tipo de identificação, a saber: 
 
@@ -584,64 +685,64 @@ Por fim, é feita uma filtragem final com a própria camada para eliminar os pon
 
 Abaixo, temos um exemplo de aplicação do processo.
 
-![parâmetros utilizado na execução.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao61.png)
+![parâmetros utilizado na execução.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao61.png)
 
-![resultado da execução.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao62.png)
+![resultado da execução.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao62.png)
 
-![_zoom_ em uma das _flags_ levantadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao60.png)
+![_zoom_ em uma das _flags_ levantadas.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao60.png)
 
 
-13. __Identificar Sobreposições em Camadas__
+14. __Identificar Sobreposições em Camadas__
 
 < TEXTO AUSENTE >
 
-14. __Identificar Geometrias Duplicadas__
+15. __Identificar Geometrias Duplicadas__
 
 Processo que identifica geometrias repetidas no banco de dados. Para cada geometria duplicada é levantada uma _flag_.
 
-15. __Identificar Geometrias Inválidas__
+16. __Identificar Geometrias Inválidas__
 
 Este processo funciona com o uso da função `ST\_IsValid` do PostGIS. Sendo assim, polígonos com autointerseção ou conforme as figuras do método `Forçar validade de geometrias` são inválidos e, portanto, identificados por meio de _flags_.
 
-16. __Identificar Geometrias não Simples__
+17. __Identificar Geometrias não Simples__
 
 O processo funciona gerando _flags_ para geometrias não simples. O conceito pode ser visto na próxima imagem, onde as feições (b) e (d) são não simples e as (a) e (c), são simples.
 
-![exemplos de geometrias simples e não simples.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png)
+![exemplos de geometrias simples e não simples.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png)
 
-17. __Identificar Linhas Pequenas__
+18. __Identificar Linhas Pequenas__
 
 Este processo funciona de maneira simples: identifica, de acordo com um comprimento limite, linhas pequenas e levanta _flags_ para cada uma delas.
 
-18. __Identificar Vértices Próximos a Arestas__
+19. __Identificar Vértices Próximos a Arestas__
 
 Este processo necessita da entrada de uma tolerância pelo operador para identificar os vértices que são considerados errôneos por estarem muito próximo a arestas. A entrada da tolerância é feita por meio da janela da próxima figura que é mostrada ao operador no momento da execução do processo.
 
-![parâmetros do processo `Identificar vértices próximos a arestas`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png)
+![parâmetros do processo `Identificar vértices próximos a arestas`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png)
 
 O funcionamento pode ser exemplificado com o uso da feição mostrada na figura seguinte. O vértice em destaque com o quadrado amarelo será identificado e levantado como _flag_ por estar a uma distância menor que a tolerância da aresta presente logo abaixo dele.
 
-![funcionamento do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao19.png)
+![funcionamento do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao19.png)
 
-19. __Identificar Áreas Pequenas__
+20. __Identificar Áreas Pequenas__
 
 Processo que funciona exatamente como o `Identificar linhas pequenas`, porém a tolerância usada é a área mínima a ser comparada.
 
-20. __Identificar Ângulos Fora de Limites__
+21. __Identificar Ângulos Fora de Limites__
 
 Este processo funciona identificando vértices de feições do tipo linha e área que formam ângulos fora de um limite pré-estabelecido. Este limite deve ser fornecido pelo operador no momento de execução do processo. Abaixo, pode-se ver a entrada do valor de 10° como limite.
 
-![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png)
+![parâmetros do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png)
 
 Considere que a feição analisada será a da próxima figura.
 
-![feição a ser analisada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao21.png)
+![feição a ser analisada.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao21.png)
 
 Quando finalizado, o processo levantará _flags_ para posterior intervenção do operador, marcando os vértices mostrados na figura abaixo.
 
-![_flags_ indicadas pelo processo `Identificar ângulos fora de limites`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao22.png)
+![_flags_ indicadas pelo processo `Identificar ângulos fora de limites`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao22.png)
 
-21. __Limpar Geometrias__
+22. __Limpar Geometrias__
 
 Este processo funciona com o uso do GRASS, executando os seguintes passos:
 
@@ -652,85 +753,85 @@ Este processo funciona com o uso do GRASS, executando os seguintes passos:
 
 Resumindo, problemas como os presentes na figura a seguir são resolvidos automaticamente gerando os resultados presentes na figura posterior.
 
-![feições que apresentam inconsistências.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23.png)
+![feições que apresentam inconsistências.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23.png)
 
-![feições da figura anterior após a aplicação do processo `Limpar geometrias`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23_resultados.png)
+![feições da figura anterior após a aplicação do processo `Limpar geometrias`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23_resultados.png)
 
-22. __Limpeza Topológica__
+23. __Limpeza Topológica__
 
 Este processo é muito semelhante ao processo `Limpar Geometrias`, funciona, porém, com a criação de uma camada unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo `Limpar Geometrias`.
 
 A seguir, o estado inicial das camadas selecionadas:
 
-![feições às quais serão aplicadas o processo `Limpeza Topológica`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24.png)
+![feições às quais serão aplicadas o processo `Limpeza Topológica`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24.png)
 
 Os efeitos do processo podem ser vistos abaixo:
 
-![resultado do processo `Limpeza Topológica`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24_resultados.png)
+![resultado do processo `Limpeza Topológica`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24_resultados.png)
 
 Abaixo pode-se ver os parâmetros usados neste exemplo.
 
-![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao25.png)
+![parâmetros do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao25.png)
 
 Uma aplicação recomendada para este método é a análise da cobertura terrestre.
 
-23. __Remover Feições Duplicadas__
+24. __Remover Feições Duplicadas__
 
 Processo de remoção que funciona usando as _flags_ levantadas pelo processo `Identificar geometrias duplicadas`.
 
-24. __Remover Geometrias Vazias__
+25. __Remover Geometrias Vazias__
 
 Este funciona removendo feições cujas geometrias são nulas. Ao término do processo é possível ver em detalhes quantas feições foram removidas abrindo-se o log de mensagens do QGIS.
 
-25. __Remover Linhas Pequenas__
+26. __Remover Linhas Pequenas__
 
 Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar linhas pequenas`.
 
-26. __Remover Áreas Pequenas__
+27. __Remover Áreas Pequenas__
 
 Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar áreas pequenas`.
 
-27. __Seccionar Linhas com Linhas__
+28. __Seccionar Linhas com Linhas__
 
 < TEXTO AUSENTE >
 
-28. __Simplificação Topológica de Douglas Peucker__
+29. __Simplificação Topológica de Douglas Peucker__
 
 Este processo permite que o algoritmo de simplificação Douglas Peucker seja executado de maneira topólogica em múltiplas camadas. Todas as camadas selecionadas são unificadas para formarem uma única estrutura topológica antes da execução do algoritmo. Esta unificação permite que a simplificação não gere problemas de sobreposição ou vazios entre as camadas selecionadas. Na figura abaixo é possível ver um exemplo de camadas antes da execução do algoritmo.
 
-![feições antes da execução do processo `Simplificação Topológica de Douglas Peucker`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao26.png)
+![feições antes da execução do processo `Simplificação Topológica de Douglas Peucker`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao26.png)
 
 Os parâmetros para a execução desse processo são os presentes mostrados na figura abaixo.
 
-![parâmetros do processo.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao27.png)
+![parâmetros do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao27.png)
 
 No caso da figura mostrada anteriormente, o resultado é o visto a seguir.
 
-![resultado do processo `Simplificação Topológica de Douglas Peucker`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png)
+![resultado do processo `Simplificação Topológica de Douglas Peucker`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png)
 
-29. __Unir Linhas com Atributos Comuns__
+30. __Unir Linhas com Atributos Comuns__
 
 Com esta ferramenta, é possível unir linhas que possuam um atributo em comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados obtidos.
 
-![seleção das feições.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png)
+![seleção das feições.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png)
 
 Neste exemplo, duas das três partes selecionadas, conforme imagem anterior, possuem um atributo em comum, enquanto e terceira parte, não.
 
-![tabelas de atributos das feições selecionadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png) 
+![tabelas de atributos das feições selecionadas.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png) 
 
 Assim, quando rodado, o processo une apenas as que possuíam atributos em comum.
 
-![parâmetro utilizados nesta execução.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png)
+![parâmetro utilizados nesta execução.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png)
 
-30. __Verificador de Regras Espaciais__
+31. __Verificador de Regras Espaciais__
 
 Este processo necessita de uma configuração de regras topológicas para funcionar. Essa definição de regras é feita por meio da aba ```Regras``` na ```Caixa de ferramentas de validação```. O acesso ao editor de regras é feito por meio do botão `Mostrar editor de regras espaciais`. Ao se clicar nesse botão, a caixa de diálogo presente na figura abaixo será mostrado.
 
-![criação de regras de validação.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png)
+![criação de regras de validação.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png)
 
 A edição de regras é feita conforme a figura seguinte.
 
-![edição de regras de validação já criadas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao29.png)
+![edição de regras de validação já criadas.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao29.png)
 
 Ao fim da seleção dos valores de `Camada #1`, `Necessidade`, `Predicado espacial`, `Camada #2` e `Cardinalidade` deve-se clicar em `Inserir Regra` para adicioná-la a lista de regras já existentes. Da mesma forma, é possível remover regras clicando-se em uma já existente e posteriormente clicando em `Remover Regra`. Ao término do processo deve-se clicar em `Ok` para salvar a configuração de regras.
 
@@ -740,13 +841,13 @@ Resta ao operador executar o processo para que sejam levantadas _flags_ para cad
 
 A aba `Flags` possui a tabela de _flags_ levantadas por cada processo de validação para o banco de dados selecionado. A seguir, há um exemplo de _flags_ para o processo `Identificar geometrias duplicadas`
 
-![exemplo de visualização _flags_ geradas](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao31.png)
+![exemplo de visualização _flags_ geradas](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao31.png)
 
 Na tabela de _flags_ é possível ver a classe onde foi levantada a _flag_, o id da feição que deu origem a _flag_, a motivo da _flag_ ter sido levantada, uma coluna que futuramente será usada para marcar se a _flag_ já foi corrigida pelo operador e a dimensão da _flag_ (ponto – 0, linha – 1, área – 2).
 
 Para visitar a _flag_ para inspeção do operador basta que seja clicado o botão direito do mouse em uma das _flags_ para ver um menu com a opção `Zoom para a flag` como se pode ver na figura a seguir. 
 
-![opção `Zoom para a flag`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao32.png)
+![opção `Zoom para a flag`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao32.png)
 
 Isso irá carregar a camada de _flags_ e centralizará a visualização do QGIS na _flag_ selecionada.
 
@@ -754,7 +855,7 @@ Isso irá carregar a camada de _flags_ e centralizará a visualização do QGIS 
 
 O histórico permite ao operador verificar todas as execuções de processos de validação informando nome do processo, o log do processo, o estado do processo ao término da execução e a data/hora do processo. O histórico é acessado pelo botão `Abrir Histórico` presenta na aba `Processos` .
 
-![histórico de processos.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao33.png)
+![histórico de processos.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao33.png)
 
 ## Ferramenta de (Re)Classificação de Feições
 
@@ -766,15 +867,15 @@ Conforme a [criação de ajustes de reclassificação](https://github.com/dsgofi
 
 Ao se iniciar a ferramenta se tem acesso ao seguinte diálogo.
 
-![janela inicial do reclassificador.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao34.png)
+![janela inicial do reclassificador.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao34.png)
 
 O primeiro passo é selecionar o banco de dados para se usar o reclassificador. Com isso feito é possível ter acesso à caixa de diálogo abaixo. Clicando-se na área em destaque é possível minimizar o seletor de bancos de dados.
 
-![banco selecionado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao35.png)
+![banco selecionado.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao35.png)
 
 O pŕoximo passo é selecionar ou criar um ajuste de reclassificação. O botão `Ajustar` permite que se crie um ajuste conforme já abordado neste manual. Sendo assim, partiremos para a seleção de um ajuste. Para tanto, basta clicar em `Selecionar configuração gravada (opcional)`. Neste caso, vamos selecionar o ajuste previamente criado neste manual. Com isso temos acesso ao seguinte:
 
-![ajuste de reclassificação selecionado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao36.png)
+![ajuste de reclassificação selecionado.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao36.png)
 
 ### Usando os botões criados
 
@@ -785,19 +886,19 @@ Vamos supor que já tenhamos uma camada no QGIS de rodovias desconhecidas como s
 
 Inicialmente vamos usar o `Modo de Reclassificação de Feições`.
 
-![exemplo do `Modo de Reclassificação de Feições`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao37.png)
+![exemplo do `Modo de Reclassificação de Feições`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao37.png)
 
 Vamos supor que a BR-116 e a RJ-145 são as rodovias presentes na camada. Sendo assim, para reclassificar a BR-116, devemos inicialmente selecionar sua feição, como se pode ver na figura 88.
 
-![selecionando a feição a ser reclassificada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao38.png)
+![selecionando a feição a ser reclassificada.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao38.png)
 
 Ao se clicar no botão `BR` a classe correspondente da EDGV será automaticamente carregada no QGIS mostrando a feição já reclassificada como se pode ver na próxima figura.
 
-![resultado da reclassificação.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao39.png)
+![resultado da reclassificação.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao39.png)
 
 Repetindo o processo para a RJ-145 chega-se ao resultado visto na figura .Finalizando, é possível ver a tabela de atributos das feições reclassificadas como se pode ver abaixo.
 
-![reclassificando a RJ-145.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao40.png)
+![reclassificando a RJ-145.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao40.png)
 
 O `Modo de Aquisição de Feições` inicia a ferramenta ```Adicionar feição``` e suprime a janela de atributação da feição pois tudo já está definido conforme o botão selecionado. Sendo assim, é possível se adiquirir feições com mais velocidade.
 
@@ -808,11 +909,11 @@ _
 
 No vídeo a seguir, há um exemplo de criação de molduras. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
 
-[![criando moldura pelo DSG Tools](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/youtube/sVZNHka-r2g.jpg)](http://www.youtube.com/watch?v=sVZNHka-r2g)
+[![criando moldura pelo DSG Tools](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/youtube/sVZNHka-r2g.jpg)](http://www.youtube.com/watch?v=sVZNHka-r2g)
 
 A funcionalidade de criar moldura permite a criação de uma área de trabalho para a carta que será trabalhada de acordo com o índice de nomenclatura informado pelo usuário (INOM). É possível, ainda, utilizar o campo MI (mapa índice) ou MIR (mapa índice reduzido). A partir destes códigos, o campo INOM é ajustado automaticamente.
 
-![criação de uma moldura.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao41.png)
+![criação de uma moldura.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao41.png)
 
 A moldura será criada no banco de dados selecionado. No caso do PostGIS, a moldura fica presente na camada `aux_moldura_a` presente no _schema_ público ( `public` ). No caso do SpatiaLite a moldura fica salva diretamente na camada `aux_moldura_a` . 
 
@@ -820,27 +921,27 @@ A moldura será criada no banco de dados selecionado. No caso do PostGIS, a mold
 
 O próximo vídeo mostra como realizar a manipulação de feições complexas. Em seguida, há definições de conceitos relacionados.
 
-[![criando de feições complexas pelo DsgTools.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/youtube/8TqNY5XYg_Q.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
+[![criando de feições complexas pelo DsgTools.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/youtube/8TqNY5XYg_Q.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
 
 O plugin DsgTools permite a manipulação de feições complexas. Esta ferramenta pode ser acessada conforme a figura abaixo (além de `Ferramentas DSG` > `Ferramentas de Produção` > `Construir estruturas complexas`).
 
-![acessando a ferramenta de manipulação de feições complexas.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42.png)
+![acessando a ferramenta de manipulação de feições complexas.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42.png)
 
 Inicialmente, as camadas que serão trabalhadas devem ser carregadas no QGIS. No campo `Banco de Dados`, seleciona-se o banco de dados a ser utilizado, ratificando-o clicando no botão  `Carrega Bancos`. Um dos bancos de dados listados deve ser selecionado, este banco de dados será utilizado para criar/gerenciar os complexos. Posteriormente uma classe de complexos deve ser selecionada no campo `Classe Complexa` .
 
-![menu `Construir estruturas complexas`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42_.png)
+![menu `Construir estruturas complexas`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42_.png)
 
 Com o banco e a classe complexa selecionados, é possível gerenciar (botão  `Gerenciar` ) os complexos.  Neste diálogo é possível criar, remover e atualizar os complexos existentes como se pode ver na figura abaixo.
 
-![criação de feição complexa.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43.png)
+![criação de feição complexa.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43.png)
 
 Com a criação (botão `Adicionar Complexo`) e atualização (`Atualizar Tabela`) com sucesso de um complexo é possível que feições sejam associadas a ele. Primeiramente, as feições que se deseja associar devem ser selecionadas. Como, possivelmente, são feições de camadas distintas, recomenda-se o uso da ferramenta `DSG Tools: Seletor Genérico`. O complexo que se deseja associar deve ser selecionado na árvore de complexos presente no diálogo. Posteriormente é necessário clicar o botão  `Associar` . 
 
-![seleção das feições e botão `Associar` destacado.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43_.png)
+![seleção das feições e botão `Associar` destacado.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43_.png)
 
 O resultado de uma associação feita com sucesso pode ser visto na figura abaixo.
 
-![associação de elementos a uma feição complexa.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao44.png)
+![associação de elementos a uma feição complexa.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao44.png)
 
  De forma correlata é possível desassociar feições de um complexo selecionando-se a feição primária a ser desassociada e clicando-se no botão `Desassociar`.
 
@@ -850,25 +951,25 @@ Como funcionalidade de inspeção é possível se utilizar o botão  `Aproximar`
 
 A linha cotadora permite que sejam atribuídos valores de cota para curvas de nível de maneira simples e eficiente. Para usar a ferramenta ser utilizada o usuário deve clicar no botão  `Linha Cotadora`  diretamente na barra de ferramentas pelo menu `Ferrametas DSG` > `Ferramentas Vetoriais` > `Linha Cotadora`. Também é possível acessar a ferramenta pelo ícone apresentado na figura abaixo.
 
-![acessando a ferramenta `Linha Cotadora`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao45.png)
+![acessando a ferramenta `Linha Cotadora`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao45.png)
 
 Ao se clicar no botão da ferramenta, uma nova janela aparecerá na parte inferior da área de desenho do QGIS. Nesta janela o usuário deverá definir qual a camada de curva de nível, qual o campo que deverá ser atualizado e definir o espaçamento das cotas.
 
-![menu da ferramenta `Linha Cotadora`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao46.png)
+![menu da ferramenta `Linha Cotadora`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao46.png)
 
 Abaixo, pode-se ver um exemplo de ajustes para camadas de curvas de nível criadas em bancos pelo DsgTools.
 
-![parâmetros utilizados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao47.png)
+![parâmetros utilizados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao47.png)
 
 Ao se clicar no botão, a ferramenta de linha cotadora estará ativa. Ela funciona de maneira similiar a ferramentas de medição de distâncias. O usuário deve clicar na tela e criar uma linha. A linha é encerrada com o botão direito do mouse. Deve-se ter em consideração que a primeira curva de nível utilizada já deve ter a sua cota definida pelo usuário. Isso ocorre pois a primeira linha é usada como referência para a atualização das outras curvas de nível.
 
-![`Linha Cotadora` sendo aplicada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao48.png)
+![`Linha Cotadora` sendo aplicada.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao48.png)
 
 A partir da cota da primeira linha cruzada pela `Linha Cotadora`, as que são cruzadas têm sua cota atualizada somando-se sempre o espaçamento fornecido à cota da última linha cruzada pela `Linha Cotadora`.
 
 Havendo-se sucesso a seguinte mensagem aparecerá na tela.
 
-![cotas atualizadas com êxito.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao49.png)
+![cotas atualizadas com êxito.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao49.png)
 
 ## Visualizador de Codelist e Valores
 
@@ -876,61 +977,131 @@ Ferramenta que permite acessar o dicionário de domínios dos atributos das clas
 
 Para tanto, o usuário deve estar com a camada a ser analisada ativa. Após isso, a janela da figura a seguir abrirá e o usuário poderá escolher o atributo a ser traduzido por meio da caixa _dropdown_ destacada.
 
-![dicionário do atributo ```asb_dep_abast_agua_p``` da classe ```situacaofisica```.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao56.png) 
+![dicionário do atributo ```asb_dep_abast_agua_p``` da classe ```situacaofisica```.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao56.png) 
+
+## DSGTools: Seletor Genérico
+
+O `DSGTools: Seletor Genérico` que permite a seleção de feições de camadas visíveis sem a restrição de estar selecionada no QGIS. A ferramenta é acessada por meio do botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection_button.png) 
+
+Funcionalidades:
+
+- selecionar uma ou mais feições, independente de classes; e
+- abrir o formulário de atributos de feições.
+
+Comportamento da ferramenta:
+
+- botão esquerdo do mouse: limpa seleção anterior, seleciona feição, e torna ativa a camada da feição selecionada;
+- ```Control``` + botão esquerdo do mouse: adiciona feição às feições já selecioanadas;
+- botão direito do mouse: abre o formulário de atributos da feição;
+- ```Control``` + botão direito do mouse: limpa seleção e torna ativa a camada da feição selecionada; e
+- ```Shift``` + clicar, arrastar e soltar o botão direito do mouse: desenha um retângulo, cujas feições interiores a este serão selecionadas.
+
+    O comportamento de seleção e abertura de formulários segue a prioridade Ponto > Linha > Polígono, salvo o caso em que já existe a seleção de uma feição de menor prioridade. Quando há a sobreposição de feições, um Menu é aberto especificando a feição em que atuará o respectivo comando e iluminando a feição quando sua linha está selecionada
+
+![menu de contexto aberto para a seleção de feições.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection1.png)
+
+## DSGTools: Flip Line Tool
+
+Ferramenta criada para a inversão do sentido de linhas. A ferramenta pode ser utilizada por meio do botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line_tool_button.png).
+
+![comparativo antes (esquerda) e depois (direita) da inversão.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png)
 
 ## DSGTools: Ferramenta de aquisição com ângulos retos
 
 Com esta ferramenta, pode-se adquirir vértices consecutivos de polígonos que formam segmentos de ângulos retos entre si. Para tanto, o usuário deve estar com a camada a ser analisada ativa e o modo de edição iniciado.
 
-![aquisição de feição com ângulo reto.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao57.png)
+![aquisição de feição com ângulo reto.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao57.png)
 
 Caso haja segmentos não retos na mesma feição, basta segurar a tecla ```CTRL``` que, enquanto estiver pressionada, ignorará o comportamento da feição.
 
-![ângulo não reto em uma feição sendo adquirido com a ferramenta `DSGTools: Ferramenta de aquisição com ângulos retos`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao58.png)
+![ângulo não reto em uma feição sendo adquirido com a ferramenta `DSGTools: Ferramenta de aquisição com ângulos retos`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao58.png)
 
 Por fim, finaliza-se a criação de uma feição de forma usual, clicando-se com o botão direito.
 
-![feição adquirida.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao59.png)
+![feição adquirida.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao59.png)
 
 ## DSGTools: Ferramenta de aquisição de círculos
 
 Tal qual a ferramenta `DSGTools: Ferramenta de aquisição com ângulos retos`, porém esta é utilizada para adquirir feições circulares. Inicia-se com o botão esquerdo do _mouse_, que será o centro do círculo e termina com o botão direito do _mouse_, após mover o mouse até que a feição tome o tamanho desejado. Pode ser utilizada em classes de geometria tipo linha.
 
+## DSGTools: Free Hand Acquisition
+
+Ferramenta que permite a aquisição de feições acompanhando o movimento do mouse sem a necessidade de cliques. Funciona para camadas de primitivas polígono ou linha. Iniciado pelo botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition_button.png).
+
+IMPORTANTE: para a utilização da ferramenta é necessário que a camada ativa seja do tipo polígono ou linha e que esteja em modo de edição.
+
+![aquisição de feição com a ferramenta `## DSGTools: Free Hand Acquisition`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
+
 ## DSGTools: Ferramenta de inspeção de feições
 
-Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é iniciado pelo clique no botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DsgTools.
+Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é iniciado pelo clique no botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DsgTools.
 
 Ao clicar no botão será possível ver o seguintes botões: 
 
-![ferramenta `DSGTools: Ferramenta de inspeção de feições`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao50.png)
+![ferramenta `DSGTools: Ferramenta de inspeção de feições`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao50.png)
 
-Ao se definir os parâmetros e clicando-se em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) ou ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) é possível iterar sobre as feições. Também é possível definir a escala de trabalho e o ID da feição manualmente.
+Ao se definir os parâmetros e clicando-se em ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) ou ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) é possível iterar sobre as feições. Também é possível definir a escala de trabalho e o ID da feição manualmente.
 
 ## DSGTools: Inspecionar anterior
 
-É o botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
+É o botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
 
 ## DSGTools: Inspecionar próximo
 
-É o botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
+É o botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
 
 ## DSGTools: Ferramenta de Área Mínima
 
-Esta é uma ferramenta voltada para a aquisição vetorial de acordo com a ET-ADGV. Ela permite que o operador defina a escala do produto e defina a área mínima a ser adquirida. Também é possível escolher a forma geométrica que auxiliará o operador (círculo ou quadrado). A ferramenta pode ser acessada pelo seguinte botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_area_minima.png) a imagem presente na barra de ferramentas do DSGTools.
+Esta é uma ferramenta voltada para a aquisição vetorial de acordo com a ET-ADGV. Ela permite que o operador defina a escala do produto e defina a área mínima a ser adquirida. Também é possível escolher a forma geométrica que auxiliará o operador (círculo ou quadrado). A ferramenta pode ser acessada pelo seguinte botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_area_minima.png) a imagem presente na barra de ferramentas do DSGTools.
 
 Ao clicar no botão será possível ver o seguintes botões:
 
-![ferramenta `DSGTools: Ferramenta de Área Mínima`.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao51.png)
+![ferramenta `DSGTools: Ferramenta de Área Mínima`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao51.png)
 
-Ao se definir os parâmetros e clicando-se em ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_area_minima.png) é possível ver a forma selecionada sendo desenhada sobre a área de desenho do QGIS. Qualquer feição completamente dentro da forma deve ser adquirida como ponto, caso contrário, deve ser adquirida como área.
+Ao se definir os parâmetros e clicando-se em ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_area_minima.png) é possível ver a forma selecionada sendo desenhada sobre a área de desenho do QGIS. Qualquer feição completamente dentro da forma deve ser adquirida como ponto, caso contrário, deve ser adquirida como área.
 
 Na figura a seguir, vemos um exemplo de uso ao se medir se a construção em questão deve ser adquirida como área ou ponto.
 
-![verificação de construção no terreno.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao52.png)
+![verificação de construção no terreno.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao52.png)
 
 ## DSGTools: Desenhar forma
 
-É o botão ![](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_area_minima.png) da ferramenta `DSGTools: Ferramenta de Área Mínima`.
+É o botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_area_minima.png) da ferramenta `DSGTools: Ferramenta de Área Mínima`.
+
+## DSGTools: Raster Information Tool
+
+Ferramenta criada com o intuito de facilitar etapas da produção cartográfica de dados geoespaciais vetoriais com o suporte de insumos do tipo raster. Ela é composta por 3 funcionalidades: `Band Tooltip`, `Dynamic Histogram Viewer` e o `Set Value From Raster`. Ativável pelo botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/raster_information_tool.png).
+
+## DSGTools: Band Tooltip
+
+Ferramenta que exibe o valor de banda como *tooltip* de acordo com a posição do *mouse* em *canvas*. No caso de *rasters* com mais de uma banda, apenas o valor da primeira banda é exposto. Ativável por meio do botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip_button.png).
+
+![informação de banda sendo mostrada na posição do mouse.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip1.png)
+
+## DSGTools: Dynamic Histogram Viewer
+
+Ferramenta que ajusta a visualização do raster em tela de acordo com o histograma dos *pixels* em tela.  Ativável por meio do botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view_button.png).
+
+![antes de ativar a ferramenta.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view1.png)
+
+![após de ativar a ferramenta.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view2.png)
+
+## DSGTools: Set Value From Raster
+
+Adquire feições de primitiva do tipo ponto populando um de seus atributos com o valor de *pixel* do *raster* equivalente à sua posição. Há a possibilidade de definir a precisão do valor a ser capturado de acordo com as configurações em `Options`, menu de configuração de parâmetros do **_DSGTools_**.
+
+![configuração da ferramenta `DSGTools: Set Value From Raster`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster_options.png)
+
+Para utilizar a ferramenta `DSGTools: Set Value From Raster` deve-se:
+
+1. tornar a camada da qual deseja-se adicionar a feição no ```Painel de Camadas``` do QGIS, de modo a torná-la ativa;
+2. ativar a ferramenta por meio do botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster_button.png);
+3. clicar no *canvas* para adquirir o ponto; e
+4. escolher o campo/atributo alvo da captura de informação de banda.
+
+![escolha do campo "cota" a ser preenchido.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster1.png)
+
+A ferramenta pode ser utilizada tanto para adquirir um ponto (por meio de um clique em tela), ou (re)atributa um conjunto de pontos que for selecionados dentro de uma *bounding box* criada ao arrastar o mouse e segurando o clique esquerdo do mouse ao se segurar a tecla `Shift`.
 
 \pagebreak[1]
 
@@ -944,7 +1115,7 @@ São ferramentas específicas para o Exército Brasileiro que podem ser instalad
 
 O Processador de Imagens em Lote permite que um conjunto de imagens selecionada pelo usuário seja processada automaticamente. Para tanto, o usuário pode adicionar imagens individualmente através do botão  `Adicionar` . Também é possível selecionar pastas através do botão  `Adicionar diretório` . Havendo necessidade, imagens selecionadas podem ser removidas através do botão  `Remover` .
 
-![ferramentas de processamento em lote do DsgTools.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/8-ferramentas_para_imagens/imagens1.png)
+![ferramentas de processamento em lote do DsgTools.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/8-ferramentas_para_imagens/imagens1.png)
 
 Após a seleção das imagens resta ao usuário selecionar a melhoria de contrate, caso necessário, o sistema de referência espacial através do botão  `SCR`  e o tipo de raster da saída. O tipo Byte se refere a imagens 8 bits.
 
@@ -959,23 +1130,23 @@ Após o carragamento do arquivo de inventário é possível que seja feita o car
 
 Caso a opção  `Buscar somente arquivos georreferenciados`  esteja marcada, além dos dados citados acima, é fornecido o bounding box dos arquivos inventariados no ___.shp___ gerado e carregado no QGIS.
 
-![ferramenta de inventário.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario1.png)
+![ferramenta de inventário.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario1.png)
 
 Inicialmente devem ser preenchidos os campos  `Diretório Pai:`  e  `Arquivo de saída:` . Posteriormente o usuário deve indicar se deseja procurar somente alguns formatos ou buscar todos os formatos suportados pela GDAL/OGR excluindo-se os formatos indicados. É possível se fazer isso clicando em  `Excluir os seguintes formatos ou Buscar somente os seguintes formatos` . Com essa indicação o usuário deve criar a lista de formatos que serão levados em consideração na pesquisa. A inserção de extensões que serão levadas em consideração é feita com o clique do botão direito do mouse no campo abaixo.
 
-![área de clique do botão direito do mouse.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario2.png)
+![área de clique do botão direito do mouse.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario2.png)
 
 Clicando-se com o botão direito na área mostrada acima é possível inserir formatos para serem excluídos da pesquisa como se pode ver na figura abaixo.
 
-![inserção de extensão a ser inventariada ou ignorada.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario3.png)
+![inserção de extensão a ser inventariada ou ignorada.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario3.png)
 
 Após clicar em  `Inserir Extensão`  uma janela permitirá que o formato desejado seja inserido na lista de formatos considerados. Isso pode ser visto na figura abaixo.
 
-![caixa de diálogo para inserção de nova extensão.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario4.png)
+![caixa de diálogo para inserção de nova extensão.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario4.png)
 
 Caso o usuário deseje remover alguma extensão marcada para ser considerada é só clicar com o botão direito no formato para que o menu  `Remover Extensão`  apareça, restando ao usuário somente clicar no menu para excluir o formato.
 
-![remoção de extensão da lista.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario5.png)
+![remoção de extensão da lista.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario5.png)
 
 Também é possível que os arquivos inventariados sejam copiados para uma pasta de destino. Desta forma, além de ser feito o inventário é possível que os arquivos sejam levados para uma única pasta para posterior organização. Esta possibilidade é feita com a marcação desta opção em  `Copiar arquivos` .
 
@@ -986,7 +1157,7 @@ Após a realização do inventário o arquivo gerado é carregado na árvore de 
 # Instalador de Modelos e Scripts
 O plugin DSG Tools permite que sejam instalados modelos e scripts que podem ser usados na Caixa de Ferramentas de Processamento do QGIS.
 
-![instalador de modelos de scripts.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/10-instalador_de_modelos_scripts/scripts1.png)
+![instalador de modelos de scripts.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/10-instalador_de_modelos_scripts/scripts1.png)
 
 O usuário deve clicar nos items que deseja instalar. Posteriormente é só clicar em OK e esperar o recarregamento da Caixa de Ferramentas de Processamento do QGIS. O Botão restaurar limpa a seleção previamente feita.
 
@@ -1002,14 +1173,14 @@ Para realizar a conversão, o usuário precisa definir como será feita a conver
 
 Para iniciar uma conversão o usuário deve escolher entre um dos dois tipos disponíveis, postgis2spatialite ou spatialite2postgis, como se pode ver na figura abaixo.
 
-![iniciar conversão bancos de dados.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter1.png)
+![iniciar conversão bancos de dados.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter1.png)
 
 Com a escolha feita, deve se escolher o banco de entrada e o banco de saída. Deve se lembrar que  ___os bancos devem estar previamente criados___.
 
-![exemplo de preenchimento de dados para conversão PostGIS-SpatiaLite.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter2.png)
+![exemplo de preenchimento de dados para conversão PostGIS-SpatiaLite.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter2.png)
 
 Com os bancos de entrada e saída definidos só resta clicar em  `Converter`  e esperar o processamento. Dependendo do tamanho o banco o processo pode levar diversos minutos. Após a conversão aparecerá um resumo das atividades executadas para o usuário verificar se tudo foi convertido corretamente.
 
-![log de conversão.](/home/proc/Documentos/projetos/conversao_manual_pdf/DsgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter3.png)
+![log de conversão.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter3.png)
 
 \pagebreak[1]

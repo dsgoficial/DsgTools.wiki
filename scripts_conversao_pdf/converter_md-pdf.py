@@ -12,6 +12,10 @@ mantidos no git e são atualizados conforme o que consta neste script.
 Nota: há o "suporte a GIF", comentado. Caso queira utilizar os GIF no PDF,
 descomentar as linhas e adicionar "\usepackage{movie15}" ao preâmbulo do 
 LaTeX.
+
+Pré-requisitos:
+- pandoc (sudo apt install pandoc)
+- LáTeX (recomendado: sudo apt install texlive-full texstudio)
 """
 
 # definição de variáveis globais
@@ -47,16 +51,16 @@ latex_name = os.path.abspath(md_dir_out).split('.md')[0] + '.tex'
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 #gifDict = dict() # dicionário de .GIF no texto
 GIT_CHANGE_LOG_TITLE = '## Alterações da versão 3.1' # se preenchido, removerá o changelog da Intro do PDF
-VERSAO_DSG_TOOLS = '3.1'
-DATA_EDICAO_MANUAL = '5 de fevereiro de 2018'
+VERSAO_DSG_TOOLS = '3.2'
+DATA_EDICAO_MANUAL = '13 de junho de 2018'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
 VERSAO_QGIS_SUPORTE = '2.18'
-EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio, 1º Ten Borba \\\\ 1º Ten Esperidião e 2º Sgt Wallace' # '\\' = nova linha
+EQUIPE_EDICAO_MANUAL = '1º Ten Borba e 1º Ten Esperidião' # '\\' = nova linha - não esquecer de escape
 
 print '\nConsolidação de arquivos Markdown iniciada.\n'
 
 with open(md_dir, 'wb') as out:      
-    for i in range(1, len(dict_capt)): # pular a sidebar
+    for i in range(1, len(dict_capt)): # pular a Home
         # estruturar os começos de capítulo de acordo com o nome do arquivo
         out.write('\n# %s\n' % dict_capt[i].split('.')[0].replace('-', ' '))
         print 'Juntando arquivo', dict_capt[i].split('.')[0].replace('-', ' ')
