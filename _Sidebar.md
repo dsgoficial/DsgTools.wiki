@@ -28,7 +28,7 @@
    [7.8-DSGTools: Flip Line Tool](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-flip-line-tool)  
    [7.9-DSGTools: Ferramenta de aquisição com ângulos retos](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-aquisi%C3%A7%C3%A3o-com-%C3%A2ngulos-retos)  
    [7.10-DSGTools: Ferramenta de aquisição de círculos](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-aquisi%C3%A7%C3%A3o-de-c%C3%ADrculos)  
-   [7.11-DSGTools: Free Hand Acquisition]()  
+   [7.11-DSGTools: Free Hand Acquisition](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-free-hand-acquisition)  
    [7.12-DSGTools: Ferramenta de inspeção de feições](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-inspe%C3%A7%C3%A3o-de-fei%C3%A7%C3%B5es)  
    [7.13-DSGTools: Inspecionar anterior](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-inspecionar-anterior)  
    [7.14-DSGTools: Inspecionar próximo](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-inspecionar-pr%C3%B3ximo)  
