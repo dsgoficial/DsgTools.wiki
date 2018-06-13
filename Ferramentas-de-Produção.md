@@ -471,6 +471,14 @@ Por fim, finaliza-se a criação de uma feição de forma usual, clicando-se com
 
 Tal qual a ferramenta `DSGTools: Ferramenta de aquisição com ângulos retos`, porém esta é utilizada para adquirir feições circulares. Inicia-se com o botão esquerdo do _mouse_, que será o centro do círculo e termina com o botão direito do _mouse_, após mover o mouse até que a feição tome o tamanho desejado. Pode ser utilizada em classes de geometria tipo linha.
 
+## DSGTools: Free Hand Acquisition
+
+Ferramenta que permite a aquisição de feições acompanhando o movimento do mouse sem a necessidade de cliques. Funciona para camadas de primitivas polígono ou linha. Iniciado pelo botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition_button.png).
+
+IMPORTANTE: para a utilização da ferramenta é necessário que a camada ativa seja do tipo polígono ou linha e que esteja em modo de edição.
+
+![aquisição de feição com a ferramenta `## DSGTools: Free Hand Acquisition`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
+
 ## DSGTools: Ferramenta de inspeção de feições
 
 Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é iniciado pelo clique no botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DsgTools.
