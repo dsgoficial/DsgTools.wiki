@@ -428,7 +428,7 @@ Para tanto, o usuário deve estar com a camada a ser analisada ativa. Após isso
 
 ## DSGTools: Seletor Genérico
 
-O `DSGTools: Seletor Genérico` que permite a seleção de feições de camadas visíveis sem a restrição de estar selecionada no QGIS.
+O `DSGTools: Seletor Genérico` que permite a seleção de feições de camadas visíveis sem a restrição de estar selecionada no QGIS. A ferramenta é acessada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/generic_selection_button.png) 
 
 Funcionalidades:
 
@@ -446,6 +446,12 @@ Comportamento da ferramenta:
     O comportamento de seleção e abertura de formulários segue a prioridade Ponto > Linha > Polígono, salvo o caso em que já existe a seleção de uma feição de menor prioridade. Quando há a sobreposição de feições, um Menu é aberto especificando a feição em que atuará o respectivo comando e iluminando a feição quando sua linha está selecionada
 
 ![menu de contexto aberto para a seleção de feições.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/generic_selection1.png)
+
+## DSGTools: Flip Line Tool
+
+Ferramenta criada para a inversão do sentido de linhas. A ferramenta pode ser utilizada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/flip_line_tool_button.png)
+
+![comparativo antes (esquerda) e depois (direita) da inversão.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/flip_line1.png)
 
 ## DSGTools: Ferramenta de aquisição com ângulos retos
 
