@@ -426,6 +426,25 @@ Para tanto, o usuário deve estar com a camada a ser analisada ativa. Após isso
 
 ![dicionário do atributo ```asb_dep_abast_agua_p``` da classe ```situacaofisica```.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao56.png) 
 
+## DSGTools: Seletor Genérico
+
+O `DSGTools: Seletor Genérico` que permite a seleção de feições de camadas visíveis sem a restrição de estar selecionada no QGIS.
+
+Funcionalidades:
+
+- selecionar uma ou mais feições, independente de classes; e
+- abrir o formulário de atributos de feições.
+
+Comportamento da ferramenta:
+
+- botão esquerdo do mouse: limpa seleção anterior, seleciona feição, e torna ativa a camada da feição selecionada;
+- ```Control``` + botão esquerdo do mouse: adiciona feição às feições já selecioanadas;
+- botão direito do mouse: abre o formulário de atributos da feição;
+- ```Control``` + botão direito do mouse: limpa seleção e torna ativa a camada da feição selecionada; e
+- ```Shift``` + clicar, arrastar e soltar o botão direito do mouse: desenha um retângulo, cujas feições interiores a este serão selecionadas.
+
+    O comportamento de seleção e abertura de formulários segue a prioridade Ponto > Linha > Polígono, salvo o caso em que já existe a seleção de uma feição de menor prioridade.
+
 ## DSGTools: Ferramenta de aquisição com ângulos retos
 
 Com esta ferramenta, pode-se adquirir vértices consecutivos de polígonos que formam segmentos de ângulos retos entre si. Para tanto, o usuário deve estar com a camada a ser analisada ativa e o modo de edição iniciado.
