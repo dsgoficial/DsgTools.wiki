@@ -533,10 +533,10 @@ Adquire feições de primitiva do tipo ponto populando um de seus atributos com 
 
 Para utilizar a ferramenta `DSGTools: Set Value From Raster` deve-se:
 
-1- tornar a camada da qual deseja-se adicionar a feição no ```Painel de Camadas``` do QGIS, de modo a torná-la ativa;
-2- ativar a ferramenta por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster_button.png);
-3- clicar no *canvas* para adquirir o ponto; e
-4- escolher o campo/atributo alvo da captura de informação de banda.
+1. tornar a camada da qual deseja-se adicionar a feição no ```Painel de Camadas``` do QGIS, de modo a torná-la ativa;
+2. ativar a ferramenta por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster_button.png);
+3. clicar no *canvas* para adquirir o ponto; e
+4. escolher o campo/atributo alvo da captura de informação de banda.
 
 ![escolha do campo "cota" a ser preenchido.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster1.png)
 
