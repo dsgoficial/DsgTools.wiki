@@ -58,7 +58,7 @@ Dois novos processos foram adicionados à Caixa de Validação do DSGTools: `Cri
 
 Este processo identifica e cria todos os nós da rede, classificando-os dentre 12 classes, conforme a imagem a seguir.
 
-![classes de nó.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/node_classes.png)
+![classes de nó.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/changelog_preview/node_classes.png)
 
 Para a execução do processo, é necessário o fornecimento dos seguintes parâmetros:
 
