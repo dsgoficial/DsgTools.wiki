@@ -77,11 +77,11 @@ Durante sua execução, o processo verifica a conformidade e correção, executa
 Paramâmetros do processo:
 
 - `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
+- `Node Layer`: camada que contém os nós da rede a ser validada;
+- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
 - `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
 - `Max. Directioning Cycles`: o número máximo de ciclos de direcionamento a serem executados;
-- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
-- `Reference and Water Body Layers`: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede;
-- `Node Layer`: camada que contém os nós da rede a ser validada; e
+- `Reference and Water Body Layers`: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede; e
 - `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
 
 ![Direcionamento de rede hidrográfica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog_preview/network_directioning.gif)
