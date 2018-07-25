@@ -52,20 +52,37 @@ A fim de facilitar a aquisição de novas feições, esta nova ferramenta, desen
 
 4. **DSGTools: Validation Toolbox**
 
-Um novo processo foi adicionado à Caixa de Validação do DSGTools: `Hidrography Network Directioning`. O processo direciona uma rede de hidrografia, apontando erros de inconsistência de fluxo.
+Dois novos processos foram adicionados à Caixa de Validação do DSGTools: `Criar Nós da Rede` e `Verificar Direcionamento de Rede`. Os dois processos foram modelados para que, de forma harmoniosa, executem a validação topóligica de redes hidrológicas, incluindo o seu direcionamento.
 
-Parâmetros do método:
+4.1 **Criar Nós da Rede**
+
+Este processo identifica e cria todos os nós da rede, classificando-os dentre 12 classes, conforme a imagem a seguir.
+
+![classes de nó.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/node_classes.png)
+
+Para a execução do processo, é necessário o fornecimento dos seguintes parâmetros:
+
+- `Only Selected`: criar nós somente as feições da rede selecionadas;
+- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
+- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
+- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede; e
+- `Reference and Water Body Layers`: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede.
+
+4.2 **Verificar Direcionamento de Rede**
+
+Processo projetado para a validação topológica da rede, baseada no relacionamento entre os componentes da rede hidrológica. Para a sua execução, os nós da rede devem ter sido anteriormente gerados, mesmo que não tenha sido gerado pelo processo `Criar Nós da Rede` (embora seja fortemente recomendado a criação e gestão de nós de forma automática por este processo).
+
+Durante sua execução, o processo verifica a conformidade e correção, executando, sempre que possível, correções nas linhas componentes da rede hidrológica sendo validada. Considerando-se estas alterações, a rede pode assumir um comportamento bastante maleável e, assim, o processo foi concebido de maneira recursiva, de modo a tentar incorporar as alterações na rede proporcionadas por estas correções à medida que ocorrem e, por fim, mantendo o estado da rede o mais atualizado possível.
+
+Paramâmetros do processo:
 
 - `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
-- `Classify Nodes On Database`: indica se, caso já exista uma tabela de nós no banco, deverá ser feita a reclassificação dos nós em banco;
-- `Select Reference Layer`: camada de referência do banco (normalmente é a moldura);
-- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
 - `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
-- `Only Selected`: orientar somente as feições da rede selecionadas; e
+- `Max. Directioning Cycles`: o número máximo de ciclos de direcionamento a serem executados;
+- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
+- `Reference and Water Body Layers`: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede;
+- `Node Layer`: camada que contém os nós da rede a ser validada; e
 - `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
-
-Sobre o uso:
-O ideal é que a classificação de nós (opção `Classify Nodes On Database`) da rede só seja executada duas vezes: na primeira e na última, após não haver mais erros apontados pelo processo. Isto porque um dos passos da validação é justamente o de coerência de fluxo com tipo de nó em banco (pode ser que o operador, inadvertidamente, altere uma linha conectada a um ponto de moldura, por exemplo). Lembrando que, a princípio, o método é recursivo e deve ser repetido após cada conserto dos trechos indicados como _flags_.
 
 ![Direcionamento de rede hidrográfica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog_preview/network_directioning.gif)
 
@@ -74,7 +91,7 @@ O ideal é que a classificação de nós (opção `Classify Nodes On Database`) 
 1. **DSGTools: Ferramenta de Seleção Genérica**
 
 + **Rubberband destancando feições**: as feições que serão afetadas pela ação embaixo do cursor do mouse no menu de contexto são iluminadas por uma rubberband;
-+ **Novo agrupamento do menu de contexto**: o menu de contexto se adapata às feições presentes na região de seleção aplicada, de acordo com o estado de seleção das feições e da quantidade de classes distintas;
++ **Novo agrupamento do menu de contexto**: o menu de contexto se adapata às feições presentes na região de seleção aplicada, de acordo com o estado de seleção das feições e da quantidade de classes distintas, ordenando-as em ordem alfabética, assim como as feições de cada classe (por ID);
 + **Seleção de classes de mesma primitiva**: quando há a contínua seleção de feições, as demais feições que poderão ser selecionadas dependem da primitiva mais forte (ponto > linha > polígono) do conjunto de feições já selecionadas (e.g. se houver uma classe do tipo "ponto", apenas pontos poderão ser selecionados complementarmente); e
 + **Otimização de performance**: ferramenta teve seu algoritmo de seleção otimizado, de forma a melhorar o tempo de execução.
 
