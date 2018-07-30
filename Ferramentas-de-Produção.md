@@ -80,13 +80,15 @@ Os parâmetros desse processo são os presentes na figura abaixo.
 
 #### __Cortar Elementos Utilizando Áreas como Referência__
 
+Este processo permite que o usuário seccione feições a partir das de uma camada do tipo polígono selecionada, escolhendo manter a parte que coincide com o interior do polígono, ou com o exterior.
+
 < TEXTO AUSENTE >
 
 #### __Criar Nós da Rede__
 
 Este processo identifica e cria todos os nós da rede, classificando-os dentre 12 classes, conforme a imagem a seguir.
 
-![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/node_classes.png)
+![classes de nós.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/node_classes.png)
 
 Para a execução do processo, é necessário o fornecimento dos seguintes parâmetros:
 
@@ -104,7 +106,23 @@ Esse processo separa multigeometrias facilitando o processamento das mesmas pelo
 
 #### __Dissolver Polígonos com Atributos Comuns__
 
-< TEXTO AUSENTE >
+Processo desenvolvido a fim de juntar polígonos adjacentes da mesma camada que compartilhem um mesmo subconjunto de atributos.
+
+Caso o usuário não forneça uma lista de atributos a serem ignorados, por padrão serão considerados todos os atributos da camada, desconsiderando-se apenas atributos calculados OTF pelo DSGTools (comprimento, área, etc) e ID de feição.
+
+Parâmetros do processo:
+
+- ```Only Selected```: caso marcado, o processo irá ser executado apenas nas feições selecionadas da camada escolhida;
+- ```Attribute Black List (comma separated)```: campo em que o usuário deverá preencher todos os atributos que não devem ser considerados quando for compará-los para a decisão de se agregar ou não as feições da camada escolhida. Os atributos devem ser listados separados por (somente) vírgulas;
+- ```Classes```: camadas que terão feições adjacentes que compartilhem o mesmo subconjunto de atributos agregados.
+
+Note que este comportamento é somente intra-camada, isto é, feições da mesma camada são agregadas, mesmo que mais de uma camada seja selecionada e estas possuam o mesmo subconjunto escolhido de atributos.
+
+Abaixo, um comparativo de duas feições antes e depois da execução:
+
+![antes da execução do processo `Dissolver Polígonos com Atributos Comuns`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/diss_pol_atr_comum_antes.png)
+
+![após a execução do processo `Dissolver Polígonos com Atributos Comuns`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/diss_pol_atr_comum_depois.png)
 
 #### __Fechar Polígonos de Cobertura Terrestre__
 
@@ -464,7 +482,7 @@ Para tanto, o usuário deve estar com a camada a ser analisada ativa. Após isso
 
 ## DSGTools: Seletor Genérico
 
-O `DSGTools: Seletor Genérico` que permite a seleção de feições de camadas visíveis sem a restrição de estar selecionada no QGIS. A ferramenta é acessada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/generic_selection_button.png) 
+O `DSGTools: Seletor Genérico` que permite a seleção de feições de camadas visíveis sem a restrição de estar selecionada no QGIS. A ferramenta é acessada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/generic_selection_button.png).
 
 Funcionalidades:
 
