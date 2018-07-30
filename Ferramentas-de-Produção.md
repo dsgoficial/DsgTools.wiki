@@ -114,7 +114,8 @@ Parâmetros do processo:
 
 - ```Only Selected```: caso marcado, o processo irá ser executado apenas nas feições selecionadas da camada escolhida;
 - ```Attribute Black List (comma separated)```: campo em que o usuário deverá preencher todos os atributos que não devem ser considerados quando for compará-los para a decisão de se agregar ou não as feições da camada escolhida. Os atributos devem ser listados separados por (somente) vírgulas;
-- ```Classes```: camadas que terão feições adjacentes que compartilhem o mesmo subconjunto de atributos agregados.
+- ```Classes```: camadas que terão feições adjacentes que compartilhem o mesmo subconjunto de atributos agregados; e
+- ```Max Dissolve Area```: área máxima que um polígono deve ter a fim de ser dissolvido. Caso o valor dado seja 0, todo e qualquer caso de adjacência com compartilhamento será dissolvido.
 
 Note que este comportamento é somente intra-camada, isto é, feições da mesma camada são agregadas, mesmo que mais de uma camada seja selecionada e estas possuam o mesmo subconjunto escolhido de atributos.
 
