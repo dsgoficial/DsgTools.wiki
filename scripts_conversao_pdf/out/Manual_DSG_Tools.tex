@@ -1299,6 +1299,10 @@ Os parâmetros desse processo são os presentes na figura abaixo.
   \textbf{Cortar Elementos Utilizando Áreas como Referência}
 \end{enumerate}
 
+Este processo permite que o usuário seccione feições a partir das de uma
+camada do tipo polígono selecionada, escolhendo manter a parte que
+coincide com o interior do polígono, ou com o exterior.
+
 \textless{} TEXTO AUSENTE \textgreater{}
 
 \begin{enumerate}
@@ -1315,7 +1319,7 @@ dentre 12 classes, conforme a imagem a seguir.
 \begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/node_classes.png}
-\caption{parâmetros do processo.}
+\caption{classes de nós.}
 \end{figure}
 
 Para a execução do processo, é necessário o fornecimento dos seguintes
@@ -1370,7 +1374,55 @@ ilha componente do arquipélago.
   \textbf{Dissolver Polígonos com Atributos Comuns}
 \end{enumerate}
 
-\textless{} TEXTO AUSENTE \textgreater{}
+Processo desenvolvido a fim de juntar polígonos adjacentes da mesma
+camada que compartilhem um mesmo subconjunto de atributos.
+
+Caso o usuário não forneça uma lista de atributos a serem ignorados, por
+padrão serão considerados todos os atributos da camada,
+desconsiderando-se apenas atributos calculados OTF pelo DSGTools
+(comprimento, área, etc) e ID de feição.
+
+Parâmetros do processo:
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{Only\ Selected}: caso marcado, o processo irá ser executado
+  apenas nas feições selecionadas da camada escolhida;
+\item
+  \texttt{Attribute\ Black\ List\ (comma\ separated)}: campo em que o
+  usuário deverá preencher todos os atributos que não devem ser
+  considerados quando for compará-los para a decisão de se agregar ou
+  não as feições da camada escolhida. Os atributos devem ser listados
+  separados por (somente) vírgulas;
+\item
+  \texttt{Classes}: camadas que terão feições adjacentes que
+  compartilhem o mesmo subconjunto de atributos agregados; e
+\item
+  \texttt{Max\ Dissolve\ Area}: área máxima que um polígono deve ter a
+  fim de ser dissolvido. Caso o valor dado seja 0, todo e qualquer caso
+  de adjacência com compartilhamento será dissolvido.
+\end{itemize}
+
+Note que este comportamento é somente intra-camada, isto é, feições da
+mesma camada são agregadas, mesmo que mais de uma camada seja
+selecionada e estas possuam o mesmo subconjunto escolhido de atributos.
+
+Abaixo, um comparativo de duas feições antes e depois da execução:
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/diss_pol_atr_comum_antes.png}
+\caption{antes da execução do processo
+\texttt{Dissolver\ Polígonos\ com\ Atributos\ Comuns}.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/diss_pol_atr_comum_depois.png}
+\caption{após a execução do processo
+\texttt{Dissolver\ Polígonos\ com\ Atributos\ Comuns}.}
+\end{figure}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -2328,7 +2380,7 @@ Genérico}\label{dsgtools-seletor-genuxe9rico}
 O \texttt{DSGTools:\ Seletor\ Genérico} que permite a seleção de feições
 de camadas visíveis sem a restrição de estar selecionada no QGIS. A
 ferramenta é acessada por meio do botão
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection_button.png}
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection_button.png}.
 
 Funcionalidades:
 
