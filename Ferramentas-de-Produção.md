@@ -317,6 +317,8 @@ Paramâmetros do processo:
 
 O processo utiliza a sequência de nós componentes das linhas como forma de definir o sentido de fluxo da rede hidrológica.
 
+![exemplo de rede sendo direcionada](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/direcionamento_rios.png)
+
 ### Verificando as flags levantadas pelos processos
 
 A aba `Flags` possui a tabela de _flags_ levantadas por cada processo de validação para o banco de dados selecionado. A seguir, há um exemplo de _flags_ para o processo `Identificar geometrias duplicadas`
