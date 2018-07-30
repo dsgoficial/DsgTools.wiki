@@ -72,7 +72,7 @@ Este processo funciona com o uso da função ST_SnapToGrid do PostGIS, que cola 
 
 Sem o uso desse processo, mesmo que duas geometrias teoricamente se toquem (por terem sido adquiridas com o snap do QGIS ligado), não é possível obter o resultado esperado de uma relação de "toca" por exemplo.
 
-Resumindo, esse processo deve ser rodado para, por exemplo, transformar uma coordenada com 17 casas decimais para uma coordenada com apenas 3 casa decimais.
+Resumindo, esse processo deve ser rodado para, por exemplo, truncar uma coordenada com 17 casas decimais para uma coordenada com apenas 3 casa decimais.
 
 Os parâmetros desse processo são os presentes na figura abaixo.
 
@@ -81,6 +81,22 @@ Os parâmetros desse processo são os presentes na figura abaixo.
 #### __Cortar Elementos Utilizando Áreas como Referência__
 
 < TEXTO AUSENTE >
+
+#### __Criar Nós da Rede__
+
+Este processo identifica e cria todos os nós da rede, classificando-os dentre 12 classes, conforme a imagem a seguir.
+
+![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/node_classes.png)
+
+Para a execução do processo, é necessário o fornecimento dos seguintes parâmetros:
+
++ ```Only Selected```: criar nós somente as feições da rede selecionadas;
++ ```Network Layer```: camada da rede [de hidrografia] a ser direcionada;
++ ```Search Radius```: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de + comparação (moldura e camadas de corpo d'água);
++ ```Sink Layer```: camada que contém os sumidouros e vertedouros da rede; e
++ ```Reference and Water Body Layers```: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede.
+
+Caso a opção ```Only Selected```, as linhas da rede selecionadas serão interpretadas como se fossem a rede em sua completude e, assim, pontas soltas serão entendidas como início ou fim de trecho (próprios ou impróprios) a fim de classificar os nós, desconsiderando-se todas as demais da camada de rede que não estiverem selecionadas.
 
 #### __Desagregar Geometrias__
 
@@ -107,24 +123,6 @@ Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda
 ![exemplo 1 de erro de autoinserção e resultado do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao15.png)
 
 ![exemplo 2 de erro de autoinserção e resultado do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao16.png)
-
-#### __Hydrography Network Directioning__
-
-Processo que direciona a rede hidrográfica.
-
-Parâmetros do método:
-
-- `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
-- `Classify Nodes On Database`: indica se, caso já exista uma tabela de nós no banco, deverá ser feita a reclassificação dos nós em banco;
-- `Select Reference Layer`: camada de referência do banco (normalmente é a moldura);
-- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
-- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
-- `Only Selected`: orientar somente as feições da rede selecionadas; e
-- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
-
-Para o correto direcionamento, é necessário que o usuário cheque o sentido de todas linhas da rede hidrográfica com a moldura de hidrografia com a moldura, uma vez que estes serão tomados como condição de contorno. Caso a opção `Classify Nodes On Database` seja marcada, o processo tentará executar a auto-correção de *flags*.
-
-Neste processo são criados os nós da rede de hidrografia.
 
 #### __Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre__
 
@@ -156,7 +154,7 @@ Abaixo, temos um exemplo de aplicação do processo.
 ![_zoom_ em uma das _flags_ levantadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao60.png)
 
 
-#### __Identificar Sobreposições em Camadas__
+#### __Identificar Sobreposições na Camada__
 
 < TEXTO AUSENTE >
 
@@ -180,7 +178,7 @@ Este processo funciona de maneira simples: identifica, de acordo com um comprime
 
 #### __Identificar Vértices Próximos a Arestas__
 
-Este processo necessita da entrada de uma tolerância pelo operador para identificar os vértices que são considerados errôneos por estarem muito próximo a arestas. A entrada da tolerância é feita por meio da janela da próxima figura que é mostrada ao operador no momento da execução do processo.
+Este processo necessita da entrada de uma tolerância indicada pelo operador para identificar os vértices que são considerados muito próximo a arestas. A entrada da tolerância é feita por meio da janela da próxima figura que é mostrada ao operador no momento da execução do processo.
 
 ![parâmetros do processo `Identificar vértices próximos a arestas`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao18.png)
 
@@ -300,6 +298,24 @@ A edição de regras é feita conforme a figura seguinte.
 Ao fim da seleção dos valores de `Camada #1`, `Necessidade`, `Predicado espacial`, `Camada #2` e `Cardinalidade` deve-se clicar em `Inserir Regra` para adicioná-la a lista de regras já existentes. Da mesma forma, é possível remover regras clicando-se em uma já existente e posteriormente clicando em `Remover Regra`. Ao término do processo deve-se clicar em `Ok` para salvar a configuração de regras.
 
 Resta ao operador executar o processo para que sejam levantadas _flags_ para cada erro apontado pela verificação das regras estabelecidas.
+
+#### __Verificar Direcionamento de Rede__
+
+Processo projetado para a validação topológica da rede, baseada no relacionamento entre os componentes da rede hidrológica. Para a sua execução, os nós da rede devem ter sido anteriormente gerados, mesmo que não tenha sido gerado pelo processo `Criar Nós da Rede` (embora seja fortemente recomendado a criação e gestão de nós de forma automática por este processo).
+
+Durante sua execução, o processo verifica a conformidade e correção, executando, sempre que possível, correções nas linhas componentes da rede hidrológica sendo validada. Considerando-se estas alterações, a rede pode assumir um comportamento bastante maleável e, assim, o processo foi concebido de maneira recursiva, de modo a tentar incorporar as alterações na rede proporcionadas por estas correções à medida que ocorrem e, por fim, mantendo o estado da rede o mais atualizado possível.
+
+Paramâmetros do processo:
+
+- `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
+- `Node Layer`: camada que contém os nós da rede a ser validada;
+- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
+- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
+- `Max. Directioning Cycles`: o número máximo de ciclos de direcionamento a serem executados;
+- `Reference and Water Body Layers`: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede; e
+- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
+
+O processo utiliza a sequência de nós componentes das linhas como forma de definir o sentido de fluxo da rede hidrológica.
 
 ### Verificando as flags levantadas pelos processos
 
