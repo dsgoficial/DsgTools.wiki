@@ -32,11 +32,10 @@ dict_capt = {
     5 : "Ferramentas-de-Camadas.md",
     6 : "BDGEx.md",
     7 : "Ferramentas-de-Produção.md",
-    8 : "Ferramentas-Militares-do-DSG-Tools.md",
-    9 : "Ferramentas-para-Imagens.md",
-    10 : "Ferramentas-de-Inventário.md",
-    11 : "Instalador-de-Modelos-e-Scripts.md",
-    12 : "Converter-Banco-de-Dados.md"    
+    8 : "Ferramentas-para-Imagens.md",
+    9 : "Ferramentas-de-Inventário.md",
+    10 : "Instalador-de-Modelos-e-Scripts.md",
+    11 : "Converter-Banco-de-Dados.md"    
 }
 ## converter links
 dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + '/../' # diretório base local
@@ -50,9 +49,9 @@ dirImg = dirBaseLocal + r'imagens/'
 latex_name = os.path.abspath(md_dir_out).split('.md')[0] + '.tex'
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 #gifDict = dict() # dicionário de .GIF no texto
-GIT_CHANGE_LOG_TITLE = '## Alterações da versão 3.1' # se preenchido, removerá o changelog da Intro do PDF
+GIT_CHANGE_LOG_TITLE = '## Alterações PREVISTAS para a versão 3.2' # se preenchido, removerá o changelog da Intro do PDF
 VERSAO_DSG_TOOLS = '3.2'
-DATA_EDICAO_MANUAL = '13 de junho de 2018'
+DATA_EDICAO_MANUAL = '30 de julho de 2018'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
 VERSAO_QGIS_SUPORTE = '2.18'
 EQUIPE_EDICAO_MANUAL = '1º Ten Borba e 1º Ten Esperidião' # '\\' = nova linha - não esquecer de escape
@@ -207,7 +206,7 @@ with open(latex_name, "w") as latex_file:
         r'\includegraphics[width=0.15\textwidth, keepaspectratio]{'+ dirImg +r'dsg.png}').replace(\
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImg +r'brasao.png}', \
         r'\includegraphics[width=0.17\textwidth, keepaspectratio]{'+ dirImg +r'brasao.png}').replace(\
-        r'\begin{figure}[htbp]', r'\begin{figure}[H]').replace('DIRETORIO_PNG_LICENSE', dirImg + 'licenca_small.png'))
+        r'\begin{figure}', r'\begin{figure}[H]').replace('DIRETORIO_PNG_LICENSE', dirImg + 'licenca_small.png'))
 
 if " " in latex_name:
     latex_name = latex_name.replace(" ", "\ ")

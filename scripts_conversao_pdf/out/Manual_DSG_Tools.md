@@ -15,94 +15,11 @@ _Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
 
 [Versão em PDF do manual (v3.0.8)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.0.8.pdf)
 
-[Versão em PDF do manual (v3.1.0) - em desenvolvimento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.1.0.pdf)
+[Versão em PDF do manual (v3.1.0)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.1.pdf)
 
-[Versão em PDF do manual (v3.1.0_dev)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
+[Versão em PDF do manual (v3.2_dev)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
 
 [API do DsgTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
-
-## Alterações PREVISTAS para a versão 3.2
-
-Visando a constante evolução e otimização das linhas de produção cartográfica, o DSGTools terá novas funcionalidades, melhorias de uso e performance de ferramentas além de correção de _bugs_.
-
-As seguintes ferramentas estão planejadas para disponibilização a partir da versão 3.2 do DSGTools. Algumas delas já estão disponíveis por meio do _branch_ de desenvolvimento: 3.2_dev.
-
-### Novas funcionalidades
-
-1. **Raster Info Tool**
-
-Ferramentas que interage com layers Raster carregadas em canvas.
-
-1.1 **DSGTools: Band tool**
-
-Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster escolhido. Para ativá-la, basta acessá-la na barra de ferramentas por meio da `Raster Info Tool`, clicando no ícone ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/band_tooltip_button.png).
-
-![Band tool](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/band_tool.gif)
-
-1.2 **DSGTools: Dynamic histogram view**
-
-Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels presentes no presente quadro de visualização. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/dynamic_histogram_view_button.png).
-
-![Dynamic histogram view](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/dynamic_histogram_view.gif)
-
-1.3 **DSGTools: Set Point Value From Raster**
-
-Ferramenta que atributa um campo de feição de primitiva do tipo ponto com o valor do pixel correspondente à sua posição de um raster. A ferramenta pode ser utilizada tanto para adquirir um ponto - por meio de um clique em tela -, ou (re)atributa um conjunto de pontos que for selecionados dentro de uma _bounding box_ criada ao arrastar o mouse e segurando o clique esquerdo do mouse ao se segura a tecla _SHIFT_. A ferramenta é acionada por meio do botão  ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/set_point_value_from_raster_button.png).
-
-![Dynamic histogram view](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/set_point_value_from_raster.gif)
-
-2. **DSGTools: Flip Line Tool**
-
-Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio do botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/flip_line_tool_button.png).
-
-![Flip Line Tool](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/flip_line_tool.gif)
-
-3. **DSGTools: Free Hand Acquisistion**
-
-A fim de facilitar a aquisição de novas feições, esta nova ferramenta, desenvolvida pelo contribuidor Jossan Costa ([@jossanCosta](https://github.com/jossanCosta)), adquire feições a partir do movimento do mouse, sem a necessidade de cliques. Para utilizá-la, basta, após iniciar o modo de edição da camada a ter a feição adquirida, clicar em ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/free_hand_acquisition_button.png).
-
-![Free Hand Acquisition](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/free_hand_acquisition.gif)
-
-4. **DSGTools: Validation Toolbox**
-
-Um novo processo foi adicionado à Caixa de Validação do DSGTools: `Hidrography Network Directioning`. O processo direciona uma rede de hidrografia, apontando erros de inconsistência de fluxo.
-
-Parâmetros do método:
-
-- `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
-- `Classify Nodes On Database`: indica se, caso já exista uma tabela de nós no banco, deverá ser feita a reclassificação dos nós em banco;
-- `Select Reference Layer`: camada de referência do banco (normalmente é a moldura);
-- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
-- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
-- `Only Selected`: orientar somente as feições da rede selecionadas; e
-- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
-
-Sobre o uso:
-O ideal é que a classificação de nós (opção `Classify Nodes On Database`) da rede só seja executada duas vezes: na primeira e na última, após não haver mais erros apontados pelo processo. Isto porque um dos passos da validação é justamente o de coerência de fluxo com tipo de nó em banco (pode ser que o operador, inadvertidamente, altere uma linha conectada a um ponto de moldura, por exemplo). Lembrando que, a princípio, o método é recursivo e deve ser repetido após cada conserto dos trechos indicados como _flags_.
-
-![Direcionamento de rede hidrográfica](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gif/changelog_preview/network_directioning.gif)
-
-### Melhorias
-
-1. **DSGTools: Ferramenta de Seleção Genérica**
-
-+ **Rubberband destancando feições**: as feições que serão afetadas pela ação embaixo do cursor do mouse no menu de contexto são iluminadas por uma rubberband;
-+ **Novo agrupamento do menu de contexto**: o menu de contexto se adapata às feições presentes na região de seleção aplicada, de acordo com o estado de seleção das feições e da quantidade de classes distintas;
-+ **Seleção de classes de mesma primitiva**: quando há a contínua seleção de feições, as demais feições que poderão ser selecionadas dependem da primitiva mais forte (ponto > linha > polígono) do conjunto de feições já selecionadas (e.g. se houver uma classe do tipo "ponto", apenas pontos poderão ser selecionados complementarmente); e
-+ **Otimização de performance**: ferramenta teve seu algoritmo de seleção otimizado, de forma a melhorar o tempo de execução.
-
-![Ferramenta de seleção genérica](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gif/changelog_preview/network_directioning.gif)
-
-2. **Validation Toolbox**
-
-+ **Identificar Pontas Livres**: processo possui o parâmetro "Raio de busca" marcado como opcional;
-+ **Filtro de flags dos processos de validação**: o filtro permite filtragem por processo **e** classe;
-+ **Checar Regras Espaciais**: processo permite o não preenchimento da cardinalidade da regra (há casos em que a ocorrência da regra independe da cardinalidade); e
-+ **Log de processos de validação**: o log exposto no QGIS foi alterado e faz parte do log apresentado no histórico e o histórico pode ser filtrado por usuário (que executou o processo).
-
-3. **Options**
-
-Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Genérica` e `DSGTools: Free Hand Acquisistion` definidos acessando `Ferramentas DSG` > `Options`.
 
 
 
@@ -608,7 +525,7 @@ Este processo funciona com o uso da função ST_SnapToGrid do PostGIS, que cola 
 
 Sem o uso desse processo, mesmo que duas geometrias teoricamente se toquem (por terem sido adquiridas com o snap do QGIS ligado), não é possível obter o resultado esperado de uma relação de "toca" por exemplo.
 
-Resumindo, esse processo deve ser rodado para, por exemplo, transformar uma coordenada com 17 casas decimais para uma coordenada com apenas 3 casa decimais.
+Resumindo, esse processo deve ser rodado para, por exemplo, truncar uma coordenada com 17 casas decimais para uma coordenada com apenas 3 casa decimais.
 
 Os parâmetros desse processo são os presentes na figura abaixo.
 
@@ -618,15 +535,31 @@ Os parâmetros desse processo são os presentes na figura abaixo.
 
 < TEXTO AUSENTE >
 
-6. __Desagregar Geometrias__
+6. __Criar Nós da Rede__
+
+Este processo identifica e cria todos os nós da rede, classificando-os dentre 12 classes, conforme a imagem a seguir.
+
+![parâmetros do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/node_classes.png)
+
+Para a execução do processo, é necessário o fornecimento dos seguintes parâmetros:
+
++ ```Only Selected```: criar nós somente as feições da rede selecionadas;
++ ```Network Layer```: camada da rede [de hidrografia] a ser direcionada;
++ ```Search Radius```: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de + comparação (moldura e camadas de corpo d'água);
++ ```Sink Layer```: camada que contém os sumidouros e vertedouros da rede; e
++ ```Reference and Water Body Layers```: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede.
+
+Caso a opção ```Only Selected```, as linhas da rede selecionadas serão interpretadas como se fossem a rede em sua completude e, assim, pontas soltas serão entendidas como início ou fim de trecho (próprios ou impróprios) a fim de classificar os nós, desconsiderando-se todas as demais da camada de rede que não estiverem selecionadas.
+
+7. __Desagregar Geometrias__
 
 Esse processo separa multigeometrias facilitando o processamento das mesmas pelo banco de dados. Ou seja, caso se tenha um arquipélago com um único ID no banco de dados, eles serão separados criando um ID para cada ilha componente do arquipélago.
 
-7. __Dissolver Polígonos com Atributos Comuns__
+8. __Dissolver Polígonos com Atributos Comuns__
 
 < TEXTO AUSENTE >
 
-8. __Fechar Polígonos de Cobertura Terrestre__
+9. __Fechar Polígonos de Cobertura Terrestre__
 
 Para este processo funcionar é necessário que exista uma configuração de cobertura terrestra para o banco de dados selecionado. O processo de configuração de cobertura terrestre pode ser visto em no tópico `Cobertura Terrestre`.
 
@@ -636,31 +569,13 @@ A figura a seguir mostra um exemplo de uso da ferramenta.
 
 ![comparativo antes e depois do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao14.png)
 
-9. __Forçar Validade de Geometrias__
+10. __Forçar Validade de Geometrias__
 
 Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda em todas as feições levantadas pelo processo "Identificar geometrias inválidas". A seguir, mostram-se o antes e depois do processo para dois casos de autointerseção.
 
 ![exemplo 1 de erro de autoinserção e resultado do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao15.png)
 
 ![exemplo 2 de erro de autoinserção e resultado do processo.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao16.png)
-
-10. __Hydrography Network Directioning__
-
-Processo que direciona a rede hidrográfica.
-
-Parâmetros do método:
-
-- `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
-- `Classify Nodes On Database`: indica se, caso já exista uma tabela de nós no banco, deverá ser feita a reclassificação dos nós em banco;
-- `Select Reference Layer`: camada de referência do banco (normalmente é a moldura);
-- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
-- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
-- `Only Selected`: orientar somente as feições da rede selecionadas; e
-- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
-
-Para o correto direcionamento, é necessário que o usuário cheque o sentido de todas linhas da rede hidrográfica com a moldura de hidrografia com a moldura, uma vez que estes serão tomados como condição de contorno. Caso a opção `Classify Nodes On Database` seja marcada, o processo tentará executar a auto-correção de *flags*.
-
-Neste processo são criados os nós da rede de hidrografia.
 
 11. __Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre__
 
@@ -692,7 +607,7 @@ Abaixo, temos um exemplo de aplicação do processo.
 ![_zoom_ em uma das _flags_ levantadas.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao60.png)
 
 
-14. __Identificar Sobreposições em Camadas__
+14. __Identificar Sobreposições na Camada__
 
 < TEXTO AUSENTE >
 
@@ -716,7 +631,7 @@ Este processo funciona de maneira simples: identifica, de acordo com um comprime
 
 19. __Identificar Vértices Próximos a Arestas__
 
-Este processo necessita da entrada de uma tolerância pelo operador para identificar os vértices que são considerados errôneos por estarem muito próximo a arestas. A entrada da tolerância é feita por meio da janela da próxima figura que é mostrada ao operador no momento da execução do processo.
+Este processo necessita da entrada de uma tolerância indicada pelo operador para identificar os vértices que são considerados muito próximo a arestas. A entrada da tolerância é feita por meio da janela da próxima figura que é mostrada ao operador no momento da execução do processo.
 
 ![parâmetros do processo `Identificar vértices próximos a arestas`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png)
 
@@ -836,6 +751,26 @@ A edição de regras é feita conforme a figura seguinte.
 Ao fim da seleção dos valores de `Camada #1`, `Necessidade`, `Predicado espacial`, `Camada #2` e `Cardinalidade` deve-se clicar em `Inserir Regra` para adicioná-la a lista de regras já existentes. Da mesma forma, é possível remover regras clicando-se em uma já existente e posteriormente clicando em `Remover Regra`. Ao término do processo deve-se clicar em `Ok` para salvar a configuração de regras.
 
 Resta ao operador executar o processo para que sejam levantadas _flags_ para cada erro apontado pela verificação das regras estabelecidas.
+
+32. __Verificar Direcionamento de Rede__
+
+Processo projetado para a validação topológica da rede, baseada no relacionamento entre os componentes da rede hidrológica. Para a sua execução, os nós da rede devem ter sido anteriormente gerados, mesmo que não tenha sido gerado pelo processo `Criar Nós da Rede` (embora seja fortemente recomendado a criação e gestão de nós de forma automática por este processo).
+
+Durante sua execução, o processo verifica a conformidade e correção, executando, sempre que possível, correções nas linhas componentes da rede hidrológica sendo validada. Considerando-se estas alterações, a rede pode assumir um comportamento bastante maleável e, assim, o processo foi concebido de maneira recursiva, de modo a tentar incorporar as alterações na rede proporcionadas por estas correções à medida que ocorrem e, por fim, mantendo o estado da rede o mais atualizado possível.
+
+Paramâmetros do processo:
+
+- `Select All Valid Lines`: indica se ao final do processo as linhas que foram consideradas válidas serão selecionadas;
+- `Node Layer`: camada que contém os nós da rede a ser validada;
+- `Search Radius`: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de comparação (moldura e camadas de corpo d'água);
+- `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
+- `Max. Directioning Cycles`: o número máximo de ciclos de direcionamento a serem executados;
+- `Reference and Water Body Layers`: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede; e
+- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
+
+O processo utiliza a sequência de nós componentes das linhas como forma de definir o sentido de fluxo da rede hidrológica.
+
+![exemplo de rede sendo direcionada](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/direcionamento_rios.png)
 
 ### Verificando as flags levantadas pelos processos
 
@@ -996,7 +931,7 @@ Comportamento da ferramenta:
 - ```Control``` + botão direito do mouse: limpa seleção e torna ativa a camada da feição selecionada; e
 - ```Shift``` + clicar, arrastar e soltar o botão direito do mouse: desenha um retângulo, cujas feições interiores a este serão selecionadas.
 
-    O comportamento de seleção e abertura de formulários segue a prioridade Ponto > Linha > Polígono, salvo o caso em que já existe a seleção de uma feição de menor prioridade. Quando há a sobreposição de feições, um Menu é aberto especificando a feição em que atuará o respectivo comando e iluminando a feição quando sua linha está selecionada
+O comportamento de seleção e abertura de formulários segue a prioridade Ponto > Linha > Polígono, salvo o caso em que já existe a seleção de uma feição de menor prioridade. Quando há a sobreposição de feições, um Menu é aberto especificando a feição em que atuará o respectivo comando e iluminando a feição quando sua linha está sobreposta pelo cursor do mouse.
 
 ![menu de contexto aberto para a seleção de feições.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection1.png)
 
@@ -1004,7 +939,9 @@ Comportamento da ferramenta:
 
 Ferramenta criada para a inversão do sentido de linhas. A ferramenta pode ser utilizada por meio do botão ![](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line_tool_button.png).
 
-![comparativo antes (esquerda) e depois (direita) da inversão.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png)
+![linha antes da inversão.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png)
+
+![linha após a inversão.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line2.png)
 
 ## DSGTools: Ferramenta de aquisição com ângulos retos
 
@@ -1030,7 +967,7 @@ Ferramenta que permite a aquisição de feições acompanhando o movimento do mo
 
 IMPORTANTE: para a utilização da ferramenta é necessário que a camada ativa seja do tipo polígono ou linha e que esteja em modo de edição.
 
-![aquisição de feição com a ferramenta `## DSGTools: Free Hand Acquisition`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
+![aquisição de feição com a ferramenta `DSGTools: Free Hand Acquisition`.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
 
 ## DSGTools: Ferramenta de inspeção de feições
 
@@ -1102,11 +1039,6 @@ Para utilizar a ferramenta `DSGTools: Set Value From Raster` deve-se:
 ![escolha do campo "cota" a ser preenchido.](/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster1.png)
 
 A ferramenta pode ser utilizada tanto para adquirir um ponto (por meio de um clique em tela), ou (re)atributa um conjunto de pontos que for selecionados dentro de uma *bounding box* criada ao arrastar o mouse e segurando o clique esquerdo do mouse ao se segurar a tecla `Shift`.
-
-\pagebreak[1]
-
-# Ferramentas Militares do DSG Tools
-São ferramentas específicas para o Exército Brasileiro que podem ser instaladas por meio de arquivos próprios. São de uso não ostensivo.
 
 \pagebreak[1]
 

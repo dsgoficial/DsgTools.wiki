@@ -515,7 +515,7 @@ Ferramenta que permite a aquisição de feições acompanhando o movimento do mo
 
 IMPORTANTE: para a utilização da ferramenta é necessário que a camada ativa seja do tipo polígono ou linha e que esteja em modo de edição.
 
-![aquisição de feição com a ferramenta `## DSGTools: Free Hand Acquisition`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
+![aquisição de feição com a ferramenta `DSGTools: Free Hand Acquisition`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
 
 ## DSGTools: Ferramenta de inspeção de feições
 

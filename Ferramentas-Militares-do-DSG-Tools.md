@@ -1,1 +1,0 @@
-São ferramentas específicas para o Exército Brasileiro que podem ser instaladas por meio de arquivos próprios. São de uso não ostensivo.

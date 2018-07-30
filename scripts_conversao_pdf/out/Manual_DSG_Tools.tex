@@ -85,7 +85,7 @@
 	
 	\vfill\vfill\vfill % Position the date 3/4 down the remaining page
 	
-	{\large 13 de junho de 2018, Brasília-DF} % Date, change the \today to a set date if you want to be precise
+	{\large 30 de julho de 2018, Brasília-DF} % Date, change the \today to a set date if you want to be precise
 	
 	%------------------------------------------------
 	%	Logo
@@ -128,254 +128,14 @@ vídeos.}
 \href{https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.0.8.pdf}{Versão
 em PDF do manual (v3.0.8)}
 
-\href{https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.1.0.pdf}{Versão
-em PDF do manual (v3.1.0) - em desenvolvimento}
+\href{https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.1.pdf}{Versão
+em PDF do manual (v3.1.0)}
 
 \href{https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf}{Versão
-em PDF do manual (v3.1.0\_dev)}
+em PDF do manual (v3.2\_dev)}
 
 \href{https://dsgoficial.github.io/DSGTools-api/doc/index.html}{API do
 DsgTools (para desenvolvedores)}
-
-\subsection{Alterações PREVISTAS para a versão
-3.2}\label{alterauxe7uxf5es-previstas-para-a-versuxe3o-3.2}
-
-Visando a constante evolução e otimização das linhas de produção
-cartográfica, o DSGTools terá novas funcionalidades, melhorias de uso e
-performance de ferramentas além de correção de \emph{bugs}.
-
-As seguintes ferramentas estão planejadas para disponibilização a partir
-da versão 3.2 do DSGTools. Algumas delas já estão disponíveis por meio
-do \emph{branch} de desenvolvimento: 3.2\_dev.
-
-\subsubsection{Novas funcionalidades}\label{novas-funcionalidades}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\tightlist
-\item
-  \textbf{Raster Info Tool}
-\end{enumerate}
-
-Ferramentas que interage com layers Raster carregadas em canvas.
-
-1.1 \textbf{DSGTools: Band tool}
-
-Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do
-raster escolhido. Para ativá-la, basta acessá-la na barra de ferramentas
-por meio da \texttt{Raster\ Info\ Tool}, clicando no ícone
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/band_tooltip_button.png}.
-
-\begin{figure}
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/band_tool.gif}
-\caption{Band tool}
-\end{figure}
-
-1.2 \textbf{DSGTools: Dynamic histogram view}
-
-Ferramenta que, quando ativada, ajusta o histograma de acordo com os
-pixels presentes no presente quadro de visualização. Para ativá-la,
-basta acessá-la na barra de tarefas por meio da
-\texttt{Raster\ Info\ Tool}, clicando no ícone
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/dynamic_histogram_view_button.png}.
-
-\begin{figure}
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/dynamic_histogram_view.gif}
-\caption{Dynamic histogram view}
-\end{figure}
-
-1.3 \textbf{DSGTools: Set Point Value From Raster}
-
-Ferramenta que atributa um campo de feição de primitiva do tipo ponto
-com o valor do pixel correspondente à sua posição de um raster. A
-ferramenta pode ser utilizada tanto para adquirir um ponto - por meio de
-um clique em tela -, ou (re)atributa um conjunto de pontos que for
-selecionados dentro de uma \emph{bounding box} criada ao arrastar o
-mouse e segurando o clique esquerdo do mouse ao se segura a tecla
-\emph{SHIFT}. A ferramenta é acionada por meio do botão
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/set_point_value_from_raster_button.png}.
-
-\begin{figure}
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/set_point_value_from_raster.gif}
-\caption{Dynamic histogram view}
-\end{figure}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{1}
-\tightlist
-\item
-  \textbf{DSGTools: Flip Line Tool}
-\end{enumerate}
-
-Ferramenta utilizada para a inversão do sentido de aquisição linhas.
-Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio
-do botão
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/flip_line_tool_button.png}.
-
-\begin{figure}
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/flip_line_tool.gif}
-\caption{Flip Line Tool}
-\end{figure}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{2}
-\tightlist
-\item
-  \textbf{DSGTools: Free Hand Acquisistion}
-\end{enumerate}
-
-A fim de facilitar a aquisição de novas feições, esta nova ferramenta,
-desenvolvida pelo contribuidor Jossan Costa
-({[}@jossanCosta{]}(https://github.com/jossanCosta)), adquire feições a
-partir do movimento do mouse, sem a necessidade de cliques. Para
-utilizá-la, basta, após iniciar o modo de edição da camada a ter a
-feição adquirida, clicar em
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/changelog_preview/free_hand_acquisition_button.png}.
-
-\begin{figure}
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gifs/changelog_preview/free_hand_acquisition.gif}
-\caption{Free Hand Acquisition}
-\end{figure}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{3}
-\tightlist
-\item
-  \textbf{DSGTools: Validation Toolbox}
-\end{enumerate}
-
-Um novo processo foi adicionado à Caixa de Validação do DSGTools:
-\texttt{Hidrography\ Network\ Directioning}. O processo direciona uma
-rede de hidrografia, apontando erros de inconsistência de fluxo.
-
-Parâmetros do método:
-
-\begin{itemize}
-\tightlist
-\item
-  \texttt{Select\ All\ Valid\ Lines}: indica se ao final do processo as
-  linhas que foram consideradas válidas serão selecionadas;
-\item
-  \texttt{Classify\ Nodes\ On\ Database}: indica se, caso já exista uma
-  tabela de nós no banco, deverá ser feita a reclassificação dos nós em
-  banco;
-\item
-  \texttt{Select\ Reference\ Layer}: camada de referência do banco
-  (normalmente é a moldura);
-\item
-  \texttt{Search\ Radius}: distância considerada para a classificação
-  dos nós quanto ao posicionamento espacial relativo às camadas de
-  comparação (moldura e camadas de corpo d'água);
-\item
-  \texttt{Network\ Layer}: camada da rede {[}de hidrografia{]} a ser
-  direcionada;
-\item
-  \texttt{Only\ Selected}: orientar somente as feições da rede
-  selecionadas; e
-\item
-  \texttt{Sink\ Layer}: camada que contém os \emph{sumidouros} e
-  \emph{vertedouros} da rede.
-\end{itemize}
-
-Sobre o uso: O ideal é que a classificação de nós (opção
-\texttt{Classify\ Nodes\ On\ Database}) da rede só seja executada duas
-vezes: na primeira e na última, após não haver mais erros apontados pelo
-processo. Isto porque um dos passos da validação é justamente o de
-coerência de fluxo com tipo de nó em banco (pode ser que o operador,
-inadvertidamente, altere uma linha conectada a um ponto de moldura, por
-exemplo). Lembrando que, a princípio, o método é recursivo e deve ser
-repetido após cada conserto dos trechos indicados como \emph{flags}.
-
-\begin{figure}
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gif/changelog_preview/network_directioning.gif}
-\caption{Direcionamento de rede hidrográfica}
-\end{figure}
-
-\subsubsection{Melhorias}\label{melhorias}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\tightlist
-\item
-  \textbf{DSGTools: Ferramenta de Seleção Genérica}
-\end{enumerate}
-
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Rubberband destancando feições}: as feições que serão afetadas
-  pela ação embaixo do cursor do mouse no menu de contexto são
-  iluminadas por uma rubberband;
-\item
-  \textbf{Novo agrupamento do menu de contexto}: o menu de contexto se
-  adapata às feições presentes na região de seleção aplicada, de acordo
-  com o estado de seleção das feições e da quantidade de classes
-  distintas;
-\item
-  \textbf{Seleção de classes de mesma primitiva}: quando há a contínua
-  seleção de feições, as demais feições que poderão ser selecionadas
-  dependem da primitiva mais forte (ponto \textgreater{} linha
-  \textgreater{} polígono) do conjunto de feições já selecionadas
-  (e.g.~se houver uma classe do tipo ``ponto'', apenas pontos poderão
-  ser selecionados complementarmente); e
-\item
-  \textbf{Otimização de performance}: ferramenta teve seu algoritmo de
-  seleção otimizado, de forma a melhorar o tempo de execução.
-\end{itemize}
-
-\begin{figure}
-\centering
-\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../gif/changelog_preview/network_directioning.gif}
-\caption{Ferramenta de seleção genérica}
-\end{figure}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{1}
-\tightlist
-\item
-  \textbf{Validation Toolbox}
-\end{enumerate}
-
-\begin{itemize}
-\tightlist
-\item
-  \textbf{Identificar Pontas Livres}: processo possui o parâmetro ``Raio
-  de busca'' marcado como opcional;
-\item
-  \textbf{Filtro de flags dos processos de validação}: o filtro permite
-  filtragem por processo \textbf{e} classe;
-\item
-  \textbf{Checar Regras Espaciais}: processo permite o não preenchimento
-  da cardinalidade da regra (há casos em que a ocorrência da regra
-  independe da cardinalidade); e
-\item
-  \textbf{Log de processos de validação}: o log exposto no QGIS foi
-  alterado e faz parte do log apresentado no histórico e o histórico
-  pode ser filtrado por usuário (que executou o processo).
-\end{itemize}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{2}
-\tightlist
-\item
-  \textbf{Options}
-\end{enumerate}
-
-Agora alguns parâmetros das ferramentas
-\texttt{DSGTools:\ Ferramenta\ de\ Seleção\ Genérica} e
-\texttt{DSGTools:\ Free\ Hand\ Acquisistion} definidos acessando
-\texttt{Ferramentas\ DSG} \textgreater{} \texttt{Options}.
 
 \pagebreak[1]
 
@@ -425,7 +185,7 @@ linhas de comando abaixo:
 Abaixo, tem-se informações acerca das ferramentas de servidores
 disponibilizadas pelo DsgTools.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/1-catalogo_de_servidores.png}
 \caption{ferramentas de catálogo de servidores.}
@@ -451,7 +211,7 @@ possivel se adicionar ( \texttt{Adicionar} ), remover ( \texttt{Remover}
 ), editar ( \texttt{Editar} ) e testar ( \texttt{Testar} ) uma nova
 conexão.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png}
 \caption{janela de configuração de bancos de dados.}
@@ -463,7 +223,7 @@ servidor (a critério do usuário), o endereço do servidor (endereço IP ou
 localhost em caso de servido local), a porta de acesso, além de usuário
 e senha de acesso.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/3-catalogo_de_servidores.png}
 \caption{adicionando uma conexão com servidor.}
@@ -473,7 +233,7 @@ Quando configurado, o servidor aparecerá na lista de servidores conforme
 a imagem a seguir. Após a configuração, é possível testar a conexão
 clicando-se em \texttt{Testar} .
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/4-catalogo_de_servidores.png}
 \caption{conexão com servidor criado.}
@@ -489,7 +249,7 @@ gerir bancos de dados criados \emph{ou não} pelo DsgTools, clicando em
 \texttt{Gerenciar\ bancos\ de\ dados\ de\ um\ servidor} . A figura 5
 mostra o estado inicial da ferramenta.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png}
 \caption{ferramenta de gestão de bancos de dados.}
@@ -506,7 +266,7 @@ permite acesso a qualquer banco PostGIS, tornando o DsgTools uma
 ferramenta genérica no que diz respeito a bancos PostGIS. A figura
 mostra o caso da seleção de bancos EDGV 2.1.3.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/6-catalogo_de_servidores.png}
 \caption{seleção de bancos EDGV 2.1.3.}
@@ -526,7 +286,7 @@ Dados}\label{administrauxe7uxe3o-do-banco-de-dados}
 Ao se iniciar a administração de um banco de dados, a janela deve se
 assemelhar à da Fig. 7.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/7-catalogo_de_servidores.png}
 \caption{administração de banco de dados.}
@@ -553,7 +313,7 @@ Nela é possível:
 
 A figura 8 mostra o que se obtém ao se clicar nesta aba.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/8-catalogo_de_servidores.png}
 \caption{gerenciamento de estilos.}
@@ -569,7 +329,7 @@ O sistema de gerenciamento de permissões do DsgTools evoluiu na versão
 implementadas. A figura 9 mostra a situação inicial da aba de
 permissões.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/9-catalogo_de_servidores.png}
 \caption{gerenciamento de permissões.}
@@ -583,7 +343,7 @@ No botão \texttt{Gerenciar\ usuários} é possível criar, remover e mudar
 senha de usuários no PostgreSQL. Ao se clicar no botão se obtém o
 diálogo mostrado na figura 10.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/10-catalogo_de_servidores.png}
 \caption{gerenciando usuários.}
@@ -591,7 +351,7 @@ diálogo mostrado na figura 10.
 
 Ao se clicar em \texttt{Criar\ Usuário} se obtém o seguinte:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/11-catalogo_de_servidores.png}
 \caption{criação de usuários.}
@@ -601,7 +361,7 @@ A criação de usuários é direta e simples, basta entrar com os dados
 solicitados e clicar em \texttt{Criar\ Usuário}. Ao se clicar em
 \texttt{Alterar\ Senha} se obtém o seguinte:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/12-catalogo_de_servidores.png}
 \caption{alterarando senha de usuários.}
@@ -617,7 +377,7 @@ clicar em \texttt{Remover\ Usuário}.
 
 Ao se clicar em Gerenciar Perfis se obtém o seguinte:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/13-catalogo_de_servidores.png}
 \caption{editando permissões.}
@@ -631,7 +391,7 @@ permissões. Preencha o campo \texttt{Nome\ da\ Propriedade} com o nome
 desejado para o modelo de permissões. No exemplo abaixo é mostrado a
 criação de um modelo de permissões para hidrografia.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/14-catalogo_de_servidores.png}
 \caption{modelo de permissão para hidrografia.}
@@ -643,7 +403,7 @@ escrita. No caso em questão se deseja que seja possível ler tudo e
 somente escrever na categoria hidrografia. A figura 14 mostra o
 resultado esperado.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/15-catalogo_de_servidores.png}
 \caption{permissões de leitura total e escrita em hidrografia.}
@@ -654,7 +414,7 @@ Após terminar de editar o modelo basta clicar em
 permissão está disponível para ser aplicada aos usuários do banco, isso
 pode ser visto na figura 16.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/16-catalogo_de_servidores.png}
 \caption{modelo de permissão disponível.}
@@ -665,7 +425,7 @@ usuário, para tanto deve se clicar com o botão direito do mouse no
 modelo criado para ter acesso à opção
 \texttt{Gerenciar\ Permissões\ de\ Usuários} .
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/17-catalogo_de_servidores.png}
 \caption{gerenciando permissões de usuário.}
@@ -673,7 +433,7 @@ modelo criado para ter acesso à opção
 
 Ao se clicar no menu mostrado se obtém o seguinte:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/18-catalogo_de_servidores.png}
 \caption{gerenciando permissões de usuário.}
@@ -685,7 +445,7 @@ permissão selecionado e clicar em \texttt{Aplicar\ Mudanças} para
 concluir, como se pode ver na figura abaixo. Neste diálogo é possível
 atribuir e desatribuir usuários de maneira unificada.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/19-catalogo_de_servidores.png}
 \caption{atribuindo permissões.}
@@ -695,7 +455,7 @@ Agora é possível ver na figura 19 que o usuário \emph{usuario\_1} possui
 a permissão para ler todo o banco real1, porém só possui permissão para
 escrever nas classes da categoria de hidrografia.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/20-catalogo_de_servidores.png}
 \caption{permissão atribuida.}
@@ -706,7 +466,7 @@ maneira unificada, porém caso se deseje revogar permissões de um usuário
 específico é possível clicar com o botão direito nele e clicar
 \texttt{Revogar\ usuário} como se pode ver na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/21-catalogo_de_servidores.png}
 \caption{revogando usuário específico.}
@@ -718,7 +478,7 @@ Esta aba também permite que modelos de permissões sejam importados e
 exportados, essas opções são acessadas pelos botões presentes ao lado
 como se pode ver na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/22-catalogo_de_servidores.png}
 \caption{botões de importação/exportação.}
@@ -731,7 +491,7 @@ possibilitam a aquisição de feições por meio da abordagem de
 linha/centróide. A situação inicial desta aba pode ser vista na figura
 abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/23-catalogo_de_servidores.png}
 \caption{ajustes de cobertura terrestre.}
@@ -745,7 +505,7 @@ que o nome do ajuste em questão tenha sido definido como
 \emph{linha\_centroide}, se obtém o seguinte (após a seleção do banco e
 definição de nome de propriedade):
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/24-catalogo_de_servidores.png}
 \caption{criando ajuste de cobertura terrestre.}
@@ -754,7 +514,7 @@ definição de nome de propriedade):
 Vamos supor que se deseja iniciar um ajuste do zero, para tanto se deve
 clicar em \texttt{Cancelar}, isso mostrará a seguinte janela:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/25-catalogo_de_servidores.png}
 \caption{criando o ajuste.}
@@ -766,7 +526,7 @@ basta escrever moldura, selecionar a classe
 \emph{public.aux\_moldura\_a} e clicar em \texttt{Avançar} para ter
 acesso ao seguinte:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/26-catalogo_de_servidores.png}
 \caption{classes do tipo área que compõem a cobertura terrestre.}
@@ -776,7 +536,7 @@ As classes que formam a cobertura terrestre devem ser selecionadas nesta
 janela com o uso dos botões presentes no meio da janela como já visto
 anteriormente.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/27-catalogo_de_servidores.png}
 \caption{seleção de classes.}
@@ -785,7 +545,7 @@ anteriormente.
 Clicando em \texttt{Avançar} passamos para o próximo passo como se pode
 ver abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/28-catalogo_de_servidores.png}
 \caption{seleção de linhas de cobertura terrestre.}
@@ -794,7 +554,7 @@ ver abaixo.
 Da mesma forma, selecione as linhas que fecham a cobertura terrestre e
 clique em \texttt{Avançar} para ter acesso ao mostrado abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/29-catalogo_de_servidores.png}
 \caption{terminando o ajuste de cobertura terrestre.}
@@ -825,7 +585,7 @@ banco com por meio do menu que aparece ao se clicar com o botão direito
 no banco desejado, basta clicar em Uninstall all settings from selected
 database e confirmar a escolha. Isto pode ser visto na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/30-catalogo_de_servidores.png}
 \caption{opções de cobertura terrestre para o banco selecionado.}
@@ -841,7 +601,7 @@ Para se acessar o menu dos ajustes de cobertura terrestre é necessário
 clicar com o botão direito no ajuste instalado. O menu pode ser visto na
 figura a seguir.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/31-catalogo_de_servidores.png}
 \caption{menu de contexto dos ajustes de cobertura instalados.}
@@ -885,7 +645,7 @@ primeiramente clicar em \texttt{Criar\ Ajuste} e selecionar um banco
 para ser usado como base. Com o banco base selecionado, surge uma caixa
 de diálogo conforme a Fig. 32.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/32-catalogo_de_servidores.png}
 \caption{ajustes de reclassificação.}
@@ -933,7 +693,7 @@ do botão BR. Após definir os valores dos atributos, basta ao usuário
 clicar no botão \texttt{Adicionar/Atualizar} logo abaixo dos atributos
 para chegar ao resultado da figura 33.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/33-catalogo_de_servidores.png}
 \caption{ajustes para rodovia federal.}
@@ -946,7 +706,7 @@ Finalizando a criação da configuração de reclassificação basta ao
 usuário clicar em OK. Agora o ajuste de reclassificação está disponível
 e pode ser visto clicando-se no botão em destaque na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/34-catalogo_de_servidores.png}
 \caption{acessando o ajuste de reclassificação.}
@@ -974,7 +734,7 @@ desejado, basta clicar em
 \texttt{Uninstall\ all\ settings\ from\ selected\ database} e confirmar
 a escolha. Isto pode ser visto na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/35-catalogo_de_servidores.png}
 \caption{opções de reclassificação de feições para o banco selecionado.}
@@ -990,7 +750,7 @@ Para se acessar o menu dos ajustes de reclassificação de feições é
 necessário clicar com o botão direito no ajuste instalado. O menu pode
 ser visto na figura a seguir.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/2-catalogo_de_servidores/36-catalogo_de_servidores.png}
 \caption{menu de contexto dos ajustes de cobertura instalados.}
@@ -1031,7 +791,7 @@ necessário um banco de dados. O plugin permite que sejam criados bancos
 de dados seguindo esta norma em PostGIS e em Spatialite, além de
 permitir gerenciamento de usuários dos bancos PostGIS criados.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png}
 \caption{ferramentas de banco de dados.}
@@ -1063,7 +823,7 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
   usada para a criação do banco de dados.
 \end{itemize}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png}
 \caption{criação de um banco PostGIS.}
@@ -1090,7 +850,7 @@ de:
   será usada para a criação do banco de dados.
 \end{itemize}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png}
 \caption{criação de um banco SpatiaLite.}
@@ -1103,7 +863,7 @@ Visando os grandes produtores de geoinformação o DsgTools permite a
 criação de bancos de dados em lote, como se pode ver na figura abaixo,
 facilitando a criação de bancos para grandes projetos.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/4-ferramentas_de_bd.png}
 \caption{criação de um lote de bancos de dados.}
@@ -1122,7 +882,7 @@ sistema de referência espacial, seleção da versão da EDGV e com as
 definições de sufixo e prefixo. A figura abaixo mostra o estado inicial
 do diálogo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/5-ferramentas_de_bd.png}
 \caption{criação de bancos em lote a partir de arquivo .CSV.}
@@ -1136,7 +896,7 @@ de bancos. Vale lembrar que caso os nomes dos bancos sejam MI (como no
 exemplo abaixo) as molduras serão automaticamente criadas para agilizar
 o processo de criação de áreas de trabalho.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/6-ferramentas_de_bd.png}
 \caption{exemplo de parâmetros para a criação de bancos em lote a partir
@@ -1153,7 +913,7 @@ base e prefixo. A incrementação dos bancos será feita inserindo, no nome
 do banco de dados, o número do banco que está sendo criado. A figura
 abaixo mostra o estado inicial da caixa de diálogo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/7-ferramentas_de_bd.png}
 \caption{criação de bancos em lote a partir de padrão autoincrementado.}
@@ -1162,7 +922,7 @@ abaixo mostra o estado inicial da caixa de diálogo.
 A figura abaixo mostra um exemplo de seleção de parâmetros para a
 criação dos bancos de dados.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/3-ferramentas_de_bd/8-ferramentas_de_bd.png}
 \caption{exemplo de parâmetros para a criação de bancos em lote a partir
@@ -1190,7 +950,7 @@ carregue camadas por categoria ou por classe, além de carregar
 estruturas auxiliares, ou seja, ajustes de cobertura terrestre. Esse
 menu pode ser acessado conforme mostrado na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas1.png}
 \caption{ferramentas de camadas.}
@@ -1202,7 +962,7 @@ O \texttt{Carregar\ camadas} permite que camadas de diversos bancos de
 dados sejam carregados simultaneamente. A figura abaixo mostra o diálogo
 de carregamento vazio.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas2.png}
 \caption{janela de carregamento de camadas.}
@@ -1213,7 +973,7 @@ Inicialmente, deve ser feito a seleção dos bancos de dados desejados
 camadas de bancos EDGV 2.1.3 para o servidor ``localhost''. Isso pode
 ser visto na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas3.png}
 \caption{seleção de um servidor.}
@@ -1230,7 +990,7 @@ opção de visualização das camadas disponíveis. Pode-se selecionar
 categorias (carregando-se, assim, todas as classes desta camada) ou
 classes.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas4.png}
 \caption{seleção de camadas de um banco de dados.}
@@ -1250,7 +1010,7 @@ carregar juntamente com as camadas. No caso da figura 48 serão
 carregadas todas as categorias do banco selecionado, mas somente as
 classes que já possuem elementos.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas5.png}
 \caption{camadas carregadas.}
@@ -1264,7 +1024,7 @@ carregados como camadas no QGIS para que o operador possa realizar a
 aquisição de centróides e linhas delimitadoras. Ao ser selecionado, o
 usuário verá a seguinte caixa de diálogo:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas6.png}
 \caption{carregando estrutura auxiliar.}
@@ -1273,7 +1033,7 @@ usuário verá a seguinte caixa de diálogo:
 Basta selecionar o banco desejado e caso haja um ajuste de cobertura
 definido para ele será possível vê-lo como na figura mostrada a seguir.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas7.png}
 \caption{mostrando ajuste de cobertura terrestre.}
@@ -1282,7 +1042,7 @@ definido para ele será possível vê-lo como na figura mostrada a seguir.
 Clicando-se em \texttt{OK}, o DsgTools carregará as estruturas
 auxiliares, conforme a figura 52.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/4-ferramentas_de_camadas/camadas8.png}
 \caption{estruturas auxiliares carregada.}
@@ -1312,7 +1072,7 @@ O plugin permite a visualização de:
   nas escalas 1:25.000 a 1:250.000.
 \end{itemize}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/5-bdgex/bdgex1.png}
 \caption{acesso ao BDGEx pelo DsgTools.}
@@ -1326,7 +1086,7 @@ Um conjunto de ferramentas de produção está sendo adicionado ao
 DsgTools, de forma que possam auxiliar os usuários em suas atividades de
 produção de geoinformação.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao1.png}
 \caption{ferramentas de produção.}
@@ -1350,7 +1110,7 @@ O primeiro passo para usar as ferramentas de validação é selecionar o
 banco de dados EDGV que se deseja validar geometricamente. Isso se faz
 clicando no botão ``Abrir'' como se pode ver na figura seguinte.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao2.png}
 \caption{escolhendo um banco.}
@@ -1377,7 +1137,7 @@ validação possuem a mesma unidade da camada original.
 A figura seguinte mostra os processos disponíveis e o botão para rodar
 os processos em destaque.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao3.png}
 \caption{processos disponíveis.}
@@ -1404,7 +1164,7 @@ referência, desta forma todas as feições da outra classe serão atraídas
 para a referência. A figura abaixo mostra problemas de vazio entre
 camadas.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao4.png}
 \caption{problemas de gap e sobreposição.}
@@ -1413,7 +1173,7 @@ camadas.
 Para resolver este problema o processo será rodado com os parâmetros
 presentes na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao5.png}
 \caption{parâmetros do processo.}
@@ -1421,7 +1181,7 @@ presentes na figura abaixo.
 
 O resultado pode ser visto na próxima figura.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao6.png}
 \caption{problema resolvido.}
@@ -1440,7 +1200,7 @@ porém ele apenas executa o \emph{snap}. Este processo funciona dentro de
 uma camada, não entre camadas. Na figura abaixo podemos ver uma
 geometria com erro de aquisição.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao7.png}
 \caption{geometria com erro.}
@@ -1449,13 +1209,13 @@ geometria com erro de aquisição.
 Após rodar o processo o resultado é o seguinte com os parâmetros da
 figura seguinte temos o resultado apresentado na figura abaixo desta.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao8.png}
 \caption{parâmetros do processo.}
 \end{figure}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao9.png}
 \caption{geometria após o Colar (\emph{Snap}).}
@@ -1477,7 +1237,7 @@ forma como o processo de identificação de linhas pequenas é necessário
 que o operador informe a tolerância para o processo e as classes que
 serão processadas no diálogo mostrado abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao10.png}
 \caption{parâmetros do processo.}
@@ -1486,7 +1246,7 @@ serão processadas no diálogo mostrado abaixo.
 O funcionamento do processo trabalha em situações como a presente na
 imagem seguinte.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao11_.png}
 \caption{funcionamento do processo.}
@@ -1494,7 +1254,7 @@ imagem seguinte.
 
 Gerando o resultado a seguir.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao12_.png}
 \caption{resultado do processo.}
@@ -1519,13 +1279,13 @@ toquem (por terem sido adquiridas com o snap do QGIS ligado), não é
 possível obter o resultado esperado de uma relação de ``toca'' por
 exemplo.
 
-Resumindo, esse processo deve ser rodado para, por exemplo, transformar
-uma coordenada com 17 casas decimais para uma coordenada com apenas 3
-casa decimais.
+Resumindo, esse processo deve ser rodado para, por exemplo, truncar uma
+coordenada com 17 casas decimais para uma coordenada com apenas 3 casa
+decimais.
 
 Os parâmetros desse processo são os presentes na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao13.png}
 \caption{parâmetros do processo.}
@@ -1546,6 +1306,54 @@ Os parâmetros desse processo são os presentes na figura abaixo.
 \setcounter{enumi}{5}
 \tightlist
 \item
+  \textbf{Criar Nós da Rede}
+\end{enumerate}
+
+Este processo identifica e cria todos os nós da rede, classificando-os
+dentre 12 classes, conforme a imagem a seguir.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/node_classes.png}
+\caption{parâmetros do processo.}
+\end{figure}
+
+Para a execução do processo, é necessário o fornecimento dos seguintes
+parâmetros:
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{Only\ Selected}: criar nós somente as feições da rede
+  selecionadas;
+\item
+  \texttt{Network\ Layer}: camada da rede {[}de hidrografia{]} a ser
+  direcionada;
+\item
+  \texttt{Search\ Radius}: distância considerada para a classificação
+  dos nós quanto ao posicionamento espacial relativo às camadas de +
+  comparação (moldura e camadas de corpo d'água);
+\item
+  \texttt{Sink\ Layer}: camada que contém os sumidouros e vertedouros da
+  rede; e
+\item
+  \texttt{Reference\ and\ Water\ Body\ Layers}: camada de referência dos
+  limites representados no conjunto de dados a serem validados
+  (normalmente é a moldura) e todas as camadas que possuem feições
+  representativas de corpos d'água que se relacionam com a rede.
+\end{itemize}
+
+Caso a opção \texttt{Only\ Selected}, as linhas da rede selecionadas
+serão interpretadas como se fossem a rede em sua completude e, assim,
+pontas soltas serão entendidas como início ou fim de trecho (próprios ou
+impróprios) a fim de classificar os nós, desconsiderando-se todas as
+demais da camada de rede que não estiverem selecionadas.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{6}
+\tightlist
+\item
   \textbf{Desagregar Geometrias}
 \end{enumerate}
 
@@ -1556,7 +1364,7 @@ ilha componente do arquipélago.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{6}
+\setcounter{enumi}{7}
 \tightlist
 \item
   \textbf{Dissolver Polígonos com Atributos Comuns}
@@ -1566,7 +1374,7 @@ ilha componente do arquipélago.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{7}
+\setcounter{enumi}{8}
 \tightlist
 \item
   \textbf{Fechar Polígonos de Cobertura Terrestre}
@@ -1589,7 +1397,7 @@ criação de \emph{flags} para posterior intervenção do operador.
 
 A figura a seguir mostra um exemplo de uso da ferramenta.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao14.png}
 \caption{comparativo antes e depois do processo.}
@@ -1597,7 +1405,7 @@ A figura a seguir mostra um exemplo de uso da ferramenta.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{8}
+\setcounter{enumi}{9}
 \tightlist
 \item
   \textbf{Forçar Validade de Geometrias}
@@ -1608,64 +1416,17 @@ PostGIS. Ele roda em todas as feições levantadas pelo processo
 ``Identificar geometrias inválidas''. A seguir, mostram-se o antes e
 depois do processo para dois casos de autointerseção.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao15.png}
 \caption{exemplo 1 de erro de autoinserção e resultado do processo.}
 \end{figure}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao16.png}
 \caption{exemplo 2 de erro de autoinserção e resultado do processo.}
 \end{figure}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
-\setcounter{enumi}{9}
-\tightlist
-\item
-  \textbf{Hydrography Network Directioning}
-\end{enumerate}
-
-Processo que direciona a rede hidrográfica.
-
-Parâmetros do método:
-
-\begin{itemize}
-\tightlist
-\item
-  \texttt{Select\ All\ Valid\ Lines}: indica se ao final do processo as
-  linhas que foram consideradas válidas serão selecionadas;
-\item
-  \texttt{Classify\ Nodes\ On\ Database}: indica se, caso já exista uma
-  tabela de nós no banco, deverá ser feita a reclassificação dos nós em
-  banco;
-\item
-  \texttt{Select\ Reference\ Layer}: camada de referência do banco
-  (normalmente é a moldura);
-\item
-  \texttt{Search\ Radius}: distância considerada para a classificação
-  dos nós quanto ao posicionamento espacial relativo às camadas de
-  comparação (moldura e camadas de corpo d'água);
-\item
-  \texttt{Network\ Layer}: camada da rede {[}de hidrografia{]} a ser
-  direcionada;
-\item
-  \texttt{Only\ Selected}: orientar somente as feições da rede
-  selecionadas; e
-\item
-  \texttt{Sink\ Layer}: camada que contém os \emph{sumidouros} e
-  \emph{vertedouros} da rede.
-\end{itemize}
-
-Para o correto direcionamento, é necessário que o usuário cheque o
-sentido de todas linhas da rede hidrográfica com a moldura de
-hidrografia com a moldura, uma vez que estes serão tomados como condição
-de contorno. Caso a opção \texttt{Classify\ Nodes\ On\ Database} seja
-marcada, o processo tentará executar a auto-correção de \emph{flags}.
-
-Neste processo são criados os nós da rede de hidrografia.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -1731,19 +1492,19 @@ os pontos de início e fim de trecho.
 
 Abaixo, temos um exemplo de aplicação do processo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao61.png}
 \caption{parâmetros utilizado na execução.}
 \end{figure}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao62.png}
 \caption{resultado da execução.}
 \end{figure}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao60.png}
 \caption{\emph{zoom} em uma das \emph{flags} levantadas.}
@@ -1754,7 +1515,7 @@ Abaixo, temos um exemplo de aplicação do processo.
 \setcounter{enumi}{13}
 \tightlist
 \item
-  \textbf{Identificar Sobreposições em Camadas}
+  \textbf{Identificar Sobreposições na Camada}
 \end{enumerate}
 
 \textless{} TEXTO AUSENTE \textgreater{}
@@ -1796,7 +1557,7 @@ O processo funciona gerando \emph{flags} para geometrias não simples. O
 conceito pode ser visto na próxima imagem, onde as feições (b) e (d) são
 não simples e as (a) e (c), são simples.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png}
 \caption{exemplos de geometrias simples e não simples.}
@@ -1822,13 +1583,12 @@ delas.
   \textbf{Identificar Vértices Próximos a Arestas}
 \end{enumerate}
 
-Este processo necessita da entrada de uma tolerância pelo operador para
-identificar os vértices que são considerados errôneos por estarem muito
-próximo a arestas. A entrada da tolerância é feita por meio da janela da
-próxima figura que é mostrada ao operador no momento da execução do
-processo.
+Este processo necessita da entrada de uma tolerância indicada pelo
+operador para identificar os vértices que são considerados muito próximo
+a arestas. A entrada da tolerância é feita por meio da janela da próxima
+figura que é mostrada ao operador no momento da execução do processo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png}
 \caption{parâmetros do processo
@@ -1840,7 +1600,7 @@ figura seguinte. O vértice em destaque com o quadrado amarelo será
 identificado e levantado como \emph{flag} por estar a uma distância
 menor que a tolerância da aresta presente logo abaixo dele.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao19.png}
 \caption{funcionamento do processo.}
@@ -1871,7 +1631,7 @@ Este processo funciona identificando vértices de feições do tipo linha e
 deve ser fornecido pelo operador no momento de execução do processo.
 Abaixo, pode-se ver a entrada do valor de 10° como limite.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png}
 \caption{parâmetros do processo.}
@@ -1879,7 +1639,7 @@ Abaixo, pode-se ver a entrada do valor de 10° como limite.
 
 Considere que a feição analisada será a da próxima figura.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao21.png}
 \caption{feição a ser analisada.}
@@ -1889,7 +1649,7 @@ Quando finalizado, o processo levantará \emph{flags} para posterior
 intervenção do operador, marcando os vértices mostrados na figura
 abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao22.png}
 \caption{\emph{flags} indicadas pelo processo
@@ -1924,13 +1684,13 @@ passos:
 Resumindo, problemas como os presentes na figura a seguir são resolvidos
 automaticamente gerando os resultados presentes na figura posterior.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23.png}
 \caption{feições que apresentam inconsistências.}
 \end{figure}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23_resultados.png}
 \caption{feições da figura anterior após a aplicação do processo
@@ -1953,7 +1713,7 @@ usada para executar a limpeza conforme descrita no processo
 
 A seguir, o estado inicial das camadas selecionadas:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24.png}
 \caption{feições às quais serão aplicadas o processo
@@ -1962,7 +1722,7 @@ A seguir, o estado inicial das camadas selecionadas:
 
 Os efeitos do processo podem ser vistos abaixo:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24_resultados.png}
 \caption{resultado do processo \texttt{Limpeza\ Topológica}.}
@@ -1970,7 +1730,7 @@ Os efeitos do processo podem ser vistos abaixo:
 
 Abaixo pode-se ver os parâmetros usados neste exemplo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao25.png}
 \caption{parâmetros do processo.}
@@ -2050,7 +1810,7 @@ simplificação não gere problemas de sobreposição ou vazios entre as
 camadas selecionadas. Na figura abaixo é possível ver um exemplo de
 camadas antes da execução do algoritmo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao26.png}
 \caption{feições antes da execução do processo
@@ -2060,7 +1820,7 @@ camadas antes da execução do algoritmo.
 Os parâmetros para a execução desse processo são os presentes mostrados
 na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao27.png}
 \caption{parâmetros do processo.}
@@ -2069,7 +1829,7 @@ na figura abaixo.
 No caso da figura mostrada anteriormente, o resultado é o visto a
 seguir.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png}
 \caption{resultado do processo
@@ -2088,7 +1848,7 @@ Com esta ferramenta, é possível unir linhas que possuam um atributo em
 comum e que se toquem. Abaixo, um exemplo de parâmetros e resultados
 obtidos.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png}
 \caption{seleção das feições.}
@@ -2097,7 +1857,7 @@ obtidos.
 Neste exemplo, duas das três partes selecionadas, conforme imagem
 anterior, possuem um atributo em comum, enquanto e terceira parte, não.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png}
 \caption{tabelas de atributos das feições selecionadas.}
@@ -2106,7 +1866,7 @@ anterior, possuem um atributo em comum, enquanto e terceira parte, não.
 Assim, quando rodado, o processo une apenas as que possuíam atributos em
 comum.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png}
 \caption{parâmetro utilizados nesta execução.}
@@ -2127,7 +1887,7 @@ acesso ao editor de regras é feito por meio do botão
 \texttt{Mostrar\ editor\ de\ regras\ espaciais}. Ao se clicar nesse
 botão, a caixa de diálogo presente na figura abaixo será mostrado.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png}
 \caption{criação de regras de validação.}
@@ -2135,7 +1895,7 @@ botão, a caixa de diálogo presente na figura abaixo será mostrado.
 
 A edição de regras é feita conforme a figura seguinte.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao29.png}
 \caption{edição de regras de validação já criadas.}
@@ -2153,6 +1913,68 @@ Resta ao operador executar o processo para que sejam levantadas
 \emph{flags} para cada erro apontado pela verificação das regras
 estabelecidas.
 
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{31}
+\tightlist
+\item
+  \textbf{Verificar Direcionamento de Rede}
+\end{enumerate}
+
+Processo projetado para a validação topológica da rede, baseada no
+relacionamento entre os componentes da rede hidrológica. Para a sua
+execução, os nós da rede devem ter sido anteriormente gerados, mesmo que
+não tenha sido gerado pelo processo \texttt{Criar\ Nós\ da\ Rede}
+(embora seja fortemente recomendado a criação e gestão de nós de forma
+automática por este processo).
+
+Durante sua execução, o processo verifica a conformidade e correção,
+executando, sempre que possível, correções nas linhas componentes da
+rede hidrológica sendo validada. Considerando-se estas alterações, a
+rede pode assumir um comportamento bastante maleável e, assim, o
+processo foi concebido de maneira recursiva, de modo a tentar incorporar
+as alterações na rede proporcionadas por estas correções à medida que
+ocorrem e, por fim, mantendo o estado da rede o mais atualizado
+possível.
+
+Paramâmetros do processo:
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{Select\ All\ Valid\ Lines}: indica se ao final do processo as
+  linhas que foram consideradas válidas serão selecionadas;
+\item
+  \texttt{Node\ Layer}: camada que contém os nós da rede a ser validada;
+\item
+  \texttt{Search\ Radius}: distância considerada para a classificação
+  dos nós quanto ao posicionamento espacial relativo às camadas de
+  comparação (moldura e camadas de corpo d'água);
+\item
+  \texttt{Network\ Layer}: camada da rede {[}de hidrografia{]} a ser
+  direcionada;
+\item
+  \texttt{Max.\ Directioning\ Cycles}: o número máximo de ciclos de
+  direcionamento a serem executados;
+\item
+  \texttt{Reference\ and\ Water\ Body\ Layers}: camada de referência dos
+  limites representados no conjunto de dados a serem validados
+  (normalmente é a moldura) e todas as camadas que possuem feições
+  representativas de corpos d'água que se relacionam com a rede; e
+\item
+  \texttt{Sink\ Layer}: camada que contém os \emph{sumidouros} e
+  \emph{vertedouros} da rede.
+\end{itemize}
+
+O processo utiliza a sequência de nós componentes das linhas como forma
+de definir o sentido de fluxo da rede hidrológica.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/direcionamento_rios.png}
+\caption{exemplo de rede sendo direcionada}
+\end{figure}
+
 \subsubsection{Verificando as flags levantadas pelos
 processos}\label{verificando-as-flags-levantadas-pelos-processos}
 
@@ -2161,7 +1983,7 @@ processo de validação para o banco de dados selecionado. A seguir, há um
 exemplo de \emph{flags} para o processo
 \texttt{Identificar\ geometrias\ duplicadas}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao31.png}
 \caption{exemplo de visualização \emph{flags} geradas}
@@ -2178,7 +2000,7 @@ clicado o botão direito do mouse em uma das \emph{flags} para ver um
 menu com a opção \texttt{Zoom\ para\ a\ flag} como se pode ver na figura
 a seguir.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao32.png}
 \caption{opção \texttt{Zoom\ para\ a\ flag}.}
@@ -2196,7 +2018,7 @@ estado do processo ao término da execução e a data/hora do processo. O
 histórico é acessado pelo botão \texttt{Abrir\ Histórico} presenta na
 aba \texttt{Processos} .
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao33.png}
 \caption{histórico de processos.}
@@ -2218,7 +2040,7 @@ reclassificação}\label{utilizando-um-ajuste-de-reclassificauxe7uxe3o}
 
 Ao se iniciar a ferramenta se tem acesso ao seguinte diálogo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao34.png}
 \caption{janela inicial do reclassificador.}
@@ -2229,7 +2051,7 @@ reclassificador. Com isso feito é possível ter acesso à caixa de diálogo
 abaixo. Clicando-se na área em destaque é possível minimizar o seletor
 de bancos de dados.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao35.png}
 \caption{banco selecionado.}
@@ -2243,7 +2065,7 @@ ajuste. Para tanto, basta clicar em
 vamos selecionar o ajuste previamente criado neste manual. Com isso
 temos acesso ao seguinte:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao36.png}
 \caption{ajuste de reclassificação selecionado.}
@@ -2271,7 +2093,7 @@ reclassificação:
 Inicialmente vamos usar o
 \texttt{Modo\ de\ Reclassificação\ de\ Feições}.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao37.png}
 \caption{exemplo do \texttt{Modo\ de\ Reclassificação\ de\ Feições}.}
@@ -2281,7 +2103,7 @@ Vamos supor que a BR-116 e a RJ-145 são as rodovias presentes na camada.
 Sendo assim, para reclassificar a BR-116, devemos inicialmente
 selecionar sua feição, como se pode ver na figura 88.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao38.png}
 \caption{selecionando a feição a ser reclassificada.}
@@ -2291,7 +2113,7 @@ Ao se clicar no botão \texttt{BR} a classe correspondente da EDGV será
 automaticamente carregada no QGIS mostrando a feição já reclassificada
 como se pode ver na próxima figura.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao39.png}
 \caption{resultado da reclassificação.}
@@ -2301,7 +2123,7 @@ Repetindo o processo para a RJ-145 chega-se ao resultado visto na figura
 .Finalizando, é possível ver a tabela de atributos das feições
 reclassificadas como se pode ver abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao40.png}
 \caption{reclassificando a RJ-145.}
@@ -2329,7 +2151,7 @@ nomenclatura informado pelo usuário (INOM). É possível, ainda, utilizar
 o campo MI (mapa índice) ou MIR (mapa índice reduzido). A partir destes
 códigos, o campo INOM é ajustado automaticamente.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao41.png}
 \caption{criação de uma moldura.}
@@ -2354,7 +2176,7 @@ ferramenta pode ser acessada conforme a figura abaixo (além de
 \texttt{Ferramentas\ de\ Produção} \textgreater{}
 \texttt{Construir\ estruturas\ complexas}).
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42.png}
 \caption{acessando a ferramenta de manipulação de feições complexas.}
@@ -2368,7 +2190,7 @@ selecionado, este banco de dados será utilizado para criar/gerenciar os
 complexos. Posteriormente uma classe de complexos deve ser selecionada
 no campo \texttt{Classe\ Complexa} .
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42_.png}
 \caption{menu \texttt{Construir\ estruturas\ complexas}.}
@@ -2379,7 +2201,7 @@ Com o banco e a classe complexa selecionados, é possível gerenciar
 criar, remover e atualizar os complexos existentes como se pode ver na
 figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43.png}
 \caption{criação de feição complexa.}
@@ -2394,7 +2216,7 @@ camadas distintas, recomenda-se o uso da ferramenta
 associar deve ser selecionado na árvore de complexos presente no
 diálogo. Posteriormente é necessário clicar o botão \texttt{Associar} .
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43_.png}
 \caption{seleção das feições e botão \texttt{Associar} destacado.}
@@ -2403,7 +2225,7 @@ diálogo. Posteriormente é necessário clicar o botão \texttt{Associar} .
 O resultado de uma associação feita com sucesso pode ser visto na figura
 abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao44.png}
 \caption{associação de elementos a uma feição complexa.}
@@ -2428,7 +2250,7 @@ diretamente na barra de ferramentas pelo menu \texttt{Ferrametas\ DSG}
 \texttt{Linha\ Cotadora}. Também é possível acessar a ferramenta pelo
 ícone apresentado na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao45.png}
 \caption{acessando a ferramenta \texttt{Linha\ Cotadora}.}
@@ -2439,7 +2261,7 @@ inferior da área de desenho do QGIS. Nesta janela o usuário deverá
 definir qual a camada de curva de nível, qual o campo que deverá ser
 atualizado e definir o espaçamento das cotas.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao46.png}
 \caption{menu da ferramenta \texttt{Linha\ Cotadora}.}
@@ -2448,7 +2270,7 @@ atualizado e definir o espaçamento das cotas.
 Abaixo, pode-se ver um exemplo de ajustes para camadas de curvas de
 nível criadas em bancos pelo DsgTools.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao47.png}
 \caption{parâmetros utilizados.}
@@ -2462,7 +2284,7 @@ de nível utilizada já deve ter a sua cota definida pelo usuário. Isso
 ocorre pois a primeira linha é usada como referência para a atualização
 das outras curvas de nível.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao48.png}
 \caption{\texttt{Linha\ Cotadora} sendo aplicada.}
@@ -2475,7 +2297,7 @@ pela \texttt{Linha\ Cotadora}.
 
 Havendo-se sucesso a seguinte mensagem aparecerá na tela.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao49.png}
 \caption{cotas atualizadas com êxito.}
@@ -2493,7 +2315,7 @@ Após isso, a janela da figura a seguir abrirá e o usuário poderá
 escolher o atributo a ser traduzido por meio da caixa \emph{dropdown}
 destacada.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao56.png}
 \caption{dicionário do atributo \texttt{asb\_dep\_abast\_agua\_p} da
@@ -2521,6 +2343,7 @@ Funcionalidades:
 Comportamento da ferramenta:
 
 \begin{itemize}
+\tightlist
 \item
   botão esquerdo do mouse: limpa seleção anterior, seleciona feição, e
   torna ativa a camada da feição selecionada;
@@ -2536,16 +2359,16 @@ Comportamento da ferramenta:
   \texttt{Shift} + clicar, arrastar e soltar o botão direito do mouse:
   desenha um retângulo, cujas feições interiores a este serão
   selecionadas.
-
-  O comportamento de seleção e abertura de formulários segue a
-  prioridade Ponto \textgreater{} Linha \textgreater{} Polígono, salvo o
-  caso em que já existe a seleção de uma feição de menor prioridade.
-  Quando há a sobreposição de feições, um Menu é aberto especificando a
-  feição em que atuará o respectivo comando e iluminando a feição quando
-  sua linha está selecionada
 \end{itemize}
 
-\begin{figure}
+O comportamento de seleção e abertura de formulários segue a prioridade
+Ponto \textgreater{} Linha \textgreater{} Polígono, salvo o caso em que
+já existe a seleção de uma feição de menor prioridade. Quando há a
+sobreposição de feições, um Menu é aberto especificando a feição em que
+atuará o respectivo comando e iluminando a feição quando sua linha está
+sobreposta pelo cursor do mouse.
+
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection1.png}
 \caption{menu de contexto aberto para a seleção de feições.}
@@ -2557,10 +2380,16 @@ Ferramenta criada para a inversão do sentido de linhas. A ferramenta
 pode ser utilizada por meio do botão
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line_tool_button.png}.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png}
-\caption{comparativo antes (esquerda) e depois (direita) da inversão.}
+\caption{linha antes da inversão.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line2.png}
+\caption{linha após a inversão.}
 \end{figure}
 
 \subsection{DSGTools: Ferramenta de aquisição com ângulos
@@ -2571,7 +2400,7 @@ que formam segmentos de ângulos retos entre si. Para tanto, o usuário
 deve estar com a camada a ser analisada ativa e o modo de edição
 iniciado.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao57.png}
 \caption{aquisição de feição com ângulo reto.}
@@ -2581,7 +2410,7 @@ Caso haja segmentos não retos na mesma feição, basta segurar a tecla
 \texttt{CTRL} que, enquanto estiver pressionada, ignorará o
 comportamento da feição.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao58.png}
 \caption{ângulo não reto em uma feição sendo adquirido com a ferramenta
@@ -2591,7 +2420,7 @@ comportamento da feição.
 Por fim, finaliza-se a criação de uma feição de forma usual, clicando-se
 com o botão direito.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao59.png}
 \caption{feição adquirida.}
@@ -2619,11 +2448,11 @@ primitivas polígono ou linha. Iniciado pelo botão
 IMPORTANTE: para a utilização da ferramenta é necessário que a camada
 ativa seja do tipo polígono ou linha e que esteja em modo de edição.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition1.png}
 \caption{aquisição de feição com a ferramenta
-\texttt{\#\#\ DSGTools:\ Free\ Hand\ Acquisition}.}
+\texttt{DSGTools:\ Free\ Hand\ Acquisition}.}
 \end{figure}
 
 \subsection{DSGTools: Ferramenta de inspeção de
@@ -2638,7 +2467,7 @@ presente na barra de ferramentas do DsgTools.
 
 Ao clicar no botão será possível ver o seguintes botões:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao50.png}
 \caption{ferramenta
@@ -2679,7 +2508,7 @@ a imagem presente na barra de ferramentas do DSGTools.
 
 Ao clicar no botão será possível ver o seguintes botões:
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao51.png}
 \caption{ferramenta \texttt{DSGTools:\ Ferramenta\ de\ Área\ Mínima}.}
@@ -2694,7 +2523,7 @@ adquirida como ponto, caso contrário, deve ser adquirida como área.
 Na figura a seguir, vemos um exemplo de uso ao se medir se a construção
 em questão deve ser adquirida como área ou ponto.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao52.png}
 \caption{verificação de construção no terreno.}
@@ -2724,7 +2553,7 @@ com mais de uma banda, apenas o valor da primeira banda é exposto.
 Ativável por meio do botão
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip_button.png}.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip1.png}
 \caption{informação de banda sendo mostrada na posição do mouse.}
@@ -2737,13 +2566,13 @@ Ferramenta que ajusta a visualização do raster em tela de acordo com o
 histograma dos \emph{pixels} em tela. Ativável por meio do botão
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view_button.png}.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view1.png}
 \caption{antes de ativar a ferramenta.}
 \end{figure}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view2.png}
 \caption{após de ativar a ferramenta.}
@@ -2758,7 +2587,7 @@ posição. Há a possibilidade de definir a precisão do valor a ser
 capturado de acordo com as configurações em \texttt{Options}, menu de
 configuração de parâmetros do \textbf{\emph{DSGTools}}.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster_options.png}
 \caption{configuração da ferramenta
@@ -2783,7 +2612,7 @@ deve-se:
   escolher o campo/atributo alvo da captura de informação de banda.
 \end{enumerate}
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster1.png}
 \caption{escolha do campo ``cota'' a ser preenchido.}
@@ -2794,14 +2623,6 @@ de um clique em tela), ou (re)atributa um conjunto de pontos que for
 selecionados dentro de uma \emph{bounding box} criada ao arrastar o
 mouse e segurando o clique esquerdo do mouse ao se segurar a tecla
 \texttt{Shift}.
-
-\pagebreak[1]
-
-\section{Ferramentas Militares do DSG
-Tools}\label{ferramentas-militares-do-dsg-tools}
-
-São ferramentas específicas para o Exército Brasileiro que podem ser
-instaladas por meio de arquivos próprios. São de uso não ostensivo.
 
 \pagebreak[1]
 
@@ -2816,7 +2637,7 @@ usuário pode adicionar imagens individualmente através do botão
 botão \texttt{Adicionar\ diretório} . Havendo necessidade, imagens
 selecionadas podem ser removidas através do botão \texttt{Remover} .
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/8-ferramentas_para_imagens/imagens1.png}
 \caption{ferramentas de processamento em lote do DsgTools.}
@@ -2851,7 +2672,7 @@ esteja marcada, além dos dados citados acima, é fornecido o bounding box
 dos arquivos inventariados no \textbf{\emph{.shp}} gerado e carregado no
 QGIS.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario1.png}
 \caption{ferramenta de inventário.}
@@ -2868,7 +2689,7 @@ levados em consideração na pesquisa. A inserção de extensões que serão
 levadas em consideração é feita com o clique do botão direito do mouse
 no campo abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario2.png}
 \caption{área de clique do botão direito do mouse.}
@@ -2878,7 +2699,7 @@ Clicando-se com o botão direito na área mostrada acima é possível
 inserir formatos para serem excluídos da pesquisa como se pode ver na
 figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario3.png}
 \caption{inserção de extensão a ser inventariada ou ignorada.}
@@ -2888,7 +2709,7 @@ Após clicar em \texttt{Inserir\ Extensão} uma janela permitirá que o
 formato desejado seja inserido na lista de formatos considerados. Isso
 pode ser visto na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario4.png}
 \caption{caixa de diálogo para inserção de nova extensão.}
@@ -2899,7 +2720,7 @@ considerada é só clicar com o botão direito no formato para que o menu
 \texttt{Remover\ Extensão} apareça, restando ao usuário somente clicar
 no menu para excluir o formato.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario5.png}
 \caption{remoção de extensão da lista.}
@@ -2926,7 +2747,7 @@ Scripts}\label{instalador-de-modelos-e-scripts}
 O plugin DSG Tools permite que sejam instalados modelos e scripts que
 podem ser usados na Caixa de Ferramentas de Processamento do QGIS.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/10-instalador_de_modelos_scripts/scripts1.png}
 \caption{instalador de modelos de scripts.}
@@ -2966,7 +2787,7 @@ Para iniciar uma conversão o usuário deve escolher entre um dos dois
 tipos disponíveis, postgis2spatialite ou spatialite2postgis, como se
 pode ver na figura abaixo.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter1.png}
 \caption{iniciar conversão bancos de dados.}
@@ -2976,7 +2797,7 @@ Com a escolha feita, deve se escolher o banco de entrada e o banco de
 saída. Deve se lembrar que \textbf{\emph{os bancos devem estar
 previamente criados}}.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter2.png}
 \caption{exemplo de preenchimento de dados para conversão
@@ -2989,7 +2810,7 @@ banco o processo pode levar diversos minutos. Após a conversão aparecerá
 um resumo das atividades executadas para o usuário verificar se tudo foi
 convertido corretamente.
 
-\begin{figure}
+\begin{figure}[H]
 \centering
 \includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter3.png}
 \caption{log de conversão.}
