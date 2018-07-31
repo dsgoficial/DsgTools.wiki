@@ -150,7 +150,7 @@ Desenvolvido para realizar a validação da cobertura terrestre de uma carta, es
 Para a EDGV 2.1.3, define-se a cobertura terrestre pelas seguintes classes:
 
 Categoria   | Classe
-------------|--------
+------------|--------------
 Hidrografia | Massa_Dagua
 Hidrografia | Trecho_Massa_Dagua
 Relevo      | Terreno_Exposto

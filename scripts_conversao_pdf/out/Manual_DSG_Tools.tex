@@ -1,6 +1,8 @@
 
                 \documentclass[a4paper,12pt,parskip=full]{scrartcl}
                 \usepackage{setspace}
+                \usepackage{longtable}
+                \usepackage{booktabs}
                 \usepackage{graphicx}
                 \def\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
                 \usepackage{fancyhdr}
@@ -1489,7 +1491,62 @@ depois do processo para dois casos de autointerseção.
   Terrestre}
 \end{enumerate}
 
-\textless{} TEXTO AUSENTE \textgreater{}
+Desenvolvido para realizar a validação da cobertura terrestre de uma
+carta, este processo identifica os buracos e as sobreposições entre as
+feições componentes de todas as camadas apontadas como componentes da
+cobertura terrestre.
+
+Para a EDGV 2.1.3, define-se a cobertura terrestre pelas seguintes
+classes:
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule
+Categoria & Classe\tabularnewline
+\midrule
+\endhead
+Hidrografia & Massa\_Dagua\tabularnewline
+Hidrografia & Trecho\_Massa\_Dagua\tabularnewline
+Relevo & Terreno\_Exposto\tabularnewline
+Localidades & Area\_Edificada\tabularnewline
+Vegetacao & Floresta\tabularnewline
+Vegetacao & Campinarana\tabularnewline
+Vegetacao & Caatinga\tabularnewline
+Vegetacao & Mangue\tabularnewline
+Vegetacao & Campo\tabularnewline
+Vegetacao & Cerrado\_Cerradao\tabularnewline
+Vegetacao & Veg\_Cultivada\tabularnewline
+Vegetacao & Macega\_Chavascal\tabularnewline
+Vegetacao & Estepe\tabularnewline
+Vegetacao & Brejo\_Pantano\tabularnewline
+Vegetacao & Restinga\tabularnewline
+\bottomrule
+\end{longtable}
+
+O objetivo do processo
+\texttt{Identificar\ Buracos\ e\ Sobreposições\ em\ Camadas\ de\ Cobertura\ Terrestre}
+é garantir o pré-requisito de que as camadas da cobertura terrestre se
+estendem, de maneira complementar entre si, toda a superfície
+representada.
+
+Por ser um processo de identificação, os problemas encontrados não são
+corrigidos de maneira automática e são apontados ao usuário por meio de
+\emph{flags}.
+
+Desta forma, para a execução é necessário os seguintes parâmetros:
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{Reference\ and\ Layers}: a camada de referência é a que contém
+  os limites da área representada enquanto as camadas a serem
+  adicionadas são todas as componentes da cobertura terrestre presentes.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/gap_and_overlaps_earth_coverage_flag.png}
+\caption{exemplo de \emph{flag} identificada.}
+\end{figure}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}

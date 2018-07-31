@@ -159,6 +159,8 @@ with open(dir_cover, 'r') as f:
 latex_content = """
                 \documentclass[a4paper,12pt,parskip=full]{scrartcl}
                 \usepackage{setspace}
+                \usepackage{longtable}
+                \usepackage{booktabs}
                 \usepackage{graphicx}
                 \def\\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
                 \usepackage{fancyhdr}

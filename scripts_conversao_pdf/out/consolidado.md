@@ -598,7 +598,37 @@ Esse processo funciona com o uso da função `ST_MakeValid` do PostGIS. Ele roda
 
 #### __Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre__
 
-< TEXTO AUSENTE >
+Desenvolvido para realizar a validação da cobertura terrestre de uma carta, este processo identifica os buracos e as sobreposições entre as feições componentes de todas as camadas apontadas como componentes da cobertura terrestre.
+
+Para a EDGV 2.1.3, define-se a cobertura terrestre pelas seguintes classes:
+
+Categoria   | Classe
+------------|--------------
+Hidrografia | Massa_Dagua
+Hidrografia | Trecho_Massa_Dagua
+Relevo      | Terreno_Exposto
+Localidades | Area_Edificada
+Vegetacao   | Floresta
+Vegetacao   | Campinarana
+Vegetacao   | Caatinga
+Vegetacao   | Mangue
+Vegetacao   | Campo
+Vegetacao   | Cerrado_Cerradao
+Vegetacao   | Veg_Cultivada
+Vegetacao   | Macega_Chavascal
+Vegetacao   | Estepe
+Vegetacao   | Brejo_Pantano
+Vegetacao   | Restinga
+
+O objetivo do processo `Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre` é garantir o pré-requisito de que as camadas da cobertura terrestre se estendem, de maneira complementar entre si, toda a superfície representada. 
+
+Por ser um processo de identificação, os problemas encontrados não são corrigidos de maneira automática e são apontados ao usuário por meio de _flags_.
+
+Desta forma, para a execução é necessário os seguintes parâmetros:
+
+- ```Reference and Layers```: a camada de referência é a que contém os limites da área representada enquanto as camadas a serem adicionadas são todas as componentes da cobertura terrestre presentes.
+
+![exemplo de _flag_ identificada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/gap_and_overlaps_earth_coverage_flag.png)
 
 #### __Identificar Buracos na Camada__
 
