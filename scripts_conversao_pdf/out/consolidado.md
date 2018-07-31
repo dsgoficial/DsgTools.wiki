@@ -632,7 +632,11 @@ Desta forma, para a execução é necessário os seguintes parâmetros:
 
 #### __Identificar Buracos na Camada__
 
-< TEXTO AUSENTE >
+Tal qual o processo `Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre`, o `Identificar Buracos na Camada` identifica buracos em camadas. Neste caso, porém, o comportamento é apenas de identificação de **buracos** e funciona de maneira intra-camada, isto é, cada camada terá cheque de buracos dentro de suas feições, como pode ser visto no exemplo de _flag_ identificada abaixo.
+
+![exemplo de _flag_ identificada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/gap_on_layer_flag.png)
+
+O único parâmetro do processo é a lista de camadas a terem suas feições inspecionadas.
 
 #### __Identificar Pontas Soltas__
 
@@ -658,7 +662,11 @@ Abaixo, temos um exemplo de aplicação do processo.
 
 #### __Identificar Sobreposições na Camada__
 
-< TEXTO AUSENTE >
+Tal qual o processo `Identificar Buracos e Sobreposições em Camadas de Cobertura Terrestre`, o `Identificar Sobreposições na Camada` identifica sobreposições em camadas. Neste caso, porém, o comportamento é apenas de identificação de **sobreposições** e funciona de maneira intra-camada, isto é, cada camada terá cheque de buracos dentro de suas feições, como pode ser visto no exemplo de _flag_ identificada abaixo.
+
+![exemplo de _flag_ identificada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/overlap_on_layer_flag.png)
+
+O único parâmetro do processo é a lista de camadas a terem suas feições inspecionadas.
 
 #### __Identificar Geometrias Duplicadas__
 

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.18 (TeX Live 2017/Debian) (preloaded format=pdflatex 2018.6.13)  31 JUL 2018 12:06
+This is pdfTeX, Version 3.14159265-2.6-1.40.18 (TeX Live 2017/Debian) (preloaded format=pdflatex 2018.6.13)  31 JUL 2018 12:48
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -542,22 +542,22 @@ al_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/licenca_small.png>]
 
 (./Manual_DSG_Tools.toc [2] [3]
 Overfull \hbox (1.58777pt too wide) detected at line 49
- []\OT1/cmss/bx/n/12 121
+ []\OT1/cmss/bx/n/12 123
  []
 
 
 Overfull \hbox (1.58777pt too wide) detected at line 50
- []\OT1/cmss/bx/n/12 122
+ []\OT1/cmss/bx/n/12 124
  []
 
 
 Overfull \hbox (1.58777pt too wide) detected at line 51
- []\OT1/cmss/bx/n/12 128
+ []\OT1/cmss/bx/n/12 130
  []
 
 
 Overfull \hbox (1.58777pt too wide) detected at line 52
- []\OT1/cmss/bx/n/12 128
+ []\OT1/cmss/bx/n/12 130
  []
 
 )
@@ -1822,16 +1822,31 @@ sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/gap_and_
 overlaps_earth_coverage_flag.png  used on input line 1547.
 (pdftex.def)             Requested size: 609.77663pt x 402.7537pt.
  [73]
-Overfull \hbox (3.77188pt too wide) in paragraph at lines 1577--1580
+</home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
+versao_pdf/../imagens/6-ferramenta_de_producao/gap_on_layer_flag.png, id=641, 2
+80.79906pt x 310.15875pt>
+File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+s_conversao_pdf/../imagens/6-ferramenta_de_producao/gap_on_layer_flag.png Graph
+ic file (type png)
+<use /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
+_conversao_pdf/../imagens/6-ferramenta_de_producao/gap_on_layer_flag.png>
+Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
+sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/gap_on_l
+ayer_flag.png  used on input line 1569.
+(pdftex.def)             Requested size: 280.79837pt x 310.15799pt.
+ [74 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+s_conversao_pdf/../imagens/6-ferramenta_de_producao/gap_and_overlaps_earth_cove
+rage_flag.png (PNG copy)>]
+Overfull \hbox (3.77188pt too wide) in paragraph at lines 1592--1595
 []\OT1/cmtt/m/n/12 Considerar pontas soltas em linhas n~ao segmentadas\OT1/cmr/
 m/n/12 : essa op^^Xc~ao serve para
  []
 
-[74 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
-_conversao_pdf/../imagens/6-ferramenta_de_producao/gap_and_overlaps_earth_cover
-age_flag.png (PNG copy)>]
+[75 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
+_conversao_pdf/../imagens/6-ferramenta_de_producao/gap_on_layer_flag.png (PNG c
+opy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao61.png, id=648, 509.6540
+versao_pdf/../imagens/6-ferramenta_de_producao/producao61.png, id=654, 509.6540
 7pt x 395.97937pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao61.png Graphic file
@@ -1840,10 +1855,10 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao61.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao61.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-61.png  used on input line 1606.
+61.png  used on input line 1621.
 (pdftex.def)             Requested size: 509.65282pt x 395.97841pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao62.png, id=649, 538.2609
+versao_pdf/../imagens/6-ferramenta_de_producao/producao62.png, id=655, 538.2609
 4pt x 511.9125pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao62.png Graphic file
@@ -1852,12 +1867,12 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao62.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao62.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-62.png  used on input line 1612.
+62.png  used on input line 1627.
 (pdftex.def)             Requested size: 538.25963pt x 511.91125pt.
- [75 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+ [76 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao61.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao60.png, id=655, 1092.330
+versao_pdf/../imagens/6-ferramenta_de_producao/producao60.png, id=661, 1092.330
 93pt x 660.21657pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao60.png Graphic file
@@ -1866,23 +1881,45 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao60.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao60.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-60.png  used on input line 1618.
+60.png  used on input line 1633.
 (pdftex.def)             Requested size: 1092.32826pt x 660.21495pt.
- [76 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
-s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao62.png (PNG copy)> 
+
+Overfull \hbox (20.24698pt too wide) in paragraph at lines 1645--1653
+\OT1/cmtt/m/n/12 Cobertura Terrestre\OT1/cmr/m/n/12 , o \OT1/cmtt/m/n/12 Identi
+ficar Sobreposi^^Xc~oes na Camada \OT1/cmr/m/n/12 iden-ti-fica so-breposi^^Xc~o
+es
+ []
+
+[77 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
+_conversao_pdf/../imagens/6-ferramenta_de_producao/producao62.png (PNG copy)> <
+/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conv
+ersao_pdf/../imagens/6-ferramenta_de_producao/producao60.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao60.png (PNG copy)>]
-LaTeX Font Info:    Try loading font information for OMS+cmtt on input line 165
-2.
-LaTeX Font Info:    No file OMScmtt.fd. on input line 1652.
+versao_pdf/../imagens/6-ferramenta_de_producao/overlap_on_layer_flag.png, id=66
+9, 377.15906pt x 196.48407pt>
+File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+s_conversao_pdf/../imagens/6-ferramenta_de_producao/overlap_on_layer_flag.png G
+raphic file (type png)
+<use /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
+_conversao_pdf/../imagens/6-ferramenta_de_producao/overlap_on_layer_flag.png>
+Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
+sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/overlap_
+on_layer_flag.png  used on input line 1656.
+(pdftex.def)             Requested size: 377.15814pt x 196.48358pt.
+LaTeX Font Info:    Try loading font information for OMS+cmtt on input line 168
+3.
+LaTeX Font Info:    No file OMScmtt.fd. on input line 1683.
 
 
 LaTeX Font Warning: Font shape `OMS/cmtt/m/n' undefined
 (Font)              using `OMS/cmsy/m/n' instead
-(Font)              for symbol `textbackslash' on input line 1652.
+(Font)              for symbol `textbackslash' on input line 1683.
 
+[78 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
+_conversao_pdf/../imagens/6-ferramenta_de_producao/overlap_on_layer_flag.png (P
+NG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao17.png, id=663, 149.0568
+versao_pdf/../imagens/6-ferramenta_de_producao/producao17.png, id=677, 149.0568
 7pt x 156.585pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png Graphic file
@@ -1891,12 +1928,10 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-17.png  used on input line 1671.
+17.png  used on input line 1702.
 (pdftex.def)             Requested size: 149.0565pt x 156.58461pt.
-[77 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
-_conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao18.png, id=673, 510.4068
+versao_pdf/../imagens/6-ferramenta_de_producao/producao18.png, id=678, 510.4068
 8pt x 333.49594pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png Graphic file
@@ -1905,10 +1940,12 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-18.png  used on input line 1702.
+18.png  used on input line 1733.
 (pdftex.def)             Requested size: 510.40562pt x 333.49512pt.
+ [79 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao17.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao19.png, id=674, 608.2725
+versao_pdf/../imagens/6-ferramenta_de_producao/producao19.png, id=688, 608.2725
 pt x 313.17pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao19.png Graphic file
@@ -1917,13 +1954,14 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao19.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao19.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-19.png  used on input line 1714.
+19.png  used on input line 1745.
 (pdftex.def)             Requested size: 608.27103pt x 313.16922pt.
-
-[78 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
-_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png (PNG copy)>]
+ [80 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao18.png (PNG copy)> 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao20.png, id=681, 509.6540
+versao_pdf/../imagens/6-ferramenta_de_producao/producao19.png (PNG copy)>]
+</home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
+versao_pdf/../imagens/6-ferramenta_de_producao/producao20.png, id=695, 509.6540
 7pt x 332.74312pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png Graphic file
@@ -1932,13 +1970,10 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-20.png  used on input line 1745.
+20.png  used on input line 1776.
 (pdftex.def)             Requested size: 509.65282pt x 332.7423pt.
-
-[79 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
-_conversao_pdf/../imagens/6-ferramenta_de_producao/producao19.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao21.png, id=691, 107.6521
+versao_pdf/../imagens/6-ferramenta_de_producao/producao21.png, id=696, 107.6521
 9pt x 112.92188pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao21.png Graphic file
@@ -1947,10 +1982,12 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao21.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao21.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-21.png  used on input line 1753.
+21.png  used on input line 1784.
 (pdftex.def)             Requested size: 107.65192pt x 112.92159pt.
+ [81 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao22.png, id=692, 130.2365
+versao_pdf/../imagens/6-ferramenta_de_producao/producao22.png, id=705, 130.2365
 6pt x 112.92188pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao22.png Graphic file
@@ -1959,15 +1996,14 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao22.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao22.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-22.png  used on input line 1763.
+22.png  used on input line 1794.
 (pdftex.def)             Requested size: 130.23624pt x 112.92159pt.
-
-[80 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
-_conversao_pdf/../imagens/6-ferramenta_de_producao/producao20.png (PNG copy)> <
-/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conv
-ersao_pdf/../imagens/6-ferramenta_de_producao/producao21.png (PNG copy)>]
+ [82 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao21.png (PNG copy)> 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao23.png, id=699, 118.1915
+versao_pdf/../imagens/6-ferramenta_de_producao/producao22.png>]
+</home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
+versao_pdf/../imagens/6-ferramenta_de_producao/producao23.png, id=714, 118.1915
 6pt x 88.07906pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23.png Graphic file
@@ -1976,11 +2012,11 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao23.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-23.png  used on input line 1798.
+23.png  used on input line 1829.
 (pdftex.def)             Requested size: 118.19127pt x 88.07883pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao23_resultados.png, id=70
-0, 118.19156pt x 88.07906pt>
+versao_pdf/../imagens/6-ferramenta_de_producao/producao23_resultados.png, id=71
+5, 118.19156pt x 88.07906pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23_resultados.png G
 raphic file (type png)
@@ -1988,15 +2024,10 @@ raphic file (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao23_resultados.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-23_resultados.png  used on input line 1804.
+23_resultados.png  used on input line 1835.
 (pdftex.def)             Requested size: 118.19127pt x 88.07883pt.
-
-[81 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
-_conversao_pdf/../imagens/6-ferramenta_de_producao/producao22.png> </home/esper
-idiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/.
-./imagens/6-ferramenta_de_producao/producao23.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao24.png, id=709, 644.4075
+versao_pdf/../imagens/6-ferramenta_de_producao/producao24.png, id=716, 644.4075
 pt x 395.97937pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24.png Graphic file
@@ -2005,11 +2036,16 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao24.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-24.png  used on input line 1827.
+24.png  used on input line 1858.
 (pdftex.def)             Requested size: 644.40593pt x 395.97841pt.
+ [83 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23.png (PNG copy)> 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao24_resultados.png, id=71
-0, 648.92438pt x 400.49625pt>
+versao_pdf/../imagens/6-ferramenta_de_producao/producao23_resultados.png (PNG c
+opy)>]
+</home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
+versao_pdf/../imagens/6-ferramenta_de_producao/producao24_resultados.png, id=72
+4, 648.92438pt x 400.49625pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24_resultados.png G
 raphic file (type png)
@@ -2017,15 +2053,10 @@ raphic file (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao24_resultados.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-24_resultados.png  used on input line 1836.
+24_resultados.png  used on input line 1867.
 (pdftex.def)             Requested size: 648.92279pt x 400.49527pt.
- [82 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
-s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao23_resultados.png (
-PNG copy)> </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/
-scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24.png (PNG c
-opy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao25.png, id=718, 516.4293
+versao_pdf/../imagens/6-ferramenta_de_producao/producao25.png, id=725, 516.4293
 8pt x 342.5297pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao25.png Graphic file
@@ -2034,16 +2065,18 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao25.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao25.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-25.png  used on input line 1844.
+25.png  used on input line 1875.
 (pdftex.def)             Requested size: 516.42812pt x 342.52885pt.
- [83 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
-s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24_resultados.png (
-PNG copy)> </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/
-scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao25.png (PNG c
-opy)>]
-[84]
+
+[84 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
+_conversao_pdf/../imagens/6-ferramenta_de_producao/producao24.png (PNG copy)> <
+/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conv
+ersao_pdf/../imagens/6-ferramenta_de_producao/producao24_resultados.png (PNG co
+py)>] [85 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/s
+cripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao25.png (PNG co
+py)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao26.png, id=735, 648.9243
+versao_pdf/../imagens/6-ferramenta_de_producao/producao26.png, id=741, 648.9243
 8pt x 400.49625pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao26.png Graphic file
@@ -2052,10 +2085,11 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao26.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao26.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-26.png  used on input line 1924.
+26.png  used on input line 1955.
 (pdftex.def)             Requested size: 648.92279pt x 400.49527pt.
+ [86]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao27.png, id=736, 519.4406
+versao_pdf/../imagens/6-ferramenta_de_producao/producao27.png, id=749, 519.4406
 3pt x 372.64218pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao27.png Graphic file
@@ -2064,12 +2098,12 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao27.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao27.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-27.png  used on input line 1934.
+27.png  used on input line 1965.
 (pdftex.def)             Requested size: 519.43936pt x 372.64127pt.
- [85 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+ [87 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao26.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao28.png, id=743, 683.5537
+versao_pdf/../imagens/6-ferramenta_de_producao/producao28.png, id=755, 683.5537
 6pt x 322.20375pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png Graphic file
@@ -2078,10 +2112,10 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-28.png  used on input line 1943.
+28.png  used on input line 1974.
 (pdftex.def)             Requested size: 683.5521pt x 322.20296pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao64.png, id=744, 1091.578
+versao_pdf/../imagens/6-ferramenta_de_producao/producao64.png, id=756, 1091.578
 13pt x 584.93532pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png Graphic file
@@ -2090,14 +2124,14 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-64.png  used on input line 1962.
+64.png  used on input line 1993.
 (pdftex.def)             Requested size: 1091.57547pt x 584.93388pt.
- [86 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+ [88 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao27.png (PNG copy)> 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/producao28.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao63.png, id=752, 971.8809
+versao_pdf/../imagens/6-ferramenta_de_producao/producao63.png, id=764, 971.8809
 4pt x 550.30594pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png Graphic file
@@ -2106,7 +2140,7 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-63.png  used on input line 1971.
+63.png  used on input line 2002.
 (pdftex.def)             Requested size: 971.87857pt x 550.3046pt.
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png Graphic file
@@ -2115,14 +2149,13 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao63.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-63.png  used on input line 1980.
+63.png  used on input line 2011.
 (pdftex.def)             Requested size: 971.87857pt x 550.3046pt.
-
-[87 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
-_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png (PNG copy)> <
-/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conv
-ersao_pdf/../imagens/6-ferramenta_de_producao/producao63.png>]
-Overfull \hbox (6.08784pt too wide) in paragraph at lines 1992--1998
+ [89 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao64.png (PNG copy)> 
+</home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
+versao_pdf/../imagens/6-ferramenta_de_producao/producao63.png>]
+Overfull \hbox (6.08784pt too wide) in paragraph at lines 2023--2029
 \OT1/cmr/m/n/12 cionar. Essa defini^^Xc~ao de re-gras ^^Se feita por meio da ab
 a \OT1/cmtt/m/n/12 Regras \OT1/cmr/m/n/12 na \OT1/cmtt/m/n/12 Caixa de ferramen
 tas
@@ -2135,11 +2168,11 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao28.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-28.png  used on input line 2001.
+28.png  used on input line 2032.
 (pdftex.def)             Requested size: 683.5521pt x 322.20296pt.
-[88]
+[90]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao29.png, id=767, 631.6096
+versao_pdf/../imagens/6-ferramenta_de_producao/producao29.png, id=779, 631.6096
 8pt x 82.05656pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao29.png Graphic file
@@ -2148,20 +2181,20 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao29.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao29.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-29.png  used on input line 2009.
+29.png  used on input line 2040.
 (pdftex.def)             Requested size: 631.60814pt x 82.05635pt.
 
-Overfull \hbox (9.82796pt too wide) in paragraph at lines 2013--2020
+Overfull \hbox (9.82796pt too wide) in paragraph at lines 2044--2051
 []\OT1/cmr/m/n/12 Ao fim da sele^^Xc~ao dos val-ores de \OT1/cmtt/m/n/12 Camada
  #1\OT1/cmr/m/n/12 , \OT1/cmtt/m/n/12 Necessidade\OT1/cmr/m/n/12 , \OT1/cmtt/m/
 n/12 Predicado espacial\OT1/cmr/m/n/12 ,
  []
 
-[89 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
+[91 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao29.png (PNG copy)>]
-[90]
+[92]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/direcionamento_rios.png, id=779,
+versao_pdf/../imagens/6-ferramenta_de_producao/direcionamento_rios.png, id=792,
  726.46407pt x 459.21562pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/direcionamento_rios.png Gra
@@ -2170,10 +2203,10 @@ phic file (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/direcionamento_rios.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/direcion
-amento_rios.png  used on input line 2083.
+amento_rios.png  used on input line 2114.
 (pdftex.def)             Requested size: 726.4623pt x 459.2145pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao31.png, id=780, 547.2947
+versao_pdf/../imagens/6-ferramenta_de_producao/producao31.png, id=793, 547.2947
 pt x 613.54219pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao31.png Graphic file
@@ -2182,12 +2215,12 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao31.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao31.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-31.png  used on input line 2097.
+31.png  used on input line 2128.
 (pdftex.def)             Requested size: 547.29335pt x 613.5407pt.
- [91 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+ [93 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/direcionamento_rios.png>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao32.png, id=788, 540.5193
+versao_pdf/../imagens/6-ferramenta_de_producao/producao32.png, id=800, 540.5193
 8pt x 170.88844pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao32.png Graphic file
@@ -2196,12 +2229,12 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao32.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao32.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-32.png  used on input line 2114.
+32.png  used on input line 2145.
 (pdftex.def)             Requested size: 540.51805pt x 170.88802pt.
- [92 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+ [94 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao31.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao33.png, id=794, 560.8453
+versao_pdf/../imagens/6-ferramenta_de_producao/producao33.png, id=806, 560.8453
 pt x 549.55313pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao33.png Graphic file
@@ -2210,19 +2243,19 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao33.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao33.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-33.png  used on input line 2132.
+33.png  used on input line 2163.
 (pdftex.def)             Requested size: 560.84393pt x 549.55179pt.
- [93 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+ [95 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao32.png (PNG copy)>]
 
-Overfull \hbox (16.32404pt too wide) in paragraph at lines 2142--2146
+Overfull \hbox (16.32404pt too wide) in paragraph at lines 2173--2177
 \OT1/cmr/m/n/12 Conforme a [][]cria^^Xc~ao de ajustes de re-clas-si-fica^^Xc~ao
 [][] no cap^^S^^Ptulo de \OT1/cmtt/m/n/12 Cat^^Salogo de Servidores\OT1/cmr/m/n
 /12 . 
  []
 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao34.png, id=801, 432.8671
+versao_pdf/../imagens/6-ferramenta_de_producao/producao34.png, id=813, 432.8671
 9pt x 609.77812pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao34.png Graphic file
@@ -2231,12 +2264,12 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao34.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao34.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-34.png  used on input line 2154.
+34.png  used on input line 2185.
 (pdftex.def)             Requested size: 432.86612pt x 609.77663pt.
-[94 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
+[96 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao33.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao35.png, id=807, 432.8671
+versao_pdf/../imagens/6-ferramenta_de_producao/producao35.png, id=819, 432.8671
 9pt x 609.77812pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao35.png Graphic file
@@ -2245,16 +2278,16 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao35.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao35.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-35.png  used on input line 2165.
+35.png  used on input line 2196.
 (pdftex.def)             Requested size: 432.86612pt x 609.77663pt.
 
-[95 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
+[97 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao34.png (PNG copy)>]
 (/usr/share/texlive/texmf-dist/tex/latex/ucs/data/uni-1.def
 File: uni-1.def 2013/05/13 UCS: Unicode data U+0100..U+01FF
 )
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao36.png, id=813, 432.1143
+versao_pdf/../imagens/6-ferramenta_de_producao/producao36.png, id=826, 432.1143
 8pt x 608.2725pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao36.png Graphic file
@@ -2263,12 +2296,12 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao36.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao36.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-36.png  used on input line 2179.
+36.png  used on input line 2210.
 (pdftex.def)             Requested size: 432.11331pt x 608.27103pt.
- [96 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+ [98 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao35.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao37.png, id=819, 1204.5pt
+versao_pdf/../imagens/6-ferramenta_de_producao/producao37.png, id=832, 1204.5pt
  x 651.18282pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao37.png Graphic file
@@ -2277,12 +2310,12 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao37.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao37.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-37.png  used on input line 2207.
+37.png  used on input line 2238.
 (pdftex.def)             Requested size: 1204.49707pt x 651.18123pt.
- [97 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+ [99 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao36.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao38.png, id=826, 1204.5pt
+versao_pdf/../imagens/6-ferramenta_de_producao/producao38.png, id=838, 1204.5pt
  x 651.18282pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao38.png Graphic file
@@ -2291,14 +2324,14 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao38.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao38.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-38.png  used on input line 2217.
+38.png  used on input line 2248.
 (pdftex.def)             Requested size: 1204.49707pt x 651.18123pt.
- [98 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
-s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao37.png (PNG copy)> 
+ [100 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao37.png (PNG copy)>
+ </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_co
+nversao_pdf/../imagens/6-ferramenta_de_producao/producao38.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao38.png (PNG copy)>]
-</home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao39.png, id=833, 1204.5pt
+versao_pdf/../imagens/6-ferramenta_de_producao/producao39.png, id=845, 1204.5pt
  x 651.18282pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao39.png Graphic file
@@ -2307,10 +2340,10 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao39.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao39.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-39.png  used on input line 2227.
+39.png  used on input line 2258.
 (pdftex.def)             Requested size: 1204.49707pt x 651.18123pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao40.png, id=834, 1204.5pt
+versao_pdf/../imagens/6-ferramenta_de_producao/producao40.png, id=846, 1204.5pt
  x 651.18282pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao40.png Graphic file
@@ -2319,24 +2352,24 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao40.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao40.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-40.png  used on input line 2237.
+40.png  used on input line 2268.
 (pdftex.def)             Requested size: 1204.49707pt x 651.18123pt.
- [99 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
-s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao39.png (PNG copy)> 
+ [101 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao39.png (PNG copy)>
+ </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_co
+nversao_pdf/../imagens/6-ferramenta_de_producao/producao40.png>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao40.png>]
-</home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/youtube/sVZNHka-r2g.jpg, id=843, 481.8pt x 361.35pt>
+versao_pdf/../imagens/youtube/sVZNHka-r2g.jpg, id=855, 481.8pt x 361.35pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/youtube/sVZNHka-r2g.jpg Graphic file (type jpg)
 <use /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
 _conversao_pdf/../imagens/youtube/sVZNHka-r2g.jpg>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/youtube/sVZNHka-r2g.jpg  used on 
-input line 2255.
+input line 2286.
 (pdftex.def)             Requested size: 481.79881pt x 361.34912pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao41.png, id=844, 446.4178
+versao_pdf/../imagens/6-ferramenta_de_producao/producao41.png, id=856, 446.4178
 2pt x 434.37282pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao41.png Graphic file
@@ -2345,25 +2378,25 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao41.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao41.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-41.png  used on input line 2265.
+41.png  used on input line 2296.
 (pdftex.def)             Requested size: 446.41672pt x 434.37175pt.
- [100 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [102 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/youtube/sVZNHka-r2g.jpg>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/youtube/8TqNY5XYg_Q.jpg, id=850, 481.8pt x 361.35pt>
+versao_pdf/../imagens/youtube/8TqNY5XYg_Q.jpg, id=862, 481.8pt x 361.35pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/youtube/8TqNY5XYg_Q.jpg Graphic file (type jpg)
 <use /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts
 _conversao_pdf/../imagens/youtube/8TqNY5XYg_Q.jpg>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/youtube/8TqNY5XYg_Q.jpg  used on 
-input line 2280.
+input line 2311.
 (pdftex.def)             Requested size: 481.79881pt x 361.34912pt.
- [101 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [103 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao41.png (PNG copy)>
 ]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao42.png, id=856, 235.6303
+versao_pdf/../imagens/6-ferramenta_de_producao/producao42.png, id=869, 235.6303
 1pt x 148.30406pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42.png Graphic file
@@ -2372,14 +2405,14 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao42.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-42.png  used on input line 2290.
+42.png  used on input line 2321.
 (pdftex.def)             Requested size: 235.62973pt x 148.30368pt.
- [102 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [104 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/youtube/8TqNY5XYg_Q.jpg> </home/esperidiao/Document
 s/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-fe
 rramenta_de_producao/producao42.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao42_.png, id=862, 1444.64
+versao_pdf/../imagens/6-ferramenta_de_producao/producao42_.png, id=875, 1444.64
 719pt x 784.43062pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42_.png Graphic fil
@@ -2388,10 +2421,10 @@ e (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao42_.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-42_.png  used on input line 2304.
+42_.png  used on input line 2335.
 (pdftex.def)             Requested size: 1444.64368pt x 784.4287pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao43.png, id=863, 412.5412
+versao_pdf/../imagens/6-ferramenta_de_producao/producao43.png, id=876, 412.5412
 4pt x 254.45062pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43.png Graphic file
@@ -2400,19 +2433,19 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao43.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-43.png  used on input line 2315.
+43.png  used on input line 2346.
 (pdftex.def)             Requested size: 412.54024pt x 254.45pt.
- [103 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [105 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao42_.png (PNG copy)
 >]
-Overfull \hbox (3.01804pt too wide) in paragraph at lines 2319--2327
+Overfull \hbox (3.01804pt too wide) in paragraph at lines 2350--2358
 []\OT1/cmr/m/n/12 Com a cria^^Xc~ao (bot~ao \OT1/cmtt/m/n/12 Adicionar Complexo
 \OT1/cmr/m/n/12 ) e at-u-al-iza^^Xc~ao (\OT1/cmtt/m/n/12 Atualizar Tabela\OT1/c
 mr/m/n/12 )
  []
 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao43_.png, id=870, 1158.57
+versao_pdf/../imagens/6-ferramenta_de_producao/producao43_.png, id=882, 1158.57
 843pt x 608.2725pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43_.png Graphic fil
@@ -2421,12 +2454,12 @@ e (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao43_.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-43_.png  used on input line 2330.
+43_.png  used on input line 2361.
 (pdftex.def)             Requested size: 1158.5756pt x 608.27103pt.
-[104 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[106 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao44.png, id=876, 421.575p
+versao_pdf/../imagens/6-ferramenta_de_producao/producao44.png, id=888, 421.575p
 t x 307.1475pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao44.png Graphic file
@@ -2435,14 +2468,14 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao44.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao44.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-44.png  used on input line 2339.
+44.png  used on input line 2370.
 (pdftex.def)             Requested size: 421.57396pt x 307.14674pt.
-[105 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[107 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao43_.png (PNG copy)>
  </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_co
 nversao_pdf/../imagens/6-ferramenta_de_producao/producao44.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao45.png, id=883, 234.8775
+versao_pdf/../imagens/6-ferramenta_de_producao/producao45.png, id=895, 234.8775
 pt x 144.54pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao45.png Graphic file
@@ -2451,10 +2484,10 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao45.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao45.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-45.png  used on input line 2364.
+45.png  used on input line 2395.
 (pdftex.def)             Requested size: 234.87692pt x 144.53963pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao46.png, id=884, 1230.848
+versao_pdf/../imagens/6-ferramenta_de_producao/producao46.png, id=896, 1230.848
 43pt x 615.0478pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao46.png Graphic file
@@ -2463,13 +2496,13 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao46.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao46.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-46.png  used on input line 2375.
+46.png  used on input line 2406.
 (pdftex.def)             Requested size: 1230.84544pt x 615.04631pt.
 
-[106 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[108 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao45.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao47.png, id=890, 1394.961
+versao_pdf/../imagens/6-ferramenta_de_producao/producao47.png, id=902, 1394.961
 56pt x 615.0478pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao47.png Graphic file
@@ -2478,14 +2511,14 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao47.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao47.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-47.png  used on input line 2384.
+47.png  used on input line 2415.
 (pdftex.def)             Requested size: 1394.95818pt x 615.04631pt.
-[107 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[109 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao46.png (PNG copy)> 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/producao47.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao48.png, id=897, 674.52pt
+versao_pdf/../imagens/6-ferramenta_de_producao/producao48.png, id=911, 674.52pt
  x 213.79875pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao48.png Graphic file
@@ -2494,10 +2527,10 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao48.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao48.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-48.png  used on input line 2398.
+48.png  used on input line 2429.
 (pdftex.def)             Requested size: 674.51836pt x 213.79822pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao49.png, id=898, 1230.095
+versao_pdf/../imagens/6-ferramenta_de_producao/producao49.png, id=912, 1230.095
 63pt x 539.01375pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao49.png Graphic file
@@ -2506,15 +2539,15 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao49.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao49.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-49.png  used on input line 2411.
+49.png  used on input line 2442.
 (pdftex.def)             Requested size: 1230.09264pt x 539.01242pt.
 
-[108 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[110 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao48.png (PNG copy)> 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/producao49.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao56.png, id=905, 208.5290
+versao_pdf/../imagens/6-ferramenta_de_producao/producao56.png, id=919, 208.5290
 7pt x 190.46156pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao56.png Graphic file
@@ -2523,11 +2556,11 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao56.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao56.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-56.png  used on input line 2429.
+56.png  used on input line 2460.
 (pdftex.def)             Requested size: 208.52855pt x 190.46107pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/generic_selection_button.png, id
-=906, 18.0675pt x 14.30344pt>
+=920, 18.0675pt x 14.30344pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection_button.pn
 g Graphic file (type png)
@@ -2536,15 +2569,15 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection_button.png
 >
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_
-selection_button.png  used on input line 2440.
+selection_button.png  used on input line 2471.
 (pdftex.def)             Requested size: 18.06744pt x 14.30339pt.
 
-[109 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[111 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao56.png> </home/espe
 ridiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/
 ../imagens/6-ferramenta_de_producao/generic_selection_button.png>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/generic_selection1.png, id=916, 
+versao_pdf/../imagens/6-ferramenta_de_producao/generic_selection1.png, id=928, 
 536.0025pt x 362.85562pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection1.png Grap
@@ -2553,12 +2586,12 @@ hic file (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection1.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_
-selection1.png  used on input line 2482.
+selection1.png  used on input line 2513.
 (pdftex.def)             Requested size: 536.00119pt x 362.85474pt.
- [110]
+ [112]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/flip_line_tool_button.png, id=92
-1, 24.09pt x 24.09pt>
+versao_pdf/../imagens/6-ferramenta_de_producao/flip_line_tool_button.png, id=93
+3, 24.09pt x 24.09pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line_tool_button.png G
 raphic file (type png)
@@ -2566,10 +2599,10 @@ raphic file (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line_tool_button.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_lin
-e_tool_button.png  used on input line 2490.
+e_tool_button.png  used on input line 2521.
 (pdftex.def)             Requested size: 24.08992pt x 24.08992pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png, id=922, 571.3846
+versao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png, id=934, 571.3846
 9pt x 310.91156pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png Graphic file
@@ -2578,15 +2611,15 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_lin
-e1.png  used on input line 2494.
+e1.png  used on input line 2525.
 (pdftex.def)             Requested size: 571.38329pt x 310.91078pt.
 
-[111 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[113 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/generic_selection1.png> </h
 ome/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conver
 sao_pdf/../imagens/6-ferramenta_de_producao/flip_line_tool_button.png>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/flip_line2.png, id=930, 570.6318
+versao_pdf/../imagens/6-ferramenta_de_producao/flip_line2.png, id=942, 570.6318
 8pt x 311.66437pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line2.png Graphic file
@@ -2595,10 +2628,10 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line2.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line2.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_lin
-e2.png  used on input line 2500.
+e2.png  used on input line 2531.
 (pdftex.def)             Requested size: 570.6305pt x 311.6636pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao57.png, id=931, 282.3046
+versao_pdf/../imagens/6-ferramenta_de_producao/producao57.png, id=943, 282.3046
 9pt x 219.06844pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao57.png Graphic file
@@ -2607,15 +2640,15 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao57.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao57.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-57.png  used on input line 2514.
+57.png  used on input line 2545.
 (pdftex.def)             Requested size: 282.30399pt x 219.06789pt.
 
-[112 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[114 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/flip_line1.png> </home/espe
 ridiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/
 ../imagens/6-ferramenta_de_producao/flip_line2.png>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao58.png, id=940, 330.4846
+versao_pdf/../imagens/6-ferramenta_de_producao/producao58.png, id=952, 330.4846
 8pt x 208.52907pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao58.png Graphic file
@@ -2624,14 +2657,14 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao58.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao58.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-58.png  used on input line 2524.
+58.png  used on input line 2555.
 (pdftex.def)             Requested size: 330.48387pt x 208.52855pt.
- [113 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [115 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao57.png (PNG copy)>
  </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_co
 nversao_pdf/../imagens/6-ferramenta_de_producao/producao58.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao59.png, id=947, 344.0353
+versao_pdf/../imagens/6-ferramenta_de_producao/producao59.png, id=960, 344.0353
 1pt x 261.97874pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao59.png Graphic file
@@ -2640,17 +2673,17 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao59.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao59.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-59.png  used on input line 2534.
+59.png  used on input line 2565.
 (pdftex.def)             Requested size: 344.03447pt x 261.9781pt.
 
-Overfull \hbox (15.56071pt too wide) in paragraph at lines 2541--2548
+Overfull \hbox (15.56071pt too wide) in paragraph at lines 2572--2579
 \OT1/cmr/m/n/12 Tal qual a fer-ra-menta \OT1/cmtt/m/n/12 DSGTools: Ferramenta d
 e aquisi^^Xc~ao com ^angulos retos\OT1/cmr/m/n/12 , por^^Sem
  []
 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition_button.png
-, id=948, 24.09pt x 24.09pt>
+, id=961, 24.09pt x 24.09pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition_butto
 n.png Graphic file (type png)
@@ -2659,13 +2692,13 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition_button
 .png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/free_han
-d_acquisition_button.png  used on input line 2555.
+d_acquisition_button.png  used on input line 2586.
 (pdftex.def)             Requested size: 24.08992pt x 24.08992pt.
-[114 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[116 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao59.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition1.png, id=9
-54, 595.47469pt x 341.77687pt>
+67, 595.47469pt x 341.77687pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition1.png 
 Graphic file (type png)
@@ -2673,11 +2706,11 @@ Graphic file (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition1.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/free_han
-d_acquisition1.png  used on input line 2562.
+d_acquisition1.png  used on input line 2593.
 (pdftex.def)             Requested size: 595.47322pt x 341.77603pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.pn
-g, id=955, 24.84282pt x 29.35968pt>
+g, id=968, 24.84282pt x 29.35968pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feico
 es.png Graphic file (type png)
@@ -2686,10 +2719,10 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoe
 s.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_fe
-rramenta_insp_feicoes.png  used on input line 2574.
+rramenta_insp_feicoes.png  used on input line 2605.
 (pdftex.def)             Requested size: 24.84274pt x 29.35959pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao50.png, id=956, 499.1146
+versao_pdf/../imagens/6-ferramenta_de_producao/producao50.png, id=969, 499.1146
 9pt x 33.87656pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao50.png Graphic file
@@ -2698,9 +2731,9 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao50.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao50.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-50.png  used on input line 2581.
+50.png  used on input line 2612.
 (pdftex.def)             Requested size: 499.11345pt x 33.87646pt.
-[115 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[117 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition_butto
 n.png> </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scri
 pts_conversao_pdf/../imagens/6-ferramenta_de_producao/free_hand_acquisition1.pn
@@ -2709,7 +2742,7 @@ conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes
 .png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.p
-ng, id=965, 27.10126pt x 29.35968pt>
+ng, id=977, 27.10126pt x 29.35968pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feico
 es2.png Graphic file (type png)
@@ -2718,11 +2751,11 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoe
 s2.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_fe
-rramenta_insp_feicoes2.png  used on input line 2587.
+rramenta_insp_feicoes2.png  used on input line 2618.
 (pdftex.def)             Requested size: 27.10118pt x 29.35959pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.p
-ng, id=966, 21.83156pt x 29.35968pt>
+ng, id=978, 21.83156pt x 29.35968pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feico
 es3.png Graphic file (type png)
@@ -2731,7 +2764,7 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoe
 s3.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_fe
-rramenta_insp_feicoes3.png  used on input line 2589.
+rramenta_insp_feicoes3.png  used on input line 2620.
 (pdftex.def)             Requested size: 21.8315pt x 29.35959pt.
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feico
@@ -2741,7 +2774,7 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoe
 s2.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_fe
-rramenta_insp_feicoes2.png  used on input line 2597.
+rramenta_insp_feicoes2.png  used on input line 2628.
 (pdftex.def)             Requested size: 27.10118pt x 29.35959pt.
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feico
@@ -2751,10 +2784,10 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoe
 s3.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_fe
-rramenta_insp_feicoes3.png  used on input line 2604.
+rramenta_insp_feicoes3.png  used on input line 2635.
 (pdftex.def)             Requested size: 21.8315pt x 29.35959pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/botao_area_minima.png, id=967, 2
+versao_pdf/../imagens/6-ferramenta_de_producao/botao_area_minima.png, id=979, 2
 6.34843pt x 28.60687pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_area_minima.png Graph
@@ -2763,10 +2796,10 @@ ic file (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/botao_area_minima.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ar
-ea_minima.png  used on input line 2615.
+ea_minima.png  used on input line 2646.
 (pdftex.def)             Requested size: 26.34836pt x 28.6068pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao51.png, id=968, 341.0240
+versao_pdf/../imagens/6-ferramenta_de_producao/producao51.png, id=980, 341.0240
 6pt x 29.35968pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao51.png Graphic file
@@ -2775,9 +2808,9 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao51.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao51.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-51.png  used on input line 2622.
+51.png  used on input line 2653.
 (pdftex.def)             Requested size: 341.02322pt x 29.35959pt.
- [116 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [118 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao50.png (PNG copy)>
  </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_co
 nversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.
@@ -2793,10 +2826,10 @@ ic file (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/botao_area_minima.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ar
-ea_minima.png  used on input line 2627.
+ea_minima.png  used on input line 2658.
 (pdftex.def)             Requested size: 26.34836pt x 28.6068pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/producao52.png, id=974, 340.2712
+versao_pdf/../imagens/6-ferramenta_de_producao/producao52.png, id=986, 340.2712
 6pt x 90.3375pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao52.png Graphic file
@@ -2805,11 +2838,11 @@ s_conversao_pdf/../imagens/6-ferramenta_de_producao/producao52.png Graphic file
 _conversao_pdf/../imagens/6-ferramenta_de_producao/producao52.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao
-52.png  used on input line 2637.
+52.png  used on input line 2668.
 (pdftex.def)             Requested size: 340.27042pt x 90.33727pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_area_minima.png
-, id=975, 23.33719pt x 23.33719pt>
+, id=987, 23.33719pt x 23.33719pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_area_minim
 a.png Graphic file (type png)
@@ -2818,11 +2851,11 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_area_minima
 .png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/botao_fe
-rramenta_area_minima.png  used on input line 2644.
+rramenta_area_minima.png  used on input line 2675.
 (pdftex.def)             Requested size: 23.33711pt x 23.33711pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/raster_information_tool.png, id=
-976, 18.0675pt x 18.0675pt>
+988, 18.0675pt x 18.0675pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/raster_information_tool.png
  Graphic file (type png)
@@ -2831,9 +2864,9 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/raster_information_tool.png>
 
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/raster_i
-nformation_tool.png  used on input line 2655.
+nformation_tool.png  used on input line 2686.
 (pdftex.def)             Requested size: 18.06744pt x 18.06744pt.
- [117 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [119 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/6-ferramenta_de_producao/producao51.png (PNG copy)>
  </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_co
 nversao_pdf/../imagens/6-ferramenta_de_producao/producao52.png (PNG copy)> </ho
@@ -2841,7 +2874,7 @@ me/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_convers
 ao_pdf/../imagens/6-ferramenta_de_producao/botao_ferramenta_area_minima.png (PN
 G copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip_button.png, id=983,
+versao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip_button.png, id=995,
  18.0675pt x 18.0675pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip_button.png Gra
@@ -2850,10 +2883,10 @@ phic file (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip_button.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/band_too
-ltip_button.png  used on input line 2663.
+ltip_button.png  used on input line 2694.
 (pdftex.def)             Requested size: 18.06744pt x 18.06744pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip1.png, id=984, 194.9
+versao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip1.png, id=996, 194.9
 7844pt x 109.91063pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip1.png Graphic f
@@ -2862,11 +2895,11 @@ ile (type png)
 _conversao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip1.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/band_too
-ltip1.png  used on input line 2667.
+ltip1.png  used on input line 2698.
 (pdftex.def)             Requested size: 194.97795pt x 109.91034pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view_button.pn
-g, id=985, 18.0675pt x 18.0675pt>
+g, id=997, 18.0675pt x 18.0675pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view_butt
 on.png Graphic file (type png)
@@ -2875,11 +2908,11 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view_butto
 n.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_
-histogram_view_button.png  used on input line 2676.
+histogram_view_button.png  used on input line 2707.
 (pdftex.def)             Requested size: 18.06744pt x 18.06744pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view1.png, id=
-986, 1079.53313pt x 507.39563pt>
+998, 1079.53313pt x 507.39563pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view1.png
  Graphic file (type png)
@@ -2888,9 +2921,9 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view1.png>
 
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_
-histogram_view1.png  used on input line 2680.
+histogram_view1.png  used on input line 2711.
 (pdftex.def)             Requested size: 1079.5305pt x 507.3944pt.
- [118 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [120 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/6-ferramenta_de_producao/raster_information_tool.pn
 g> </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_
 conversao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip_button.png> </ho
@@ -2900,7 +2933,7 @@ ao_pdf/../imagens/6-ferramenta_de_producao/band_tooltip1.png> </home/esperidiao
 gens/6-ferramenta_de_producao/dynamic_histogram_view_button.png>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view2.png, id=
-996, 1078.0275pt x 505.13719pt>
+1008, 1078.0275pt x 505.13719pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view2.png
  Graphic file (type png)
@@ -2909,11 +2942,11 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view2.png>
 
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_
-histogram_view2.png  used on input line 2686.
+histogram_view2.png  used on input line 2717.
 (pdftex.def)             Requested size: 1078.02487pt x 505.13596pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster_opti
-ons.png, id=997, 469.755pt x 438.13687pt>
+ons.png, id=1009, 469.755pt x 438.13687pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster
 _options.png Graphic file (type png)
@@ -2922,15 +2955,15 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster_
 options.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_poin
-t_value_from_raster_options.png  used on input line 2701.
+t_value_from_raster_options.png  used on input line 2732.
 (pdftex.def)             Requested size: 469.75386pt x 438.13579pt.
- [119 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [121 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view1.pn
 g> </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_
 conversao_pdf/../imagens/6-ferramenta_de_producao/dynamic_histogram_view2.png>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster_butt
-on.png, id=1006, 24.09pt x 24.09pt>
+on.png, id=1019, 24.09pt x 24.09pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster
 _button.png Graphic file (type png)
@@ -2939,11 +2972,11 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster_
 button.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_poin
-t_value_from_raster_button.png  used on input line 2717.
+t_value_from_raster_button.png  used on input line 2748.
 (pdftex.def)             Requested size: 24.08992pt x 24.08992pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
 versao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster1.png
-, id=1007, 995.97093pt x 350.81062pt>
+, id=1020, 995.97093pt x 350.81062pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster
 1.png Graphic file (type png)
@@ -2952,15 +2985,15 @@ _conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raster1
 .png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_poin
-t_value_from_raster1.png  used on input line 2726.
+t_value_from_raster1.png  used on input line 2757.
 (pdftex.def)             Requested size: 995.9685pt x 350.80975pt.
- [120 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [122 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raste
 r_options.png> </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.w
 iki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_f
 rom_raster_button.png>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/8-ferramentas_para_imagens/imagens1.png, id=1019, 427.597
+versao_pdf/../imagens/8-ferramentas_para_imagens/imagens1.png, id=1032, 427.597
 5pt x 335.75438pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/8-ferramentas_para_imagens/imagens1.png Graphic file
@@ -2969,21 +3002,21 @@ s_conversao_pdf/../imagens/8-ferramentas_para_imagens/imagens1.png Graphic file
 _conversao_pdf/../imagens/8-ferramentas_para_imagens/imagens1.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/8-ferramentas_para_imagens/imagen
-s1.png  used on input line 2751.
+s1.png  used on input line 2782.
 (pdftex.def)             Requested size: 427.59645pt x 335.75356pt.
- [121 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [123 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/6-ferramenta_de_producao/set_point_value_from_raste
 r1.png>]
-[122 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[124 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/8-ferramentas_para_imagens/imagens1.png (PNG copy)>]
 
-Overfull \hbox (1.33241pt too wide) in paragraph at lines 2779--2783
+Overfull \hbox (1.33241pt too wide) in paragraph at lines 2810--2814
 []\OT1/cmr/m/n/12 Caso a op^^Xc~ao \OT1/cmtt/m/n/12 Buscar somente arquivos geo
 rreferenciados \OT1/cmr/m/n/12 es-teja mar-cada,
  []
 
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/9-ferramentas_de_inventario/inventario1.png, id=1032, 395
+versao_pdf/../imagens/9-ferramentas_de_inventario/inventario1.png, id=1044, 395
 .97937pt x 393.72093pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario1.png Graphic 
@@ -2992,13 +3025,13 @@ file (type png)
 _conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario1.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inven
-tario1.png  used on input line 2786.
+tario1.png  used on input line 2817.
 (pdftex.def)             Requested size: 395.97841pt x 393.71997pt.
-[123 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
+[125 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario1.png (PNG cop
 y)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/9-ferramentas_de_inventario/inventario2.png, id=1038, 396
+versao_pdf/../imagens/9-ferramentas_de_inventario/inventario2.png, id=1050, 396
 .7322pt x 394.47375pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario2.png Graphic 
@@ -3007,10 +3040,10 @@ file (type png)
 _conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario2.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inven
-tario2.png  used on input line 2803.
+tario2.png  used on input line 2834.
 (pdftex.def)             Requested size: 396.73122pt x 394.47278pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/9-ferramentas_de_inventario/inventario3.png, id=1039, 395
+versao_pdf/../imagens/9-ferramentas_de_inventario/inventario3.png, id=1051, 395
 .97937pt x 393.72093pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario3.png Graphic 
@@ -3019,13 +3052,13 @@ file (type png)
 _conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario3.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inven
-tario3.png  used on input line 2813.
+tario3.png  used on input line 2844.
 (pdftex.def)             Requested size: 395.97841pt x 393.71997pt.
- [124 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [126 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario2.png (PNG co
 py)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/9-ferramentas_de_inventario/inventario4.png, id=1045, 398
+versao_pdf/../imagens/9-ferramentas_de_inventario/inventario4.png, id=1057, 398
 .23781pt x 395.22656pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario4.png Graphic 
@@ -3034,13 +3067,13 @@ file (type png)
 _conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario4.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inven
-tario4.png  used on input line 2823.
+tario4.png  used on input line 2854.
 (pdftex.def)             Requested size: 398.23683pt x 395.22559pt.
- [125 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [127 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario3.png (PNG co
 py)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/9-ferramentas_de_inventario/inventario5.png, id=1051, 395
+versao_pdf/../imagens/9-ferramentas_de_inventario/inventario5.png, id=1064, 395
 .97937pt x 394.47375pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario5.png Graphic 
@@ -3049,13 +3082,13 @@ file (type png)
 _conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario5.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inven
-tario5.png  used on input line 2834.
+tario5.png  used on input line 2865.
 (pdftex.def)             Requested size: 395.97841pt x 394.47278pt.
- [126 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [128 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario4.png (PNG co
 py)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/10-instalador_de_modelos_scripts/scripts1.png, id=1057, 2
+versao_pdf/../imagens/10-instalador_de_modelos_scripts/scripts1.png, id=1071, 2
 05.5178pt x 259.7203pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/10-instalador_de_modelos_scripts/scripts1.png Graphi
@@ -3064,15 +3097,15 @@ c file (type png)
 _conversao_pdf/../imagens/10-instalador_de_modelos_scripts/scripts1.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/10-instalador_de_modelos_scripts/
-scripts1.png  used on input line 2861.
+scripts1.png  used on input line 2892.
 (pdftex.def)             Requested size: 205.5173pt x 259.71967pt.
- [127 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [129 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/9-ferramentas_de_inventario/inventario5.png (PNG co
-py)>] [128 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/
+py)>] [130 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/
 scripts_conversao_pdf/../imagens/10-instalador_de_modelos_scripts/scripts1.png 
 (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/11-conv_bd/converter1.png, id=1070, 667.74469pt x 612.036
+versao_pdf/../imagens/11-conv_bd/converter1.png, id=1082, 667.74469pt x 612.036
 56pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/11-conv_bd/converter1.png Graphic file (type png)
@@ -3080,10 +3113,10 @@ s_conversao_pdf/../imagens/11-conv_bd/converter1.png Graphic file (type png)
 _conversao_pdf/../imagens/11-conv_bd/converter1.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter1.png  used o
-n input line 2901.
+n input line 2932.
 (pdftex.def)             Requested size: 667.74306pt x 612.03506pt.
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/11-conv_bd/converter2.png, id=1071, 666.23906pt x 611.283
+versao_pdf/../imagens/11-conv_bd/converter2.png, id=1083, 666.23906pt x 611.283
 75pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/11-conv_bd/converter2.png Graphic file (type png)
@@ -3091,12 +3124,12 @@ s_conversao_pdf/../imagens/11-conv_bd/converter2.png Graphic file (type png)
 _conversao_pdf/../imagens/11-conv_bd/converter2.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter2.png  used o
-n input line 2911.
+n input line 2942.
 (pdftex.def)             Requested size: 666.23743pt x 611.28226pt.
- [129 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [131 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/11-conv_bd/converter1.png (PNG copy)>]
 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_con
-versao_pdf/../imagens/11-conv_bd/converter3.png, id=1077, 886.06032pt x 610.530
+versao_pdf/../imagens/11-conv_bd/converter3.png, id=1089, 886.06032pt x 610.530
 94pt>
 File: /home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/script
 s_conversao_pdf/../imagens/11-conv_bd/converter3.png Graphic file (type png)
@@ -3104,29 +3137,29 @@ s_conversao_pdf/../imagens/11-conv_bd/converter3.png Graphic file (type png)
 _conversao_pdf/../imagens/11-conv_bd/converter3.png>
 Package pdftex.def Info: /home/esperidiao/Documents/projetos/manual_dsg_tools/D
 sgTools.wiki/scripts_conversao_pdf/../imagens/11-conv_bd/converter3.png  used o
-n input line 2924.
+n input line 2955.
 (pdftex.def)             Requested size: 886.05817pt x 610.52945pt.
- [130 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+ [132 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/11-conv_bd/converter2.png (PNG copy)>]
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 2930.
- [131 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 2961.
+ [133 </home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scrip
 ts_conversao_pdf/../imagens/11-conv_bd/converter3.png (PNG copy)>]
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 2930.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 2961.
 
 (./Manual_DSG_Tools.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 2930.
-Package atveryend Info: Empty hook `AtEndAfterFileList' on input line 2930.
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 2961.
+Package atveryend Info: Empty hook `AtEndAfterFileList' on input line 2961.
 
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 2930.
+Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 2961.
  ) 
 Here is how much of TeX's memory you used:
- 11223 strings out of 492982
- 263291 string characters out of 6134896
- 334081 words of memory out of 5000000
- 14080 multiletter control sequences out of 15000+600000
+ 11237 strings out of 492982
+ 264595 string characters out of 6134896
+ 334197 words of memory out of 5000000
+ 14088 multiletter control sequences out of 15000+600000
  12030 words of font info for 42 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  43i,18n,62p,8957b,641s stack positions out of 5000i,500n,10000p,200000b,80000s
@@ -3143,10 +3176,10 @@ public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
 ts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
 cmti12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12
 .pfb>
-Output written on Manual_DSG_Tools.pdf (131 pages, 12844047 bytes).
+Output written on Manual_DSG_Tools.pdf (133 pages, 12883699 bytes).
 PDF statistics:
- 1373 PDF objects out of 1440 (max. 8388607)
- 1019 compressed objects within 11 object streams
- 381 named destinations out of 1000 (max. 500000)
- 1242 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1387 PDF objects out of 1440 (max. 8388607)
+ 1029 compressed objects within 11 object streams
+ 385 named destinations out of 1000 (max. 500000)
+ 1252 words of extra memory for PDF output out of 10000 (max. 10000000)
 
