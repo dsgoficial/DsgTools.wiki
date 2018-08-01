@@ -1340,8 +1340,7 @@ parâmetros:
   dos nós quanto ao posicionamento espacial relativo às camadas de +
   comparação (moldura e camadas de corpo d'água);
 \item
-  \texttt{Sink\ Layer}: camada que contém os sumidouros e vertedouros da
-  rede; e
+  \texttt{Sink\ Layer}: camada que contém os sumidouros da rede; e
 \item
   \texttt{Reference\ and\ Water\ Body\ Layers}: camada de referência dos
   limites representados no conjunto de dados a serem validados
@@ -1403,7 +1402,8 @@ Parâmetros do processo:
 \item
   \texttt{Max\ Dissolve\ Area}: área máxima que um polígono deve ter a
   fim de ser dissolvido. Caso o valor dado seja 0, todo e qualquer caso
-  de adjacência com compartilhamento será dissolvido.
+  de adjacência com compartilhamento de definido subconjunto de
+  atributos será dissolvido.
 \end{itemize}
 
 Note que este comportamento é somente intra-camada, isto é, feições da
@@ -1911,7 +1911,7 @@ abrindo-se o log de mensagens do QGIS.
 \end{enumerate}
 
 Este processo funciona removendo feições a partir das \emph{flags}
-levantadas pelo processo \texttt{Identificar\ linhas\ pequenas}.
+levantadas tal qual no processo \texttt{Identificar\ linhas\ pequenas}.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -1922,7 +1922,7 @@ levantadas pelo processo \texttt{Identificar\ linhas\ pequenas}.
 \end{enumerate}
 
 Este processo funciona removendo feições a partir das \emph{flags}
-levantadas pelo processo \texttt{Identificar\ áreas\ pequenas}.
+levantadas tal qual no processo \texttt{Identificar\ áreas\ pequenas}.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -1932,7 +1932,63 @@ levantadas pelo processo \texttt{Identificar\ áreas\ pequenas}.
   \textbf{Seccionar Linhas com Linhas}
 \end{enumerate}
 
-\textless{} TEXTO AUSENTE \textgreater{}
+Processo intra-camada que garante que as interseções de linhas sejam
+nós, isto é, que as linhas que se cruzem iniciem/terminem nesses
+encontros. Nos casos em que uma linha está dentro do raio de atração de
+uma ponta, há o snap e a quebra das linhas.
+
+Para a execução, é importante o entendimento do conceito de ponta libre
+de primeira ordem: uma extremidade de linha que não possui outras linhas
+dentro de uma área (normalmente é dado um raio máximo de distância).
+
+\texttt{Seccionar\ Linhas\ com\ Linhas} que alguns outros processos
+sejam executados após a sua execução propriamente dita, sendo eles:
+\texttt{Limpeza\ Topológica}, \texttt{Identificar\ Feições\ Duplicadas}
+e \texttt{Remover\ Linhas\ Pequenas}.
+
+Assim, para o processo, são necessários os seguintes parâmetros:
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{Comprimento}: máximo comprimento para que uma linha seja
+  considerada ``pequena'';
+\item
+  \texttt{Snap}: raio de atração para a interpretação de pontas livres
+  de primeira ordem;
+\item
+  \texttt{Classes}: lista de camadas a serem verificadas;
+\item
+  \texttt{Coordinate\ Precision}: precisão a ser utilizada para a
+  realização do \emph{snap} entre as feições;
+\item
+  \texttt{Only\ Selected}: executar o processo somente para as feições
+  selecionadas de cada camada da lista de camadas; e
+\item
+  \texttt{Only\ First\ Order\ Lines}: opção que indica se somente linhas
+  com pontas soltas de primeira ordem poderão ser eliminadas, caso sejam
+  consideradas pequenas (e.g.~linhas internas à rede formada pelas
+  linhas não serão eliminadas, mesmo que sejam pequenas).
+\end{itemize}
+
+A seguir, tem-se o antes e depois da execução deste processo em um
+conjunto de linhas.
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/line_on_line_overlay_before.png}
+\caption{antes do execução do processo
+\texttt{Seccionar\ Linhas\ com\ Linhas}.}
+\end{figure}
+
+Abaixo pode-se ver os resultados obtidos (note que a quantidade de
+trechos mudou).
+
+\begin{figure}[H]
+\centering
+\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{/home/esperidiao/Documents/projetos/manual_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/6-ferramenta_de_producao/line_on_line_overlay_after.png}
+\caption{resultados do processo.}
+\end{figure}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -2102,8 +2158,7 @@ Paramâmetros do processo:
   (normalmente é a moldura) e todas as camadas que possuem feições
   representativas de corpos d'água que se relacionam com a rede; e
 \item
-  \texttt{Sink\ Layer}: camada que contém os \emph{sumidouros} e
-  \emph{vertedouros} da rede.
+  \texttt{Sink\ Layer}: camada que contém os sumidouros da rede.
 \end{itemize}
 
 O processo utiliza a sequência de nós componentes das linhas como forma

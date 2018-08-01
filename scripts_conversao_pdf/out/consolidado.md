@@ -548,7 +548,7 @@ Para a execução do processo, é necessário o fornecimento dos seguintes parâ
 + ```Only Selected```: criar nós somente as feições da rede selecionadas;
 + ```Network Layer```: camada da rede [de hidrografia] a ser direcionada;
 + ```Search Radius```: distância considerada para a classificação dos nós quanto ao posicionamento espacial relativo às camadas de + comparação (moldura e camadas de corpo d'água);
-+ ```Sink Layer```: camada que contém os sumidouros e vertedouros da rede; e
++ ```Sink Layer```: camada que contém os sumidouros da rede; e
 + ```Reference and Water Body Layers```: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede.
 
 Caso a opção ```Only Selected```, as linhas da rede selecionadas serão interpretadas como se fossem a rede em sua completude e, assim, pontas soltas serão entendidas como início ou fim de trecho (próprios ou impróprios) a fim de classificar os nós, desconsiderando-se todas as demais da camada de rede que não estiverem selecionadas.
@@ -568,7 +568,7 @@ Parâmetros do processo:
 - ```Only Selected```: caso marcado, o processo irá ser executado apenas nas feições selecionadas da camada escolhida;
 - ```Attribute Black List (comma separated)```: campo em que o usuário deverá preencher todos os atributos que não devem ser considerados quando for compará-los para a decisão de se agregar ou não as feições da camada escolhida. Os atributos devem ser listados separados por (somente) vírgulas;
 - ```Classes```: camadas que terão feições adjacentes que compartilhem o mesmo subconjunto de atributos agregados; e
-- ```Max Dissolve Area```: área máxima que um polígono deve ter a fim de ser dissolvido. Caso o valor dado seja 0, todo e qualquer caso de adjacência com compartilhamento será dissolvido.
+- ```Max Dissolve Area```: área máxima que um polígono deve ter a fim de ser dissolvido. Caso o valor dado seja 0, todo e qualquer caso de adjacência com compartilhamento de definido subconjunto de atributos será dissolvido.
 
 Note que este comportamento é somente intra-camada, isto é, feições da mesma camada são agregadas, mesmo que mais de uma camada seja selecionada e estas possuam o mesmo subconjunto escolhido de atributos.
 
@@ -757,15 +757,36 @@ Este funciona removendo feições cujas geometrias são nulas. Ao término do pr
 
 #### __Remover Linhas Pequenas__
 
-Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar linhas pequenas`.
+Este processo funciona removendo feições a partir das _flags_ levantadas tal qual no processo `Identificar linhas pequenas`.
 
 #### __Remover Áreas Pequenas__
 
-Este processo funciona removendo feições a partir das _flags_ levantadas pelo processo `Identificar áreas pequenas`.
+Este processo funciona removendo feições a partir das _flags_ levantadas tal qual no processo `Identificar áreas pequenas`.
 
 #### __Seccionar Linhas com Linhas__
 
-< TEXTO AUSENTE >
+Processo intra-camada que garante que as interseções de linhas sejam nós, isto é, que as linhas que se cruzem iniciem/terminem nesses encontros. Nos casos em que uma linha está dentro do raio de atração de uma ponta, há o snap e a quebra das linhas.
+
+Para a execução, é importante o entendimento do conceito de ponta libre de primeira ordem: uma extremidade de linha que não possui outras linhas dentro de uma área (normalmente é dado um raio máximo de distância).
+
+`Seccionar Linhas com Linhas` que alguns outros processos sejam executados após a sua execução propriamente dita, sendo eles: `Limpeza Topológica`, `Identificar Feições Duplicadas` e `Remover Linhas Pequenas`.
+
+Assim, para o processo, são necessários os seguintes parâmetros:
+
+- ```Comprimento```: máximo comprimento para que uma linha seja considerada "pequena";
+- ```Snap```: raio de atração para a interpretação de pontas livres de primeira ordem;
+- ```Classes```: lista de camadas a serem verificadas;
+- ```Coordinate Precision```: precisão a ser utilizada para a realização do _snap_ entre as feições;
+- ```Only Selected```: executar o processo somente para as feições selecionadas de cada camada da lista de camadas; e
+- ```Only First Order Lines```: opção que indica se somente linhas com pontas soltas de primeira ordem poderão ser eliminadas, caso sejam consideradas pequenas (e.g. linhas internas à rede formada pelas linhas não serão eliminadas, mesmo que sejam pequenas).
+
+A seguir, tem-se o antes e depois da execução deste processo em um conjunto de linhas.
+
+![antes do execução do processo `Seccionar Linhas com Linhas`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/line_on_line_overlay_before.png)
+
+Abaixo pode-se ver os resultados obtidos (note que a quantidade de trechos mudou).
+
+![resultados do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/line_on_line_overlay_after.png)
 
 #### __Simplificação Topológica de Douglas Peucker__
 
@@ -823,7 +844,7 @@ Paramâmetros do processo:
 - `Network Layer`: camada da rede [de hidrografia] a ser direcionada;
 - `Max. Directioning Cycles`: o número máximo de ciclos de direcionamento a serem executados;
 - `Reference and Water Body Layers`: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede; e
-- `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
+- `Sink Layer`: camada que contém os sumidouros da rede.
 
 O processo utiliza a sequência de nós componentes das linhas como forma de definir o sentido de fluxo da rede hidrológica.
 
