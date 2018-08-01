@@ -774,6 +774,7 @@ Para a execução, é importante o entendimento do conceito de ponta libre de pr
 Assim, para o processo, são necessários os seguintes parâmetros:
 
 - ```Comprimento```: máximo comprimento para que uma linha seja considerada "pequena";
+- ```Min Area```: parâmetro obrigatório para a montagem do processo, mas que não possui efeitos práticos para o `Seccionar Linhas com Linhas`;
 - ```Snap```: raio de atração para a interpretação de pontas livres de primeira ordem;
 - ```Classes```: lista de camadas a serem verificadas;
 - ```Coordinate Precision```: precisão a ser utilizada para a realização do _snap_ entre as feições;
