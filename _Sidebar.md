@@ -39,12 +39,11 @@
    [7.19-DSGTools: Visualizador Dinâmico de Histograma](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-dynamic-histogram-viewer)  
    [7.20-DSGTools: Capturar Valor do Raster](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-set-value-from-raster)  
 
-### [8-Ferramentas Militares do DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-Militares-do-DSG-Tools)  
-### [9-Ferramentas para Imagens](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-para-Imagens)  
-### [10-Ferramentas de Inventário](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Invent%C3%A1rio)  
-### [11-Instalador de Modelos e Scripts](https://github.com/dsgoficial/DsgTools/wiki/Instalador-de-Modelos-e-Scripts)
-### [12-Converter Banco de Dados](https://github.com/dsgoficial/DsgTools/wiki/Converter-Banco-de-Dados)
-### [13-Requisitos Mínimos do Plugin DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Requisitos-M%C3%ADnimos-do-Plugin-DSG-Tools)  
+### [8-Ferramentas para Imagens](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-para-Imagens)  
+### [9-Ferramentas de Inventário](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Invent%C3%A1rio)  
+### [10-Instalador de Modelos e Scripts](https://github.com/dsgoficial/DsgTools/wiki/Instalador-de-Modelos-e-Scripts)
+### [11-Converter Banco de Dados](https://github.com/dsgoficial/DsgTools/wiki/Converter-Banco-de-Dados)
+### [12-Requisitos Mínimos do Plugin DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Requisitos-M%C3%ADnimos-do-Plugin-DSG-Tools)  
 
 # Licença
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Esta obra está licenciada como uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Atribuição-NãoComercial-Compartilha Igual 4.0 Internacional</a>.
