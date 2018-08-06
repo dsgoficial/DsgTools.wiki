@@ -32,9 +32,9 @@ Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels pres
 
 Ferramenta que atributa um campo de feição de primitiva do tipo ponto com o valor do pixel correspondente à sua posição de um raster. A ferramenta pode ser utilizada tanto para adquirir um ponto, por meio de um clique em tela, ou (re)atributa um conjunto de pontos que for selecionados dentro de um retângulo criado ao arrastar o mouse segurando o clique esquerdo do mouse e a tecla _SHIFT_. A ferramenta é acionada por meio do botão  ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/set_point_value_from_raster_button.png).
 
-![Capturar Valor do Raster](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/set_point_value_from_raster.gif)
+![Capturar Valor do Raster](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/set_point_value_from_raster.gif)
 
-![Capturar Valor do Raster](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/set_point_value_from_raster_rectangle.gif)
+![Capturar Valor do Raster](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/set_point_value_from_raster_rectangle.gif)
 
 2. **DSGTools: Flip Line Tool**
 
