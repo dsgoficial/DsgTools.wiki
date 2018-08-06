@@ -40,7 +40,7 @@ Ferramenta que atributa um campo de feição de primitiva do tipo ponto com o va
 
 Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/flip_line_tool_button.png).
 
-![Flip Line Tool](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/flip_line_tool.gif)
+![Flip Line Tool](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/flip_line_tool.gif)
 
 3. **DSGTools: Ferramenta de Aquisição a Mão Livre**
 
