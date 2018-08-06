@@ -8,7 +8,7 @@ Welcome to the DsgTools wiki!
 
 [API do DsgTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
 
-## Alterações PREVISTAS para a versão 3.2
+## Alterações da versão 3.2
 
 Visando a constante evolução e otimização das linhas de produção cartográfica, o DSGTools terá novas funcionalidades, melhorias de uso e performance de ferramentas além de correção de _bugs_.
 
