@@ -1,5 +1,3 @@
-Welcome to the DsgTools wiki!
-
 [Versão em PDF do manual (v3.0.8)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.0.8.pdf)
 
 [Versão em PDF do manual (v3.1.0)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.1.pdf)
