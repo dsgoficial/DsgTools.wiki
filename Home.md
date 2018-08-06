@@ -12,8 +12,6 @@ Welcome to the DsgTools wiki!
 
 Visando a constante evolução e otimização das linhas de produção cartográfica, o DSGTools terá novas funcionalidades, melhorias de uso e performance de ferramentas além de correção de _bugs_.
 
-As seguintes ferramentas estão planejadas para disponibilização a partir da versão 3.2 do DSGTools. Algumas delas já estão disponíveis por meio do _branch_ de desenvolvimento: 3.2_dev.
-
 ### Novas funcionalidades
 
 1. **Raster Info Tool**
