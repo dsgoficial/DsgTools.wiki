@@ -12,7 +12,7 @@ O primeiro passo para usar as ferramentas de validação é selecionar o banco d
 
 ![escolhendo um banco.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao2.png)
 
-Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 30 (trinta) processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
+Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 33 (trinta e três) processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
 
 ### Processos Disponíveis
 
