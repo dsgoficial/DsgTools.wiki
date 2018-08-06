@@ -28,7 +28,7 @@
    [7.8-DSGTools: Flip Line Tool](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-flip-line-tool)  
    [7.9-DSGTools: Ferramenta de aquisição com ângulos retos](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-aquisi%C3%A7%C3%A3o-com-%C3%A2ngulos-retos)  
    [7.10-DSGTools: Ferramenta de aquisição de círculos](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-aquisi%C3%A7%C3%A3o-de-c%C3%ADrculos)  
-   [7.11-DSGTools: Free Hand Acquisition](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-free-hand-acquisition)  
+   [7.11-DSGTools: Ferramenta de Aquisição a Mão Livre](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-free-hand-acquisition)  
    [7.12-DSGTools: Ferramenta de inspeção de feições](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-inspe%C3%A7%C3%A3o-de-fei%C3%A7%C3%B5es)  
    [7.13-DSGTools: Inspecionar anterior](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-inspecionar-anterior)  
    [7.14-DSGTools: Inspecionar próximo](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-inspecionar-pr%C3%B3ximo)  
@@ -39,12 +39,11 @@
    [7.19-DSGTools: Visualizador Dinâmico de Histograma](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-dynamic-histogram-viewer)  
    [7.20-DSGTools: Capturar Valor do Raster](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-set-value-from-raster)  
 
-### [8-Ferramentas Militares do DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-Militares-do-DSG-Tools)  
-### [9-Ferramentas para Imagens](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-para-Imagens)  
-### [10-Ferramentas de Inventário](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Invent%C3%A1rio)  
-### [11-Instalador de Modelos e Scripts](https://github.com/dsgoficial/DsgTools/wiki/Instalador-de-Modelos-e-Scripts)
-### [12-Converter Banco de Dados](https://github.com/dsgoficial/DsgTools/wiki/Converter-Banco-de-Dados)
-### [13-Requisitos Mínimos do Plugin DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Requisitos-M%C3%ADnimos-do-Plugin-DSG-Tools)  
+### [8-Ferramentas para Imagens](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-para-Imagens)  
+### [9-Ferramentas de Inventário](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Invent%C3%A1rio)  
+### [10-Instalador de Modelos e Scripts](https://github.com/dsgoficial/DsgTools/wiki/Instalador-de-Modelos-e-Scripts)
+### [11-Converter Banco de Dados](https://github.com/dsgoficial/DsgTools/wiki/Converter-Banco-de-Dados)
+### [12-Requisitos Mínimos do Plugin DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Requisitos-M%C3%ADnimos-do-Plugin-DSG-Tools)  
 
 # Licença
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Esta obra está licenciada como uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Atribuição-NãoComercial-Compartilha Igual 4.0 Internacional</a>.
