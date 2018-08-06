@@ -12,27 +12,27 @@ Visando a constante evolução e otimização das linhas de produção cartográ
 
 ### Novas funcionalidades
 
-1. **Raster Info Tool**
+1. **Ferramenta de Informação de Raster**
 
 Ferramentas que interage com layers Raster carregadas em canvas.
 
-1.1 **DSGTools: Band tool**
+1.1 **DSGTools: Informação das Bandas no Cursor do Mouse**
 
-Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster escolhido. Para ativá-la, basta acessá-la na barra de ferramentas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/band_tooltip_button.png).
+Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster escolhido. Para ativá-la, basta acessá-la na barra de ferramentas por meio da `Informação das Bandas no Cursor do Mouse`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/band_tooltip_button.png).
 
-![Band tool](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/band_tool.gif)
+![Informação das Bandas no Cursor do Mouse](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/band_tool.gif)
 
-1.2 **DSGTools: Dynamic histogram view**
+1.2 **DSGTools: Visualizador Dinâmico de Histograma**
 
-Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels presentes no presente quadro de visualização. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Raster Info Tool`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/dynamic_histogram_view_button.png).
+Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels presentes no presente quadro de visualização. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Visualizador Dinâmico de Histograma`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/dynamic_histogram_view_button.png).
 
-![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view.gif)
+![Visualizador Dinâmico de Histograma](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view.gif)
 
-1.3 **DSGTools: Set Point Value From Raster**
+1.3 **DSGTools: Capturar Valor do Raster**
 
 Ferramenta que atributa um campo de feição de primitiva do tipo ponto com o valor do pixel correspondente à sua posição de um raster. A ferramenta pode ser utilizada tanto para adquirir um ponto - por meio de um clique em tela -, ou (re)atributa um conjunto de pontos que for selecionados dentro de uma _bounding box_ criada ao arrastar o mouse e segurando o clique esquerdo do mouse ao se segura a tecla _SHIFT_. A ferramenta é acionada por meio do botão  ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/set_point_value_from_raster_button.png).
 
-![Dynamic histogram view](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/set_point_value_from_raster.gif)
+![Capturar Valor do Raster](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/set_point_value_from_raster.gif)
 
 2. **DSGTools: Flip Line Tool**
 
@@ -40,15 +40,15 @@ Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta fer
 
 ![Flip Line Tool](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/flip_line_tool.gif)
 
-3. **DSGTools: Free Hand Acquisistion**
+3. **DSGTools: Ferramenta de Aquisição a Mão Livre**
 
 A fim de facilitar a aquisição de novas feições, esta nova ferramenta, desenvolvida pelo contribuidor Jossan Costa ([@jossanCosta](https://github.com/jossanCosta)), adquire feições a partir do movimento do mouse, sem a necessidade de cliques. Para utilizá-la, basta, após iniciar o modo de edição da camada a ter a feição adquirida, clicar em ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/free_hand_acquisition_button.png).
 
-![Free Hand Acquisition](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition.gif)
+![Ferramenta de Aquisição a Mão Livre](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition.gif)
 
-4. **DSGTools: Validation Toolbox**
+4. **Novos Processos de Validação**
 
-Dois novos processos foram adicionados à Caixa de Validação do DSGTools: `Criar Nós da Rede` e `Verificar Direcionamento de Rede`. Os dois processos foram modelados para que, de forma harmoniosa, executem a validação topóligica de redes hidrológicas, incluindo o seu direcionamento.
+Três novos processos foram adicionados à Caixa de Validação do DSGTools: `Criar Nós da Rede`, `Verificar Direcionamento de Rede` e `Identificar Ângulos Fora dos Limites na Cobertura Terrestre`. Os dois primeiros processos foram modelados para que, de forma harmoniosa, executem a validação topóligica de redes hidrológicas, incluindo o seu direcionamento.
 
 4.1 **Criar Nós da Rede**
 
@@ -81,6 +81,16 @@ Paramâmetros do processo:
 - `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
 
 ![Direcionamento de rede hidrográfica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog_preview/network_directioning.gif)
+
+4.3 **Identificar Ângulos Fora dos Limites na Cobertura Terrestre**
+
+Processo que identifica pequenos ângulos em camadas que compõem a cobertura terrestre. Relaciona camadas de polígonos com linhas.
+
+Paramâmetros do processo:
+
+- `Classes`: camadas a serem verificadas. São exibidas somente as camadas de primitiva do tipo linha e polígono;
+- `Angle`: limiar angular mínimo. Qualquer ângulo menor que esse valor é marcado como flag.
+
 
 ### Melhorias
 
