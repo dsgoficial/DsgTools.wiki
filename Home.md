@@ -26,7 +26,7 @@ Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster esco
 
 Ferramenta que, quando ativada, ajusta o histograma de acordo com os pixels presentes no presente quadro de visualização. Para ativá-la, basta acessá-la na barra de tarefas por meio da `Visualizador Dinâmico de Histograma`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/dynamic_histogram_view_button.png).
 
-![Visualizador Dinâmico de Histograma](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/dynamic_histogram_view.gif)
+![Visualizador Dinâmico de Histograma](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/dynamic_histogram_view.gif)
 
 1.3 **DSGTools: Capturar Valor do Raster**
 
