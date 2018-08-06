@@ -46,7 +46,9 @@ Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta fer
 
 A fim de facilitar a aquisição de novas feições, esta nova ferramenta, desenvolvida pelo contribuidor Jossan Costa ([@jossanCosta](https://github.com/jossanCosta)), adquire feições a partir do movimento do mouse, sem a necessidade de cliques. Para utilizá-la, basta, após iniciar o modo de edição da camada a ter a feição adquirida, clicar em ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/free_hand_acquisition_button.png).
 
-![Ferramenta de Aquisição a Mão Livre](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/free_hand_acquisition.gif)
+![Ferramenta de Aquisição a Mão Livre](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/free_hand_acquisition_with_line.gif)
+
+![Ferramenta de Aquisição a Mão Livre](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/free_hand_acquisition.gif)
 
 4. **Novos Processos de Validação**
 
