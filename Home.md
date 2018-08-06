@@ -103,16 +103,16 @@ Paramâmetros do processo:
 
 ![Ferramenta de seleção genérica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog_preview/network_directioning.gif)
 
-2. **Validation Toolbox**
+2. **Caixa de Ferramentas de Validação**
 
 + **Identificar Pontas Livres**: processo possui o parâmetro "Raio de busca" marcado como opcional;
 + **Filtro de flags dos processos de validação**: o filtro permite filtragem por processo **e** classe;
 + **Checar Regras Espaciais**: processo permite o não preenchimento da cardinalidade da regra (há casos em que a ocorrência da regra independe da cardinalidade); e
 + **Log de processos de validação**: o log exposto no QGIS foi alterado e faz parte do log apresentado no histórico e o histórico pode ser filtrado por usuário (que executou o processo).
 
-3. **Options**
+3. **Opções**
 
-Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Genérica` e `DSGTools: Free Hand Acquisistion` definidos acessando `Ferramentas DSG` > `Options`.
+Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Genérica` e `DSGTools: Aquisição a Mão Livre` definidos acessando `Ferramentas DSG` > `Opções`.
 
 ## Alterações da versão 3.1
 
