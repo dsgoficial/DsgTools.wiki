@@ -1015,7 +1015,7 @@ O comportamento de seleção e abertura de formulários segue a prioridade Ponto
 
 ![menu de contexto aberto para a seleção de feições.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/generic_selection1.png)
 
-## DSGTools: Flip Line Tool
+## DSGTools: Ferramenta de Inversão de Linhas
 
 Ferramenta criada para a inversão do sentido de linhas. A ferramenta pode ser utilizada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/flip_line_tool_button.png).
 

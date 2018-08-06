@@ -33,7 +33,7 @@
 \contentsline {subsection}{\numberline {7.5}Linha Cotadora}{110}{subsection.7.5}
 \contentsline {subsection}{\numberline {7.6}Visualizador de Codelist e Valores}{113}{subsection.7.6}
 \contentsline {subsection}{\numberline {7.7}DSGTools: Seletor Gen\IeC {\'e}rico}{113}{subsection.7.7}
-\contentsline {subsection}{\numberline {7.8}DSGTools: Flip Line Tool}{115}{subsection.7.8}
+\contentsline {subsection}{\numberline {7.8}DSGTools: Ferramenta de Invers\IeC {\~a}o de Linhas}{115}{subsection.7.8}
 \contentsline {subsection}{\numberline {7.9}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o com \IeC {\^a}ngulos retos}{116}{subsection.7.9}
 \contentsline {subsection}{\numberline {7.10}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o de c\IeC {\'\i }rculos}{118}{subsection.7.10}
 \contentsline {subsection}{\numberline {7.11}DSGTools: Free Hand Acquisition}{119}{subsection.7.11}
