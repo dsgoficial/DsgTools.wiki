@@ -20,7 +20,7 @@ Ferramentas que interage com layers Raster carregadas em canvas.
 
 Ferramenta que, quando ativada, expõe o(s) valor(es) de banda(s) do raster escolhido. Para ativá-la, basta acessá-la na barra de ferramentas por meio da `Informação das Bandas no Cursor do Mouse`, clicando no ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/band_tooltip_button.png).
 
-![Informação das Bandas no Cursor do Mouse](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/band_tool.gif)
+![Informação das Bandas no Cursor do Mouse](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/band_tool.gif)
 
 1.2 **DSGTools: Visualizador Dinâmico de Histograma**
 
