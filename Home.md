@@ -34,6 +34,8 @@ Ferramenta que atributa um campo de feição de primitiva do tipo ponto com o va
 
 ![Capturar Valor do Raster](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/set_point_value_from_raster.gif)
 
+![Capturar Valor do Raster](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog_preview/set_point_value_from_raster_rectangle.gif)
+
 2. **DSGTools: Flip Line Tool**
 
 Ferramenta utilizada para a inversão do sentido de aquisição linhas. Esta ferramenta age sobre as linhas selecionadas, sendo ativada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/changelog_preview/flip_line_tool_button.png).
