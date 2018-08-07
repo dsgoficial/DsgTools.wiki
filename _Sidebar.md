@@ -45,6 +45,8 @@
 ### [11-Converter Banco de Dados](https://github.com/dsgoficial/DsgTools/wiki/Converter-Banco-de-Dados)
 ### [12-Requisitos Mínimos do Plugin DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Requisitos-M%C3%ADnimos-do-Plugin-DSG-Tools)  
 
+### [Changelogs](https://github.com/dsgoficial/DsgTools/wiki/Changelogs)
+
 # Licença
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Esta obra está licenciada como uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Atribuição-NãoComercial-Compartilha Igual 4.0 Internacional</a>.
 
