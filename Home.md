@@ -118,6 +118,14 @@ Paramâmetros do processo:
 
 Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Genérica` e `DSGTools: Aquisição a Mão Livre` definidos acessando `Ferramentas DSG` > `Opções`.
 
+3. **Ferramenta de Aquisição em Ângulos Retos**
+
++ **Perímetro em tempo real**: a ferramenta agora mostra comprimento em tempo real da aresta que está sendo digitalizada;
++ **Rubberband melhorado**: o rubberband agora já mostra a pré-visualização da figura fechada;
++ **Rubberband mostra construção inválida de polígono**: a ferramenta avisa pela cor do __rubberband__ quando o usuário tenta fechar uma figura que não está válida.
+
+![Novo comportamento da ferramenta de aquisição em ângulos retos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog/new_right_angle.gif)
+
 ## Alterações da versão 3.1
 
 *Acompanhando as melhorias no QGIS, o DSGTools agora possui versão mínima 2.18*
