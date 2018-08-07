@@ -6,13 +6,6 @@ No vídeo abaixo mostramos o processo de instalação e a visão geral do plugin
 
 [![Visão Geral](http://img.youtube.com/vi/nrR3AQWPWWs/0.jpg)](http://www.youtube.com/watch?v=nrR3AQWPWWs)
 
-Este é o manual de uso do plugin DsgTools. Caso queira, todo o conteúdo é disponibilizado online por meio do endereço eletrônico [https://github.com/dsgoficial/DsgTools/wiki](https://github.com/dsgoficial/DsgTools/wiki). Abaixo, os links para o PDF atualizado e API do plugin.
-
-_Obs.: neste manual, imagens sem legenda são hiperlinks para vídeos._
-
- 
-
-
 [Versão em PDF do manual (v3.0.8)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.0.8.pdf)
 
 [Versão em PDF do manual (v3.1.0)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.1.pdf)
@@ -465,7 +458,7 @@ O primeiro passo para usar as ferramentas de validação é selecionar o banco d
 
 ![escolhendo um banco.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao2.png)
 
-Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 30 (trinta) processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
+Com a seleção do banco de dados desejado é possível ver a lista de processos disponíveis. Atualmente existem 33 (trinta e três) processos disponíveis. Na próxima seção serão analisados, em detalhes, cada um desses processos.
 
 ### Processos Disponíveis
 
@@ -1085,17 +1078,17 @@ Na figura a seguir, vemos um exemplo de uso ao se medir se a construção em que
 
 É o botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_area_minima.png) da ferramenta `DSGTools: Ferramenta de Área Mínima`.
 
-## DSGTools: Raster Information Tool
+## DSGTools: Ferramenta de Informação de Raster
 
-Ferramenta criada com o intuito de facilitar etapas da produção cartográfica de dados geoespaciais vetoriais com o suporte de insumos do tipo raster. Ela é composta por 3 funcionalidades: `Band Tooltip`, `Dynamic Histogram Viewer` e o `Set Value From Raster`. Ativável pelo botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/raster_information_tool.png).
+Ferramenta criada com o intuito de facilitar etapas da produção cartográfica de dados geoespaciais vetoriais com o suporte de insumos do tipo raster. Ela é composta por 3 funcionalidades: `Mostrar Informação de Bandas no Cursor do Mouse`, `Visualizador Dinâmico de Histograma` e o `Capturar Valor do Raster`. Ativável pelo botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/raster_information_tool.png).
 
-## DSGTools: Band Tooltip
+## DSGTools: Mostrar Informação de Bandas no Cursor do Mouse
 
 Ferramenta que exibe o valor de banda como *tooltip* de acordo com a posição do *mouse* em *canvas*. No caso de *rasters* com mais de uma banda, apenas o valor da primeira banda é exposto. Ativável por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/band_tooltip_button.png).
 
 ![informação de banda sendo mostrada na posição do mouse.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/band_tooltip1.png)
 
-## DSGTools: Dynamic Histogram Viewer
+## DSGTools: Visualizador Dinâmico de Histograma
 
 Ferramenta que ajusta a visualização do raster em tela de acordo com o histograma dos *pixels* em tela.  Ativável por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/dynamic_histogram_view_button.png).
 
@@ -1103,13 +1096,13 @@ Ferramenta que ajusta a visualização do raster em tela de acordo com o histogr
 
 ![após de ativar a ferramenta.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/dynamic_histogram_view2.png)
 
-## DSGTools: Set Value From Raster
+## DSGTools: Capturar Valor do Raster
 
 Adquire feições de primitiva do tipo ponto populando um de seus atributos com o valor de *pixel* do *raster* equivalente à sua posição. Há a possibilidade de definir a precisão do valor a ser capturado de acordo com as configurações em `Options`, menu de configuração de parâmetros do **_DSGTools_**.
 
-![configuração da ferramenta `DSGTools: Set Value From Raster`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster_options.png)
+![configuração da ferramenta `DSGTools: Capturar Valor do Raster`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster_options.png)
 
-Para utilizar a ferramenta `DSGTools: Set Value From Raster` deve-se:
+Para utilizar a ferramenta `DSGTools: Capturar Valor do Raster` deve-se:
 
 1. tornar a camada da qual deseja-se adicionar a feição no ```Painel de Camadas``` do QGIS, de modo a torná-la ativa;
 2. ativar a ferramenta por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster_button.png);

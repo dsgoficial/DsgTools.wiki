@@ -49,7 +49,7 @@ dirImg = dirBaseLocal + r'imagens/'
 latex_name = os.path.abspath(md_dir_out).split('.md')[0] + '.tex'
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 #gifDict = dict() # dicionário de .GIF no texto
-GIT_CHANGE_LOG_TITLE = '## Alterações PREVISTAS para a versão 3.2' # se preenchido, removerá o changelog da Intro do PDF
+GIT_CHANGE_LOG_TITLE = '## Alterações da versão 3.2' # se preenchido, removerá o changelog da Intro do PDF
 VERSAO_DSG_TOOLS = '3.2'
 DATA_EDICAO_MANUAL = '30 de julho de 2018'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
@@ -58,7 +58,7 @@ EQUIPE_EDICAO_MANUAL = '1º Ten Borba e 1º Ten Esperidião' # '\\' = nova linha
 
 print '\nConsolidação de arquivos Markdown iniciada.\n'
 
-with open(md_dir, 'wb') as out:      
+with open(md_dir, 'wb') as out:
     for i in range(1, len(dict_capt)): # pular a Home
         # estruturar os começos de capítulo de acordo com o nome do arquivo
         out.write('\n# %s\n' % dict_capt[i].split('.')[0].replace('-', ' '))
