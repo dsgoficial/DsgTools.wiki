@@ -1,1 +1,1 @@
-Old changelogs
+[Changelog 3.1](https://github.com/dsgoficial/DsgTools/wiki/Changelog-3.1)
