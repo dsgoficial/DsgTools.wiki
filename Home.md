@@ -118,7 +118,9 @@ Paramâmetros do processo:
 
 Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Genérica` e `DSGTools: Aquisição a Mão Livre` definidos acessando `Ferramentas DSG` > `Opções`.
 
-3. **Ferramenta de Aquisição em Ângulos Retos**
+4. **Ferramenta de Aquisição em Ângulos Retos**
+
+As seguintes melhorias foram desenvolvidas pelo contribuidor Ronaldo Martins ([@ronaldomsjr](https://github.com/ronaldomsjr)):
 
 + **Perímetro em tempo real**: a ferramenta agora mostra comprimento em tempo real da aresta que está sendo digitalizada;
 + **Rubberband melhorado**: o rubberband agora já mostra a pré-visualização da figura fechada;
