@@ -84,7 +84,7 @@ Paramâmetros do processo:
 - `Reference and Water Body Layers`: camada de referência dos limites representados no conjunto de dados a serem validados (normalmente é a moldura) e todas as camadas que possuem feições representativas de corpos d'água que se relacionam com a rede; e
 - `Sink Layer`: camada que contém os _sumidouros_ e _vertedouros_ da rede.
 
-![Direcionamento de rede hidrográfica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog_preview/network_directioning.gif)
+![Direcionamento de rede hidrográfica](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/network_directioning.gif)
 
 4.3 **Identificar Ângulos Fora dos Limites na Cobertura Terrestre**
 
