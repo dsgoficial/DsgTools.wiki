@@ -54,7 +54,7 @@ VERSAO_DSG_TOOLS = '3.2'
 DATA_EDICAO_MANUAL = '30 de julho de 2018'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
 VERSAO_QGIS_SUPORTE = '2.18'
-EQUIPE_EDICAO_MANUAL = '1º Ten Borba e 1º Ten Esperidião' # '\\' = nova linha - não esquecer de escape
+EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio e 1º Ten Borba \\\\ 1º Ten Esperidião' # '\\' = nova linha - não esquecer de escape
 
 print '\nConsolidação de arquivos Markdown iniciada.\n'
 

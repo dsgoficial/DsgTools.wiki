@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.18 (TeX Live 2017/Debian) (preloaded format=pdflatex 2018.6.13)  7 AUG 2018 12:38
+This is pdfTeX, Version 3.14159265-2.6-1.40.18 (TeX Live 2017/Debian) (preloaded format=pdflatex 2018.6.13)  7 AUG 2018 13:35
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -542,22 +542,22 @@ al_dsg_tools/DsgTools.wiki/scripts_conversao_pdf/../imagens/licenca_small.png>]
 
 (./Manual_DSG_Tools.toc [2] [3]
 Overfull \hbox (1.58777pt too wide) detected at line 49
- []\OT1/cmss/bx/n/12 125
+ []\OT1/cmss/bx/n/12 124
  []
 
 
 Overfull \hbox (1.58777pt too wide) detected at line 50
- []\OT1/cmss/bx/n/12 126
+ []\OT1/cmss/bx/n/12 125
  []
 
 
 Overfull \hbox (1.58777pt too wide) detected at line 51
- []\OT1/cmss/bx/n/12 132
+ []\OT1/cmss/bx/n/12 131
  []
 
 
 Overfull \hbox (1.58777pt too wide) detected at line 52
- []\OT1/cmss/bx/n/12 132
+ []\OT1/cmss/bx/n/12 131
  []
 
 )
@@ -3178,16 +3178,13 @@ Package atveryend Info: Empty hook `AtEndAfterFileList' on input line 3015.
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 3015.
  ) 
 Here is how much of TeX's memory you used:
- 11253 strings out of 492982
- 266178 string characters out of 6134896
- 334284 words of memory out of 5000000
- 14099 multiletter control sequences out of 15000+600000
+ 11249 strings out of 492982
+ 266054 string characters out of 6134896
+ 334349 words of memory out of 5000000
+ 14095 multiletter control sequences out of 15000+600000
  12030 words of font info for 42 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  43i,18n,62p,8957b,641s stack positions out of 5000i,500n,10000p,200000b,80000s
@@ -3204,7 +3201,7 @@ public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
 ts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
 cmti12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12
 .pfb>
-Output written on Manual_DSG_Tools.pdf (134 pages, 12900894 bytes).
+Output written on Manual_DSG_Tools.pdf (134 pages, 12901108 bytes).
 PDF statistics:
  1395 PDF objects out of 1440 (max. 8388607)
  1032 compressed objects within 11 object streams
