@@ -124,7 +124,7 @@ Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Gen�
 + **Rubberband melhorado**: o rubberband agora já mostra a pré-visualização da figura fechada;
 + **Rubberband mostra construção inválida de polígono**: a ferramenta avisa pela cor do __rubberband__ quando o usuário tenta fechar uma figura que não está válida.
 
-![Novo comportamento da ferramenta de aquisição em ângulos retos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gif/changelog/new_right_angle.gif)
+![Novo comportamento da ferramenta de aquisição em ângulos retos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/new_right_angle.gif)
 
 ## Alterações da versão 3.1
 
