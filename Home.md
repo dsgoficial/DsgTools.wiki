@@ -122,7 +122,7 @@ Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Gen�
 
 As seguintes melhorias foram desenvolvidas pelo contribuidor Ronaldo Martins ([@ronaldomsjr](https://github.com/ronaldomsjr)):
 
-+ **Perímetro em tempo real**: a ferramenta agora mostra comprimento em tempo real da aresta que está sendo digitalizada;
++ **Comprimento da aresta em tempo real**: a ferramenta agora mostra comprimento em tempo real da aresta que está sendo digitalizada;
 + **_Rubberband_ melhorado**: o rubberband agora já mostra a pré-visualização da figura fechada;
 + **_Rubberband_ mostra construção inválida de polígono**: a ferramenta avisa pela cor do _rubberband_ quando o usuário tenta fechar uma figura que não está válida.
 
