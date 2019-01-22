@@ -22,16 +22,6 @@ Da mesma forma como a seleção de bancos de dados, a seleção de categorias e 
 
 ![camadas carregadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/4-ferramentas_de_camadas/camadas5.png)
 
-## Carregar estrutura auxiliar
+## Criar moldura
 
-Esta ferramenta permite que ajustes de cobertura terrestres sejam carregados como camadas no QGIS para que o operador possa realizar a aquisição de centróides e linhas delimitadoras. Ao ser selecionado, o usuário verá a seguinte caixa de diálogo:
-
-![carregando estrutura auxiliar.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/4-ferramentas_de_camadas/camadas6.png)
-
-Basta selecionar o banco desejado e caso haja um ajuste de cobertura definido para ele será possível vê-lo como na figura mostrada a seguir.
-
-![mostrando ajuste de cobertura terrestre.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/4-ferramentas_de_camadas/camadas7.png)
-
-Clicando-se em `OK`, o DsgTools carregará as estruturas auxiliares, conforme a figura 52.
-
-![estruturas auxiliares carregada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/4-ferramentas_de_camadas/camadas8.png)
+Permite a criação de camadas de moldura (camadas que definem os limites de acordo com subdivisões bem definidas - e.g. MI).

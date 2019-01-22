@@ -4,7 +4,7 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 
 ## Criar PostGIS
 
-_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DsgTools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não serão traduzidas adequadamente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
+_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSGTools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não serão traduzidas adequadamente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
 
 A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 
@@ -28,7 +28,7 @@ A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 
 ## Criação de Banco de Dados em Lote
 
-Visando os grandes produtores de geoinformação o DsgTools permite a criação de bancos de dados em lote, como se pode ver na figura abaixo, facilitando a criação de bancos para grandes projetos.
+Visando os grandes produtores de geoinformação o DSGTools permite a criação de bancos de dados em lote, como se pode ver na figura abaixo, facilitando a criação de bancos para grandes projetos.
 
 ![criação de um lote de bancos de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/4-ferramentas_de_bd.png)
 
@@ -72,10 +72,9 @@ Além disso, a conversão oferece mais opções de conversão: saídas em Geopac
 
 _Driver_ atualmente suportados:
 
-Leitura | _Shapefile_, Geopackage, PostGIS, SpatiaLite
----------------------
-Escrita | _Shapefile_, Geopackage, **PostGIS**, **SpatiaLite**
----------------------
+Leitura | Escrita
+--------|-------------
+_Shapefile_, Geopackage, PostGIS, SpatiaLite | _Shapefile_, Geopackage, **PostGIS**, **SpatiaLite**
 
 Na tabela acima, os *drivers* em negrito permitem a criação de bancos como *output*.
 
