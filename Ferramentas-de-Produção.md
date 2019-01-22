@@ -485,7 +485,7 @@ O próximo vídeo mostra como realizar a manipulação de feições complexas. E
 
 [![criando de feições complexas pelo DsgTools.](http://img.youtube.com/vi/8TqNY5XYg_Q/0.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
 
-O plugin DsgTools permite a manipulação de feições complexas. Esta ferramenta pode ser acessada conforme a figura abaixo (além de `Ferramentas DSG` > `Ferramentas de Produção` > `Construir estruturas complexas`).
+O plugin DsgTools permite a manipulação de feições complexas. Esta ferramenta pode ser acessada conforme a figura abaixo (além de `DSGTools` > `Ferramentas de Produção` > `Construir estruturas complexas`).
 
 ![acessando a ferramenta de manipulação de feições complexas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao42.png)
 

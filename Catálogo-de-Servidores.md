@@ -11,7 +11,7 @@ Aqui é possível ver um vídeo mostrando como realizar a configuração de serv
 
 Para se iniciar o uso do plugin os servidores de banco de dados devem ser catalogados. Este catálogo é feito no menu:
 
-`Ferramentas DSG` > `Catálogo de Servidores` > `Configurar Servidor`
+`DSGTools` > `Catálogo de Servidores` > `Configurar Servidor`
 
 A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar ( `Adicionar` ), remover ( `Remover` ), editar ( `Editar` ) e testar ( `Testar` ) uma nova conexão.
 
@@ -27,7 +27,7 @@ Quando configurado, o servidor aparecerá na lista de servidores conforme a imag
 
 ## Gerenciar bancos de dados de um servidor
 
-Por meio desta ferramenta, um administrador de bancos de dados pode gerir bancos de dados criados _ou não_ pelo DsgTools, clicando em `Ferramentas DSG` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
+Por meio desta ferramenta, um administrador de bancos de dados pode gerir bancos de dados criados _ou não_ pelo DsgTools, clicando em `DSGTools` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
 
 ![ferramenta de gestão de bancos de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
 

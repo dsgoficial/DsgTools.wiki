@@ -118,7 +118,7 @@ Paramâmetros do processo:
 
 3. **Opções**
 
-Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Genérica` e `DSGTools: Aquisição a Mão Livre` definidos acessando `Ferramentas DSG` > `Opções`.
+Agora alguns parâmetros das ferramentas `DSGTools: Ferramenta de Seleção Genérica` e `DSGTools: Aquisição a Mão Livre` definidos acessando `DSGTools` > `Opções`.
 
 4. **Ferramenta de Aquisição em Ângulos Retos**
 

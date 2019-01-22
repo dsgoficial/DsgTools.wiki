@@ -50,7 +50,7 @@ Aqui é possível ver um vídeo mostrando como realizar a configuração de serv
 
 Para se iniciar o uso do plugin os servidores de banco de dados devem ser catalogados. Este catálogo é feito no menu:
 
-`Ferramentas DSG` > `Catálogo de Servidores` > `Configurar Servidor`
+`DSGTools` > `Catálogo de Servidores` > `Configurar Servidor`
 
 A janela a seguir é onde são listados os servidores configurados. É possivel se adicionar ( `Adicionar` ), remover ( `Remover` ), editar ( `Editar` ) e testar ( `Testar` ) uma nova conexão.
 
@@ -66,7 +66,7 @@ Quando configurado, o servidor aparecerá na lista de servidores conforme a imag
 
 ## Gerenciar bancos de dados de um servidor
 
-Por meio desta ferramenta, um administrador de bancos de dados pode gerir bancos de dados criados _ou não_ pelo DsgTools, clicando em `Ferramentas DSG` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
+Por meio desta ferramenta, um administrador de bancos de dados pode gerir bancos de dados criados _ou não_ pelo DsgTools, clicando em `DSGTools` > `Catálogo de Servidores` > `Gerenciar bancos de dados de um servidor` . A figura 5 mostra o estado inicial da ferramenta.
 
 ![ferramenta de gestão de bancos de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/5-catalogo_de_servidores.png)
 
@@ -931,7 +931,7 @@ O próximo vídeo mostra como realizar a manipulação de feições complexas. E
 
 [![criando de feições complexas pelo DsgTools.](http://img.youtube.com/vi/8TqNY5XYg_Q/0.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
 
-O plugin DsgTools permite a manipulação de feições complexas. Esta ferramenta pode ser acessada conforme a figura abaixo (além de `Ferramentas DSG` > `Ferramentas de Produção` > `Construir estruturas complexas`).
+O plugin DsgTools permite a manipulação de feições complexas. Esta ferramenta pode ser acessada conforme a figura abaixo (além de `DSGTools` > `Ferramentas de Produção` > `Construir estruturas complexas`).
 
 ![acessando a ferramenta de manipulação de feições complexas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao42.png)
 
