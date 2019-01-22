@@ -25,7 +25,8 @@ Pré-requisitos:
 dict_capt = {
     # 0 : "_Sidebar.md", # ignorada
     0 : "Home.md",
-    1 : "Introdução.md",
+    1 : "Ferramentas-de-Servidor.md",
+    2 : "Introdução.md",
     2 : "Requisitos-Mínimos-do-Plugin-DSG-Tools.md",    
     3 : "Catálogo-de-Servidores.md",
     4 : "Ferramentas-de-Banco-de-Dados.md",

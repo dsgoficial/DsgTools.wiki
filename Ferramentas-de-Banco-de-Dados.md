@@ -63,3 +63,20 @@ Como resultado do exemplo da figura será criado os seguintes bancos de dados:
                     projeto_ram2_2016
 	    
                     projeto_ram3_2016
+
+## Converter banco de dados
+
+A ferramenta de conversão de banco de dados foi reestruturada para o QGIS 3.0. Esta ferramenta permite a filtragem de quais camadas devem ser convertidas, assim como um filtro por meio de expressão pode ser aplicado além das opções de filtro espacial: _buffer_ e _clip_.
+
+Além disso, a conversão oferece mais opções de conversão: saídas em Geopackage e a incorporação de da criação de bancos PostGIS e SpatiaLite. O processo é rodado em _task_ secundária, o que implica na possibilidade do usuário continuar o trabalho, __desde que não altere as fontes de dados a serem trabalhadas pelo módulo de conversão__.
+
+_Driver_ atualmente suportados:
+
+Leitura | _Shapefile_, Geopackage, PostGIS, SpatiaLite
+---------------------
+Escrita | _Shapefile_, Geopackage, **PostGIS**, **SpatiaLite**
+---------------------
+
+Na tabela acima, os *drivers* em negrito permitem a criação de bancos como *output*.
+
+Por enquanto há apenas o suporte para a conversão entre modelos EDGV de mesma versão (conversão simples).
