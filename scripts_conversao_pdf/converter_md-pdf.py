@@ -26,15 +26,14 @@ dict_capt = {
     # 0 : "_Sidebar.md", # ignorada
     0 : "Home.md",
     1 : "Ferramentas-de-Servidor.md",
-    2 : "Introdução.md",
-    2 : "Requisitos-Mínimos-do-Plugin-DSG-Tools.md",    
-    3 : "Catálogo-de-Servidores.md",
+    2 : "DSGTools:-Provedor-de-Algoritmos.md",
+    12 : "Introdução.md",
+    3 : "Requisitos-Mínimos-do-Plugin-DSG-Tools.md",
     4 : "Ferramentas-de-Banco-de-Dados.md",
     5 : "Ferramentas-de-Camadas.md",
     6 : "BDGEx.md",
     7 : "Ferramentas-de-Produção.md",
     8 : "Ferramentas-para-Imagens.md",
-    9 : "Ferramentas-de-Inventário.md",
     10 : "Instalador-de-Modelos-e-Scripts.md",
     11 : "Converter-Banco-de-Dados.md"    
 }
