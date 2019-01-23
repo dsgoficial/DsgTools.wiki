@@ -330,13 +330,121 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Camada de entrada | Camada vetorial | Não | Camada a ser dissolvida.
+Camada de entrada | Camada vetorial | Não | Camada a ser limpa.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Raio de atração (_snap_) | Real | Não | Área máxima para que uma feição possa ser dissolvida a outra adjacente.
-Área mínima | Real | Não | Área máxima para que uma feição possa ser dissolvida a outra adjacente.
+Raio de atração (_snap_) | Real | Não | Distância entre as feições para que sejam coladas/atraídas.
+Área mínima | Real | Não | Área mínima para que o polígono seja considerado pelo GRASS (áreas menores que este parâmetro serão eliminadas).
 
-Resumindo, problemas como os presentes na figura a seguir são resolvidos automaticamente gerando os resultados presentes na figura posterior.
+Problemas como os presentes na figura a seguir poderão ser resolvidos automaticamente gerando os resultados presentes na figura posterior.
 
 ![feições que apresentam inconsistências.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao23.png)
 
 ![feições da figura anterior após a aplicação do processo `Limpar geometrias`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao23_resultados.png)
+
+### Remover geometrias vazias e atualizar camadas
+
+Remove feições registradas na camada associadas a uma geometria vazia.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camada de entrada | Camada vetorial | Não | Camada a ter a geometria de suas feições avaliadas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+
+### Seccionar linhas com linhas
+
+Quebra feições do tipo linha com outras da mesma camada que se tocam (forma um nó na interseção).
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camada de entrada | Camada vetorial | Não | Camada a ter a geometria de suas feições avaliadas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Raio de atração (_snap_) | Real | Não | Distância entre as feições para que sejam consideradas conectadas.
+
+### _Snap_ hierárquico entre camadas
+
+<DESCRICAO!>
+
+<PARAMETROS!>
+
+### Unir linhas com mesmo conjunto de atributos
+
+Une linhas adjacentes que compartilham um mesmo conjunto de atributos. Por padrão somente linhas conectadas a 1 (uma) e somente 1 (uma) outra linha. Há a possibilidade do usuário definir se o algoritmo analisará casos em que mais de 2 (duas) linhas se encontram (ignorar a contrução de rede).
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camada de entrada | Camada vetorial | Não | Camada a ser dissolvida.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Campos a ignorar | Lista de atributos | Sim | Atributos que devem ser ignorados pelo algoritmo quando for comparar as feições.
+Ignorar campos virtuais | Booleano | Não | Indica se o algoritmo deve levar atributos virtuais gerados pelo usuário em consideração quando for comparar feições.
+Ignorar campos de chaves primárias | Booleano | Não | Indica se o algoritmo deve levar atributos usados como chaves primárias (e.g. ID) gerados pelo usuário em consideração quando for comparar feições.
+Ignorar construção de rede | Booleano | Não | Indica se o algoritmo irá analisar casos em que mais de 2 (duas) linhas se encontram.
+
+## Processos de Rede
+
+### Ajustar conectividade de rede
+
+Identifica pontas soltas e as une dentro de uma mesma camada (garante a conectividade da rede).
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camada de entrada | Camada vetorial | Não | Camada a ser dissolvida.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Raio de atração (_snap_) | Real | Não | Distância entre as feições para que sejam consideradas conectadas.
+
+### Criar nós de rede de drenagem
+
+Identifica e cria os nós de uma rede de drenagem.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camada de rede | Camada vetorial | Não | Camada do tipo linha que possui as feições da rede a ter os nós criados.
+Campos a ignorar | Lista de atributos | Sim | Atributos que devem ser ignorados pelo algoritmo quando for comparar as feições sob o aspecto de continuidade da rede.
+Ignorar campos virtuais | Booleano | Não | Indica se o algoritmo deve levar atributos virtuais gerados pelo usuário em consideração quando for comparar feições sob o aspecto de continuidade da rede.
+Ignorar campos de chaves primárias | Booleano | Não | Indica se o algoritmo deve levar atributos usados como chaves primárias (e.g. ID) gerados pelo usuário em consideração quando for comparar feições sob o aspecto de continuidade da rede.
+Camada de referência | Camada vetorial | Não | Camada de limites da região a ser analisada.
+Camada de nascentes | Camada vetorial | Sim | Camada de pontos representativos de nascentes de água.
+Camada de sumidouros | Camada vetorial | Sim | Camada de pontos representativos de sumidouros de água.
+Camadas de corpos d'água | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que possuem feições de corpos d'água.
+Camada de vala | Camada vetorial | Sim | Camada do tipo linha de valas (verificar EDGV).
+Raio de atração (_snap_) | Real | Não | Distância entre as feições para que sejam consideradas conectadas.
+Camada de nós da rede | Camada vetorial | Não | Camada do tipo ponto que irá conter os nós da rede, classificados.
+
+As classes dos nós da rede estão conforme <CITAÇÃO DO ARTIGO!>, sendo adicionada a classe ```Nó próximo a vala```, conforme a tabela abaixo:
+
+<TABELA DE CLASSES DE NÓS!>
+
+### Verificar direcionamento de rede de drenagem
+
+Identifica e cria os nós de uma rede de drenagem.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camada de rede | Camada vetorial | Não | Camada do tipo linha que possui as feições da rede a ter os nós criados.
+Campos a ignorar | Lista de atributos | Sim | Atributos que devem ser ignorados pelo algoritmo quando for comparar as feições sob o aspecto de continuidade da rede.
+Ignorar campos virtuais | Booleano | Não | Indica se o algoritmo deve levar atributos virtuais gerados pelo usuário em consideração quando for comparar feições sob o aspecto de continuidade da rede.
+Ignorar campos de chaves primárias | Booleano | Não | Indica se o algoritmo deve levar atributos usados como chaves primárias (e.g. ID) gerados pelo usuário em consideração quando for comparar feições sob o aspecto de continuidade da rede.
+Camada de nós da rede | Camada vetorial | Não | Camada do tipo ponto que contém os nós da rede, classificados.
+Camada de referência | Camada vetorial | Não | Camada de limites da região a ser analisada.
+Camada de sumidouros | Camada vetorial | Sim | Camada de pontos representativos de sumidouros de água.
+Camada de nascentes | Camada vetorial | Sim | Camada de pontos representativos de nascentes de água.
+Camadas de corpos d'água | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que possuem feições de corpos d'água.
+Camada de vala | Camada vetorial | Sim | Camada do tipo linha de valas (verificar EDGV).
+Máximo de ciclos | Inteiro | Não | Número máximo de iterações de direcionamentos que o algoritmo irá executar.
+Raio de atração (_snap_) | Real | Não | Distância entre as feições para que sejam consideradas conectadas.
+Selecionar linhas válidas ao final do processo | Booleano | Não | Indica se as linhas verificadas e validadas pelo algoritmo devem ser selecionadas ao final da execução.
+
+## Processos Topológicos
+
+### Limpeza topológica de linhas
