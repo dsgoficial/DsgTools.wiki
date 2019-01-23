@@ -1,52 +1,39 @@
-\contentsline {section}{\numberline {1}Introdu\IeC {\c c}\IeC {\~a}o}{5}{section.1}
-\contentsline {section}{\numberline {2}Requisitos M\IeC {\'\i }nimos do Plugin DSG Tools}{6}{section.2}
-\contentsline {section}{\numberline {3}Cat\IeC {\'a}logo de Servidores}{6}{section.3}
-\contentsline {subsection}{\numberline {3.1}Configurar Servidores}{7}{subsection.3.1}
-\contentsline {subsection}{\numberline {3.2}Gerenciar bancos de dados de um servidor}{10}{subsection.3.2}
-\contentsline {subsubsection}{\numberline {3.2.1}Administra\IeC {\c c}\IeC {\~a}o do Banco de Dados}{11}{subsubsection.3.2.1}
-\contentsline {subsubsection}{\numberline {3.2.2}Gerenciamento de estilos}{12}{subsubsection.3.2.2}
-\contentsline {subsubsection}{\numberline {3.2.3}Permiss\IeC {\~o}es}{13}{subsubsection.3.2.3}
-\contentsline {subsubsection}{\numberline {3.2.4}Cobertura Terrestre}{25}{subsubsection.3.2.4}
-\contentsline {subsubsection}{\numberline {3.2.5}Ajustes de Reclassifica\IeC {\c c}\IeC {\~a}o}{34}{subsubsection.3.2.5}
-\contentsline {section}{\numberline {4}Ferramentas de Banco de Dados}{40}{section.4}
-\contentsline {subsection}{\numberline {4.1}Criar PostGIS}{40}{subsection.4.1}
-\contentsline {subsection}{\numberline {4.2}Criar SpatiaLite}{41}{subsection.4.2}
-\contentsline {subsection}{\numberline {4.3}Cria\IeC {\c c}\IeC {\~a}o de Banco de Dados em Lote}{42}{subsection.4.3}
-\contentsline {subsubsection}{\numberline {4.3.1}Criar bancos de dados a partir de uma lista em um arquivo \emph {.csv}}{43}{subsubsection.4.3.1}
-\contentsline {subsubsection}{\numberline {4.3.2}Criar bancos de dados baseados em um padr\IeC {\~a}o autoincrementado}{44}{subsubsection.4.3.2}
-\contentsline {section}{\numberline {5}Ferramentas de Camadas}{47}{section.5}
-\contentsline {subsection}{\numberline {5.1}Carregar camadas}{47}{subsection.5.1}
-\contentsline {subsection}{\numberline {5.2}Carregar estrutura auxiliar}{51}{subsection.5.2}
-\contentsline {section}{\numberline {6}BDGEx}{54}{section.6}
-\contentsline {section}{\numberline {7}Ferramentas de Produ\IeC {\c c}\IeC {\~a}o}{55}{section.7}
-\contentsline {subsection}{\numberline {7.1}Realizar Valida\IeC {\c c}\IeC {\~a}o de Banco de Dados}{56}{subsection.7.1}
-\contentsline {subsubsection}{\numberline {7.1.1}Vis\IeC {\~a}o Geral}{56}{subsubsection.7.1.1}
-\contentsline {subsubsection}{\numberline {7.1.2}Processos Dispon\IeC {\'\i }veis}{57}{subsubsection.7.1.2}
-\contentsline {subsubsection}{\numberline {7.1.3}Verificando as flags levantadas pelos processos}{94}{subsubsection.7.1.3}
-\contentsline {subsubsection}{\numberline {7.1.4}Hist\IeC {\'o}rico de Valida\IeC {\c c}\IeC {\~a}o}{96}{subsubsection.7.1.4}
-\contentsline {subsection}{\numberline {7.2}Ferramenta de (Re)Classifica\IeC {\c c}\IeC {\~a}o de Fei\IeC {\c c}\IeC {\~o}es}{97}{subsection.7.2}
-\contentsline {subsubsection}{\numberline {7.2.1}Criando uma configura\IeC {\c c}\IeC {\~a}o de reclassifica\IeC {\c c}\IeC {\~a}o}{97}{subsubsection.7.2.1}
-\contentsline {subsubsection}{\numberline {7.2.2}Utilizando um ajuste de reclassifica\IeC {\c c}\IeC {\~a}o}{97}{subsubsection.7.2.2}
-\contentsline {subsubsection}{\numberline {7.2.3}Usando os bot\IeC {\~o}es criados}{100}{subsubsection.7.2.3}
-\contentsline {subsection}{\numberline {7.3}Criar Moldura}{103}{subsection.7.3}
-\contentsline {subsection}{\numberline {7.4}Construir estruturas complexas}{104}{subsection.7.4}
-\contentsline {subsection}{\numberline {7.5}Linha Cotadora}{109}{subsection.7.5}
-\contentsline {subsection}{\numberline {7.6}Visualizador de Codelist e Valores}{112}{subsection.7.6}
-\contentsline {subsection}{\numberline {7.7}DSGTools: Seletor Gen\IeC {\'e}rico}{112}{subsection.7.7}
-\contentsline {subsection}{\numberline {7.8}DSGTools: Ferramenta de Invers\IeC {\~a}o de Linhas}{114}{subsection.7.8}
-\contentsline {subsection}{\numberline {7.9}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o com \IeC {\^a}ngulos retos}{115}{subsection.7.9}
-\contentsline {subsection}{\numberline {7.10}DSGTools: Ferramenta de aquisi\IeC {\c c}\IeC {\~a}o de c\IeC {\'\i }rculos}{117}{subsection.7.10}
-\contentsline {subsection}{\numberline {7.11}DSGTools: Free Hand Acquisition}{118}{subsection.7.11}
-\contentsline {subsection}{\numberline {7.12}DSGTools: Ferramenta de inspe\IeC {\c c}\IeC {\~a}o de fei\IeC {\c c}\IeC {\~o}es}{118}{subsection.7.12}
-\contentsline {subsection}{\numberline {7.13}DSGTools: Inspecionar anterior}{119}{subsection.7.13}
-\contentsline {subsection}{\numberline {7.14}DSGTools: Inspecionar pr\IeC {\'o}ximo}{119}{subsection.7.14}
-\contentsline {subsection}{\numberline {7.15}DSGTools: Ferramenta de \IeC {\'A}rea M\IeC {\'\i }nima}{119}{subsection.7.15}
-\contentsline {subsection}{\numberline {7.16}DSGTools: Desenhar forma}{120}{subsection.7.16}
-\contentsline {subsection}{\numberline {7.17}DSGTools: Ferramenta de Informa\IeC {\c c}\IeC {\~a}o de Raster}{120}{subsection.7.17}
-\contentsline {subsection}{\numberline {7.18}DSGTools: Mostrar Informa\IeC {\c c}\IeC {\~a}o de Bandas no Cursor do Mouse}{121}{subsection.7.18}
-\contentsline {subsection}{\numberline {7.19}DSGTools: Visualizador Din\IeC {\^a}mico de Histograma}{121}{subsection.7.19}
-\contentsline {subsection}{\numberline {7.20}DSGTools: Capturar Valor do Raster}{122}{subsection.7.20}
-\contentsline {section}{\numberline {8}Ferramentas para Imagens}{124}{section.8}
-\contentsline {section}{\numberline {9}Ferramentas de Invent\IeC {\'a}rio}{125}{section.9}
-\contentsline {section}{\numberline {10}Instalador de Modelos e Scripts}{131}{section.10}
-\contentsline {section}{\numberline {11}Converter Banco de Dados}{131}{section.11}
+\contentsline {section}{\numberline {1}Ferramentas de Servidor}{3}{section.1}
+\contentsline {subsection}{\numberline {1.1}Configurar servidores}{3}{subsection.1.1}
+\contentsline {subsection}{\numberline {1.2}Gerenciar bancos de dados de um servidor}{5}{subsection.1.2}
+\contentsline {subsubsection}{\numberline {1.2.1}Administra\IeC {\c c}\IeC {\~a}o do Banco de Dados}{7}{subsubsection.1.2.1}
+\contentsline {subsubsection}{\numberline {1.2.2}Gerenciamento de estilos}{8}{subsubsection.1.2.2}
+\contentsline {subsubsection}{\numberline {1.2.3}Permiss\IeC {\~o}es}{9}{subsubsection.1.2.3}
+\contentsline {subsubsection}{\numberline {1.2.4}Cobertura Terrestre}{21}{subsubsection.1.2.4}
+\contentsline {subsubsection}{\numberline {1.2.5}Ajustes de Reclassifica\IeC {\c c}\IeC {\~a}o}{30}{subsubsection.1.2.5}
+\contentsline {section}{\numberline {2}DSGTools: Provedor de Algoritmos}{36}{section.2}
+\contentsline {subsection}{\numberline {2.1}Processos geom\IeC {\'e}tricos}{36}{subsection.2.1}
+\contentsline {subsubsection}{\numberline {2.1.1}Separar buraco do exterior de um pol\IeC {\'\i }gono}{36}{subsubsection.2.1.1}
+\contentsline {subsection}{\numberline {2.2}Processos de corre\IeC {\c c}\IeC {\~a}o}{37}{subsection.2.2}
+\contentsline {subsubsection}{\numberline {2.2.1}Remover fei\IeC {\c c}\IeC {\~o}es duplicadas}{37}{subsubsection.2.2.1}
+\contentsline {subsubsection}{\numberline {2.2.2}Remover geometrias duplicadas}{38}{subsubsection.2.2.2}
+\contentsline {subsubsection}{\numberline {2.2.3}Remover linhas pequenas}{39}{subsubsection.2.2.3}
+\contentsline {subsubsection}{\numberline {2.2.4}Remover pol\IeC {\'\i }gonos pequenos}{40}{subsubsection.2.2.4}
+\contentsline {subsection}{\numberline {2.3}Processos de Identifica\IeC {\c c}\IeC {\~a}o}{40}{subsection.2.3}
+\contentsline {subsubsection}{\numberline {2.3.1}Identificar \IeC {\^a}ngulos fora de limites}{40}{subsubsection.2.3.1}
+\contentsline {subsubsection}{\numberline {2.3.2}Identificar \IeC {\^a}ngulos fora de limites na cobertura terrestre}{42}{subsubsection.2.3.2}
+\contentsline {subsubsection}{\numberline {2.3.3}Identificar buracos e sobreposi\IeC {\c c}\IeC {\~o}es na camada de cobertura terrestre}{43}{subsubsection.2.3.3}
+\contentsline {subsubsection}{\numberline {2.3.4}Identificar buracos na camada}{44}{subsubsection.2.3.4}
+\contentsline {subsubsection}{\numberline {2.3.5}Identificar e consertar geometrias inv\IeC {\'a}lidas}{44}{subsubsection.2.3.5}
+\contentsline {subsubsection}{\numberline {2.3.6}Identificar fei\IeC {\c c}\IeC {\~o}es duplicadas}{45}{subsubsection.2.3.6}
+\contentsline {subsubsection}{\numberline {2.3.7}Identificar geometrias duplicadas}{46}{subsubsection.2.3.7}
+\contentsline {subsubsection}{\numberline {2.3.8}Identificar geometrias duplicadas}{47}{subsubsection.2.3.8}
+\contentsline {subsubsection}{\numberline {2.3.9}Identificar linhas duplicadas na cobertura terrestre}{47}{subsubsection.2.3.9}
+\contentsline {subsubsection}{\numberline {2.3.10}Identificar linhas pequenas}{48}{subsubsection.2.3.10}
+\contentsline {subsubsection}{\numberline {2.3.11}Identificar pol\IeC {\'\i }gonos duplicados na cobertura terrestre}{48}{subsubsection.2.3.11}
+\contentsline {subsubsection}{\numberline {2.3.12}Identificar pol\IeC {\'\i }gonos pequenos}{48}{subsubsection.2.3.12}
+\contentsline {subsubsection}{\numberline {2.3.13}Identificar pontas soltas}{49}{subsubsection.2.3.13}
+\contentsline {subsubsection}{\numberline {2.3.14}Identificar pontos duplicados na cobertura terrestre}{50}{subsubsection.2.3.14}
+\contentsline {subsubsection}{\numberline {2.3.15}Identificar sobreposi\IeC {\c c}\IeC {\~o}es}{51}{subsubsection.2.3.15}
+\contentsline {subsection}{\numberline {2.4}Processos de Manipula\IeC {\c c}\IeC {\~a}o}{51}{subsection.2.4}
+\contentsline {subsubsection}{\numberline {2.4.1}Colar ao grid e atualizar camada}{51}{subsubsection.2.4.1}
+\contentsline {subsubsection}{\numberline {2.4.2}Colar camada em camada}{52}{subsubsection.2.4.2}
+\contentsline {subsubsection}{\numberline {2.4.3}Cortar fei\IeC {\c c}\IeC {\~o}es com \IeC {\'a}reas}{53}{subsubsection.2.4.3}
+\contentsline {subsubsection}{\numberline {2.4.4}Desagregar geometrias}{54}{subsubsection.2.4.4}
+\contentsline {subsubsection}{\numberline {2.4.5}Dissolve pol\IeC {\'\i }gonos com mesmo conjunto de atributos}{54}{subsubsection.2.4.5}
+\contentsline {subsubsection}{\numberline {2.4.6}Limpar geometrias}{55}{subsubsection.2.4.6}

@@ -6,7 +6,7 @@
 
 [Versão em PDF do manual da versão em desenvolvimento (v4.0dev)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSG_Tools.pdf)
 
-[API do DsgTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
+[API do DSGTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
 
 ## Alterações da versão 3.2
 

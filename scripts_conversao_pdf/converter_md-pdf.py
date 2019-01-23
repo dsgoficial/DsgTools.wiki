@@ -4,13 +4,8 @@ import os # , sys
 """
 Script geral para a conversão a partir dos arquivos da Wiki do DsgTools.
 
-Este script é a junção, na sequência, dos arquivos 'consolida_mardown.py',
-'conver_link2dir.py' e 'markdown2pdf.py'.
-Para fins de teste e observação de comportamento, estes arquivos foram
-mantidos no git e são atualizados conforme o que consta neste script.
-
 Nota: há o "suporte a GIF", comentado. Caso queira utilizar os GIF no PDF,
-descomentar as linhas e adicionar "\usepackage{movie15}" ao preâmbulo do 
+descomente as linhas e adicione "\usepackage{movie15}" ao preâmbulo do 
 LaTeX.
 
 Pré-requisitos:
@@ -26,16 +21,7 @@ dict_capt = {
     # 0 : "_Sidebar.md", # ignorada
     0 : "Home.md",
     1 : "Ferramentas-de-Servidor.md",
-    2 : "DSGTools:-Provedor-de-Algoritmos.md",
-    12 : "Introdução.md",
-    3 : "Requisitos-Mínimos-do-Plugin-DSG-Tools.md",
-    4 : "Ferramentas-de-Banco-de-Dados.md",
-    5 : "Ferramentas-de-Camadas.md",
-    6 : "BDGEx.md",
-    7 : "Ferramentas-de-Produção.md",
-    8 : "Ferramentas-para-Imagens.md",
-    10 : "Instalador-de-Modelos-e-Scripts.md",
-    11 : "Converter-Banco-de-Dados.md"    
+    2 : "DSGTools:-Provedor-de-Algoritmos.md"   
 }
 ## converter links
 dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + '/../' # diretório base local
@@ -50,11 +36,11 @@ latex_name = os.path.abspath(md_dir_out).split('.md')[0] + '.tex'
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 #gifDict = dict() # dicionário de .GIF no texto
 GIT_CHANGE_LOG_TITLE = '## Alterações da versão 3.2' # se preenchido, removerá o changelog da Intro do PDF
-VERSAO_DSG_TOOLS = '3.2'
-DATA_EDICAO_MANUAL = '30 de julho de 2018'
+VERSAO_DSG_TOOLS = '4.0dev'
+DATA_EDICAO_MANUAL = '23 de janeiro de 2019'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
-VERSAO_QGIS_SUPORTE = '2.18'
-EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio e 1º Ten Borba \\\\ 1º Ten Esperidião' # '\\' = nova linha - não esquecer de escape
+VERSAO_QGIS_SUPORTE = '3.4'
+EQUIPE_EDICAO_MANUAL = 'Cap Philipe \\textbf{BORBA} \\\\1º Ten João P. \\textbf{ESPERIDIÃO}' # '\\' = nova linha - não esquecer de escape
 
 print '\nConsolidação de arquivos Markdown iniciada.\n'
 
