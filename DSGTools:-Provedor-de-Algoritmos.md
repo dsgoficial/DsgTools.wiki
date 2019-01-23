@@ -448,3 +448,22 @@ Selecionar linhas válidas ao final do processo | Booleano | Não | Indica se as
 ## Processos Topológicos
 
 ### Limpeza topológica de linhas
+
+Semelhante ao processo `Limpar Geometrias`, funciona com a criação de uma camada unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo `Limpar Geometrias`.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camadas do tipo linha | Camada vetorial | Não | Camadas a serem, conjuntamente, limpas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Raio de atração (_snap_) | Real | Não | Distância entre as feições para que sejam coladas/atraídas.
+Área mínima | Real | Não | Área mínima para que o polígono seja considerado pelo GRASS (áreas menores que este parâmetro serão eliminadas).
+
+A seguir, o estado inicial das camadas selecionadas:
+
+![feições às quais serão aplicadas o processo `Limpeza Topológica`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao24.png)
+
+Os efeitos do processo podem ser vistos abaixo:
+
+![resultado do processo `Limpeza Topológica`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao24_resultados.png)
