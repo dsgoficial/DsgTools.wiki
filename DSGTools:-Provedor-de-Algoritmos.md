@@ -449,13 +449,13 @@ Selecionar linhas válidas ao final do processo | Booleano | Não | Indica se as
 
 ### Limpeza topológica de linhas
 
-Semelhante ao processo `Limpar Geometrias`, funciona com a criação de uma camada unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo `Limpar Geometrias`.
+Semelhante ao processo `Limpar Geometrias`, funciona com a criação de uma camada de linhas unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo `Limpar Geometrias`.
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Camadas do tipo linha | Camada vetorial | Não | Camadas a serem, conjuntamente, limpas.
+Camadas do tipo linha | Lista de camadas vetoriais | Não | Camadas do tipo linha a serem, conjuntamente, limpas.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Raio de atração (_snap_) | Real | Não | Distância entre as feições para que sejam coladas/atraídas.
 Área mínima | Real | Não | Área mínima para que o polígono seja considerado pelo GRASS (áreas menores que este parâmetro serão eliminadas).
@@ -467,3 +467,96 @@ A seguir, o estado inicial das camadas selecionadas:
 Os efeitos do processo podem ser vistos abaixo:
 
 ![resultado do processo `Limpeza Topológica`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao24_resultados.png)
+
+### Limpeza topológica de polígonos
+
+Semelhante ao processo `Limpar Geometrias`, funciona com a criação de uma camada de polígonos unificada, para que faça uso da topologia do GRASS, que será usada para executar a limpeza conforme descrita no processo `Limpar Geometrias`.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camadas do tipo polígono | Lista de camadas vetoriais | Não | Camadas do tipo polígono a serem, conjuntamente, limpas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Raio de atração (_snap_) | Real | Não | Distância entre as feições para que sejam coladas/atraídas.
+Área mínima | Real | Não | Área mínima para que o polígono seja considerado pelo GRASS (áreas menores que este parâmetro serão eliminadas).
+
+A seguir, o estado inicial das camadas selecionadas:
+
+![feições às quais serão aplicadas o processo `Limpeza Topológica`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao24.png)
+
+Os efeitos do processo podem ser vistos abaixo:
+
+![resultado do processo `Limpeza Topológica`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao24_resultados.png)
+
+### Simplificação topológica de Douglas Peucker
+
+Simplificação de geometrias por meio da redução de nós utilizando o algoritmo de Douglas Peucker. Pode tornar a geometria um pouco mais "pontuda".
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camadas do tipo polígono | Lista de camadas vetoriais | Não | Camadas do tipo polígono a serem simplificadas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Limiar de Douglas Peucker | Real | Não | Distância usada como tolerância para o algoritmo de Douglas Peucker: distância entre um nó a corda que une os nós adjacentes.
+Raio de atração (_snap_) | Real | Não | Raio de atração entre feições distintas.
+Área mínima | Real | Não | Área mínima para que o polígono seja considerado como válido, de modo a não ser "colapsado".
+
+## Outros Algoritmos
+
+### Atualizar camada
+
+<DESCRICAO!>
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camadas original | Camadas vetorial | Não | .
+ID de controle | Lista de atributos | Não | Atributo da camada original a ser utilizado como controle para .
+Atualizar camada | Camadas vetorial | Não | Raio de atração entre feições distintas.
+Manter feições da camada de entrada que não estão na saída | Booleano | Não | Área mínima para que o polígono seja considerado como válido, de modo a não ser "colapsado".
+
+### Converter camada
+
+Processo desenvolvido para realizar as operações da ferramenta de Conversão de Fontes de Dados do DSGTools, pode converter uma dada camada em outra, utilizando-se de filtros espaciais, por expressão além de um mapeamento por atributos de feições em outra camada vetorial do QGIS.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camadas de entrada | Camadas vetorial | Não | Camada a ser convertida.
+Expressão da camada de entrada | Texto | Sim | Expressão a ser aplicada na camada de entrada de modo a filtrar suas feições.
+Camadas filtrante | Camadas vetorial | Sim | Camada a ser utilizada como referência de filtro espacial.
+Expressão da camada filtrante | Texto | Sim | Expressão a ser aplicada na camada filtrante de modo a filtrar suas feições.
+Comportamento | Lista de opções | Sim | Opções de filtro espaciais suportados pelo processo que serão aplicada à camada de entrada com a camada filtrante como referência.
+Mapa JSON | Arquivo | Sim | Mapa de feições a ser aplicado às feições da camada de entrada de modo a torná-las compatível com o modelo de dados de saída desejado.
+Camadas de saída | Camadas vetorial | Não | Camada na qual as feições da camada de entrada que, após aplicados os filtros e mapa de feição, serão armazenadas.
+
+### Executar FME _Workspace_ remotamente
+
+Processo desenvolvido para conectar rotinas do `FME Workspace Runner` com o QGIS, de modo a integrar tabelas do FME com o processo produtivo no QGIS, como por exemplo, permite a inclusão de tabelas feitas no `FME` em um modelo (_workflow_) a ser executado no QGIS.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Endereço do servidor | Texto | Não | Endereço (usualmente o IP, no formato padrão) do `FME Server` do qual deseja-se executar uma tabela.
+_Workspace_ | Lista de opções | Sim | Lista de tabelas disponíveis no servidor inserido, de onde será escolhida a tabela do FME a ser executada pelo processo.
+Parâmetros | Parâmetros do processo | Não | Parte da interface que será automaticamente populada de acordo com os parâmetros da tabela do `FME` escolhida.
+
+### Executar inventário de arquivos
+
+Processo que procura por arquivos em um determinado diretório, que pode ser utilizado para identificar todos os arquivos georreferenciados deste diretório. Ao final do processo, é criado uma camada que expõe a visualização de todos os arquivos encontrados, identificados com o arquivo de leitura, além de dar a possibilidade de copiar os todos os arquivos encontrados para uma pasta.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Diretório de entrada | Diretório | Não | Diretório em que os arquivos serão procurados.
+Tipo de busca | Lista de opções | Não | Indicam as duas opções de procura: procurar somente pelos arquivos com as extensões indicadas ou todos os arquivos **exceto** pelos que possuem as extensões indicadas.
+Extensões | Lista de opções múltiplas | Não | Lista de extensões a serem consideradas pelo algoritmo.
+Copiar arquivos para saída | Booleano | Não | Indica se os arquivos encontrados serão copiados para a pasta de saída.
+Copiar arquivos para pasta | Diretório | Sim | Diretório em que os arquivos serão salvos. Caso não seja preenchido, os arquivos serão para um diretório temporário e posteriormente removidos.
+Camada de inventário | Camada vetorial | Sim | Camada de saída em que serão exibidos todos os arquivos georreferenciados encontrados no diretório de entrada. Suas feições são atributadas com o diretório do arquivo de origem. Caso não seja preenchido, os dados serão salvos em uma camada temporária.
