@@ -507,16 +507,14 @@ Raio de atração (_snap_) | Real | Não | Raio de atração entre feições dis
 
 ### Atualizar camada
 
-<DESCRICAO!>
-
-Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+Processo base para todos os processos de validação do DSGTools, é responsável pela atualização das feições de uma camada. Compara os dados da camada de entrada com outra que serve de controle/referência, de modo a atualizar tanto geometrias quanto atributos.
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Camadas original | Camadas vetorial | Não | .
-ID de controle | Lista de atributos | Não | Atributo da camada original a ser utilizado como controle para .
-Atualizar camada | Camadas vetorial | Não | Raio de atração entre feições distintas.
-Manter feições da camada de entrada que não estão na saída | Booleano | Não | Área mínima para que o polígono seja considerado como válido, de modo a não ser "colapsado".
+Camadas original | Camadas vetorial | Não | Camada a ter suas feições atualizadas.
+ID de controle | Lista de atributos | Não | Atributo da camada original a ser utilizado como condição de comparação com a camada de controle.
+Camada de controle | Camadas vetorial | Não | Camada a ser comparada com a original e ter as suas feições utilizadas como referência para a atualização das geometrias e valores de atributos em comum com feições da camada de entrada.
+Manter feições da camada de entrada que não estão na saída | Booleano | Não | Indica se feições da camada original que não estão na camada de controle serão mantidas na camada original.
 
 ### Converter camada
 
@@ -560,3 +558,13 @@ Extensões | Lista de opções múltiplas | Não | Lista de extensões a serem c
 Copiar arquivos para saída | Booleano | Não | Indica se os arquivos encontrados serão copiados para a pasta de saída.
 Copiar arquivos para pasta | Diretório | Sim | Diretório em que os arquivos serão salvos. Caso não seja preenchido, os arquivos serão para um diretório temporário e posteriormente removidos.
 Camada de inventário | Camada vetorial | Sim | Camada de saída em que serão exibidos todos os arquivos georreferenciados encontrados no diretório de entrada. Suas feições são atributadas com o diretório do arquivo de origem. Caso não seja preenchido, os dados serão salvos em uma camada temporária.
+
+### Gerar _flags_
+
+Processo base para todos os processos de validação do DSGTools, é responsável por gerar as camadas representativas de _flags_ identificadas pelos processos.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+
