@@ -567,4 +567,25 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
+Camadas de entrada | Camadas vetorial | Não | Camada a ter as _flags_ exibidas.
+Campo do texto da _flag_ | Lista de atributos | Não | Definição de atributo a se.
+Camadas filtrante | Camadas vetorial | Não | Atributo a ser utilizado como representativo da _flag_ de modo a identificar qual feição está com o aviso indicado na mensagem de erro.
+Esquema da tabela | Texto | Sim | Esquema no banco de dados em que a tabela de _flags_ estará inserida.
+Nome da tabela | Texto | Não | Nome da tabela que irá ser utilizada para salvar as _flags_.
+Coluna geométrica | Texto | Não | Coluna que irá armazenar a informação espacial das _flags_.
+Campo do texto da _flag_ | Texto | Não | Nome do atributo que irá conter a mensagem de erro das _flags_.
+SRC | Lista de opções | Não | Sistema de referência de coordenadas da camada de _flags_.
 
+### Gerar _grid_ sistematicamente
+
+Processo base para todos os processos de validação do DSGTools, é responsável por gerar as camadas representativas de _flags_ identificadas pelos processos.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Escala base | Lista de opções | Não | .
+Escala desejada | Lista de opções | Não | .
+Tipo de índice | Lista de opções | Não | .
+Índice | Texto | Não | .
+SRC | Lista de opções | Não | Sistema de referência de coordenadas da camada de _grid_ gerada.
