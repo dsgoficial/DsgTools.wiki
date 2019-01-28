@@ -418,7 +418,7 @@ O histórico permite ao operador verificar todas as execuções de processos de 
 
 ![histórico de processos.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao33.png)
 
-## Ferramenta de (Re)Classificação de Feições
+## Ferramenta de Classificação de Feições
 
 ### Criando uma configuração de reclassificação
 
@@ -463,52 +463,6 @@ Repetindo o processo para a RJ-145 chega-se ao resultado visto na figura .Finali
 
 O `Modo de Aquisição de Feições` inicia a ferramenta ```Adicionar feição``` e suprime a janela de atributação da feição pois tudo já está definido conforme o botão selecionado. Sendo assim, é possível se adiquirir feições com mais velocidade.
 
-## Criar Moldura
-
-``` diff
-- Observação: Para bancos SpatiaLite, em vez de selecionar a conexão, seleciona-se o arquivo SQLite.
-```
-
-No vídeo a seguir, há um exemplo de criação de molduras. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
-
-[![criando moldura pelo DSG Tools](http://img.youtube.com/vi/sVZNHka-r2g/0.jpg)](http://www.youtube.com/watch?v=sVZNHka-r2g)
-
-A funcionalidade de criar moldura permite a criação de uma área de trabalho para a carta que será trabalhada de acordo com o índice de nomenclatura informado pelo usuário (INOM). É possível, ainda, utilizar o campo MI (mapa índice) ou MIR (mapa índice reduzido). A partir destes códigos, o campo INOM é ajustado automaticamente.
-
-![criação de uma moldura.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao41.png)
-
-A moldura será criada no banco de dados selecionado. No caso do PostGIS, a moldura fica presente na camada `aux_moldura_a` presente no _schema_ público ( `public` ). No caso do SpatiaLite a moldura fica salva diretamente na camada `aux_moldura_a` . 
-
-## Construir estruturas complexas
-
-O próximo vídeo mostra como realizar a manipulação de feições complexas. Em seguida, há definições de conceitos relacionados.
-
-[![criando de feições complexas pelo DsgTools.](http://img.youtube.com/vi/8TqNY5XYg_Q/0.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
-
-O plugin DsgTools permite a manipulação de feições complexas. Esta ferramenta pode ser acessada conforme a figura abaixo (além de `DSGTools` > `Ferramentas de Produção` > `Construir estruturas complexas`).
-
-![acessando a ferramenta de manipulação de feições complexas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao42.png)
-
-Inicialmente, as camadas que serão trabalhadas devem ser carregadas no QGIS. No campo `Banco de Dados`, seleciona-se o banco de dados a ser utilizado, ratificando-o clicando no botão  `Carrega Bancos`. Um dos bancos de dados listados deve ser selecionado, este banco de dados será utilizado para criar/gerenciar os complexos. Posteriormente uma classe de complexos deve ser selecionada no campo `Classe Complexa` .
-
-![menu `Construir estruturas complexas`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao42_.png)
-
-Com o banco e a classe complexa selecionados, é possível gerenciar (botão  `Gerenciar` ) os complexos.  Neste diálogo é possível criar, remover e atualizar os complexos existentes como se pode ver na figura abaixo.
-
-![criação de feição complexa.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao43.png)
-
-Com a criação (botão `Adicionar Complexo`) e atualização (`Atualizar Tabela`) com sucesso de um complexo é possível que feições sejam associadas a ele. Primeiramente, as feições que se deseja associar devem ser selecionadas. Como, possivelmente, são feições de camadas distintas, recomenda-se o uso da ferramenta `DSG Tools: Seletor Genérico`. O complexo que se deseja associar deve ser selecionado na árvore de complexos presente no diálogo. Posteriormente é necessário clicar o botão  `Associar` . 
-
-![seleção das feições e botão `Associar` destacado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao43_.png)
-
-O resultado de uma associação feita com sucesso pode ser visto na figura abaixo.
-
-![associação de elementos a uma feição complexa.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao44.png)
-
- De forma correlata é possível desassociar feições de um complexo selecionando-se a feição primária a ser desassociada e clicando-se no botão `Desassociar`.
-
-Como funcionalidade de inspeção é possível se utilizar o botão  `Aproximar`  para realizar o _zoom_ na feição complexa levando em consideração o retângulo envolvente de todas as feições associadas ao complexo em questão. 
-
 ## Linha Cotadora
 
 A linha cotadora permite que sejam atribuídos valores de cota para curvas de nível de maneira simples e eficiente. Para usar a ferramenta ser utilizada o usuário deve clicar no botão  `Linha Cotadora`  diretamente na barra de ferramentas pelo menu `Ferrametas DSG` > `Ferramentas Vetoriais` > `Linha Cotadora`. Também é possível acessar a ferramenta pelo ícone apresentado na figura abaixo.
@@ -541,6 +495,36 @@ Para tanto, o usuário deve estar com a camada a ser analisada ativa. Após isso
 
 ![dicionário do atributo ```asb_dep_abast_agua_p``` da classe ```situacaofisica```.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao56.png) 
 
+## Construir estruturas complexas
+
+O próximo vídeo mostra como realizar a manipulação de feições complexas. Em seguida, há definições de conceitos relacionados.
+
+[![criando de feições complexas pelo DsgTools.](http://img.youtube.com/vi/8TqNY5XYg_Q/0.jpg)](http://www.youtube.com/watch?v=8TqNY5XYg_Q)
+
+O plugin DsgTools permite a manipulação de feições complexas. Esta ferramenta pode ser acessada conforme a figura abaixo (além de `DSGTools` > `Ferramentas de Produção` > `Construir estruturas complexas`).
+
+![acessando a ferramenta de manipulação de feições complexas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao42.png)
+
+Inicialmente, as camadas que serão trabalhadas devem ser carregadas no QGIS. No campo `Banco de Dados`, seleciona-se o banco de dados a ser utilizado, ratificando-o clicando no botão  `Carrega Bancos`. Um dos bancos de dados listados deve ser selecionado, este banco de dados será utilizado para criar/gerenciar os complexos. Posteriormente uma classe de complexos deve ser selecionada no campo `Classe Complexa` .
+
+![menu `Construir estruturas complexas`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao42_.png)
+
+Com o banco e a classe complexa selecionados, é possível gerenciar (botão  `Gerenciar` ) os complexos.  Neste diálogo é possível criar, remover e atualizar os complexos existentes como se pode ver na figura abaixo.
+
+![criação de feição complexa.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao43.png)
+
+Com a criação (botão `Adicionar Complexo`) e atualização (`Atualizar Tabela`) com sucesso de um complexo é possível que feições sejam associadas a ele. Primeiramente, as feições que se deseja associar devem ser selecionadas. Como, possivelmente, são feições de camadas distintas, recomenda-se o uso da ferramenta `DSG Tools: Seletor Genérico`. O complexo que se deseja associar deve ser selecionado na árvore de complexos presente no diálogo. Posteriormente é necessário clicar o botão  `Associar` . 
+
+![seleção das feições e botão `Associar` destacado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao43_.png)
+
+O resultado de uma associação feita com sucesso pode ser visto na figura abaixo.
+
+![associação de elementos a uma feição complexa.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao44.png)
+
+ De forma correlata é possível desassociar feições de um complexo selecionando-se a feição primária a ser desassociada e clicando-se no botão `Desassociar`.
+
+Como funcionalidade de inspeção é possível se utilizar o botão  `Aproximar`  para realizar o _zoom_ na feição complexa levando em consideração o retângulo envolvente de todas as feições associadas ao complexo em questão. 
+
 ## DSGTools: Seletor Genérico
 
 O `DSGTools: Seletor Genérico` que permite a seleção de feições de camadas visíveis sem a restrição de estar selecionada no QGIS. A ferramenta é acessada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/generic_selection_button.png).
@@ -570,7 +554,7 @@ Ferramenta criada para a inversão do sentido de linhas. A ferramenta pode ser u
 
 ![linha após a inversão.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/flip_line2.png)
 
-## DSGTools: Ferramenta de aquisição com ângulos retos
+## DSGTools: Ferramenta de Aquisição com Ângulos Retos
 
 Com esta ferramenta, pode-se adquirir vértices consecutivos de polígonos que formam segmentos de ângulos retos entre si. Para tanto, o usuário deve estar com a camada a ser analisada ativa e o modo de edição iniciado.
 
@@ -584,35 +568,17 @@ Por fim, finaliza-se a criação de uma feição de forma usual, clicando-se com
 
 ![feição adquirida.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao59.png)
 
-## DSGTools: Ferramenta de aquisição de círculos
+## DSGTools: Ferramenta de Aquisição de Círculos
 
 Tal qual a ferramenta `DSGTools: Ferramenta de aquisição com ângulos retos`, porém esta é utilizada para adquirir feições circulares. Inicia-se com o botão esquerdo do _mouse_, que será o centro do círculo e termina com o botão direito do _mouse_, após mover o mouse até que a feição tome o tamanho desejado. Pode ser utilizada em classes de geometria tipo linha.
 
-## DSGTools: Free Hand Acquisition
+## DSGTools: Ferramenta de Aquisição à Mão Livre
 
 Ferramenta que permite a aquisição de feições acompanhando o movimento do mouse sem a necessidade de cliques. Funciona para camadas de primitivas polígono ou linha. Iniciado pelo botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition_button.png).
 
 IMPORTANTE: para a utilização da ferramenta é necessário que a camada ativa seja do tipo polígono ou linha e que esteja em modo de edição.
 
-![aquisição de feição com a ferramenta `DSGTools: Free Hand Acquisition`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
-
-## DSGTools: Ferramenta de inspeção de feições
-
-Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é iniciado pelo clique no botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DsgTools.
-
-Ao clicar no botão será possível ver o seguintes botões: 
-
-![ferramenta `DSGTools: Ferramenta de inspeção de feições`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao50.png)
-
-Ao se definir os parâmetros e clicando-se em ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) ou ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) é possível iterar sobre as feições. Também é possível definir a escala de trabalho e o ID da feição manualmente.
-
-## DSGTools: Inspecionar anterior
-
-É o botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
-
-## DSGTools: Inspecionar próximo
-
-É o botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
+![aquisição de feição com a ferramenta `DSGTools: Ferramenta de Aquisição à Mão Livre`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
 
 ## DSGTools: Ferramenta de Área Mínima
 
@@ -632,17 +598,35 @@ Na figura a seguir, vemos um exemplo de uso ao se medir se a construção em que
 
 É o botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_area_minima.png) da ferramenta `DSGTools: Ferramenta de Área Mínima`.
 
-## DSGTools: Ferramenta de Informação de Raster
+## DSGTools: Ferramenta de inspeção de feições
 
-Ferramenta criada com o intuito de facilitar etapas da produção cartográfica de dados geoespaciais vetoriais com o suporte de insumos do tipo raster. Ela é composta por 3 funcionalidades: `Mostrar Informação de Bandas no Cursor do Mouse`, `Visualizador Dinâmico de Histograma` e o `Capturar Valor do Raster`. Ativável pelo botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/raster_information_tool.png).
+Esta ferramente é útil para o operador responsável pela revisão. Ela permite que cada feição de uma camada seja inspecionada em sequência gerando aumento de produtividade. Seu uso é iniciado pelo clique no botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes.png) presente na barra de ferramentas do DsgTools.
 
-## DSGTools: Mostrar Informação de Bandas no Cursor do Mouse
+Ao clicar no botão será possível ver o seguintes botões: 
+
+![ferramenta `DSGTools: Ferramenta de inspeção de feições`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao50.png)
+
+Ao se definir os parâmetros e clicando-se em ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) ou ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) é possível iterar sobre as feições. Também é possível definir a escala de trabalho e o ID da feição manualmente.
+
+## DSGTools: Inspecionar anterior
+
+É o botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes2.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
+
+## DSGTools: Inspecionar próximo
+
+É o botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_ferramenta_insp_feicoes3.png) da ferramenta `DSGTools: Ferramenta de inspeção de feições`.
+
+## DSGTools: Ferramenta de Informações de Raster
+
+Ferramenta criada com o intuito de facilitar etapas da produção cartográfica de dados geoespaciais vetoriais com o suporte de insumos do tipo raster. Ela é composta por 3 funcionalidades: `_Tooltip_ de Bandas`, `Visualização Dinâmica de Histograma` e o `Definir Valor de Ponto`. Ativável pelo botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/raster_information_tool.png).
+
+## DSGTools: _Tooltip_ de Bandas
 
 Ferramenta que exibe o valor de banda como *tooltip* de acordo com a posição do *mouse* em *canvas*. No caso de *rasters* com mais de uma banda, apenas o valor da primeira banda é exposto. Ativável por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/band_tooltip_button.png).
 
 ![informação de banda sendo mostrada na posição do mouse.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/band_tooltip1.png)
 
-## DSGTools: Visualizador Dinâmico de Histograma
+## DSGTools: Visualização Dinâmica de Histograma
 
 Ferramenta que ajusta a visualização do raster em tela de acordo com o histograma dos *pixels* em tela.  Ativável por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/dynamic_histogram_view_button.png).
 
@@ -650,13 +634,13 @@ Ferramenta que ajusta a visualização do raster em tela de acordo com o histogr
 
 ![após de ativar a ferramenta.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/dynamic_histogram_view2.png)
 
-## DSGTools: Capturar Valor do Raster
+## DSGTools: Definir Valor de Ponto
 
 Adquire feições de primitiva do tipo ponto populando um de seus atributos com o valor de *pixel* do *raster* equivalente à sua posição. Há a possibilidade de definir a precisão do valor a ser capturado de acordo com as configurações em `Options`, menu de configuração de parâmetros do **_DSGTools_**.
 
-![configuração da ferramenta `DSGTools: Capturar Valor do Raster`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster_options.png)
+![configuração da ferramenta `DSGTools: Definir Valor de Ponto`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster_options.png)
 
-Para utilizar a ferramenta `DSGTools: Capturar Valor do Raster` deve-se:
+Para utilizar a ferramenta `DSGTools: Definir Valor de Ponto` deve-se:
 
 1. tornar a camada da qual deseja-se adicionar a feição no ```Painel de Camadas``` do QGIS, de modo a torná-la ativa;
 2. ativar a ferramenta por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster_button.png);

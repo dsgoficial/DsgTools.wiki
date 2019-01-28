@@ -2,7 +2,9 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 
 ![ferramentas de banco de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
 
-## Criar PostGIS
+## Criar banco de dados
+
+### Criar PostGIS
 
 _Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSGTools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não serão traduzidas adequadamente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
 
@@ -15,7 +17,7 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 
 ![criação de um banco PostGIS.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
 
-## Criar SpatiaLite
+### Criar SpatiaLite
 
 A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 
@@ -73,8 +75,8 @@ Além disso, a conversão oferece mais opções de conversão: saídas em Geopac
 _Driver_ atualmente suportados:
 
 Leitura | Escrita
---------|-------------
-_Shapefile_, Geopackage, PostGIS, SpatiaLite | _Shapefile_, Geopackage, **PostGIS**, **SpatiaLite**
+--------------------|--------------------
+Shapefile, Geopackage, PostGIS, SpatiaLite | Shapefile, Geopackage, **PostGIS**, **SpatiaLite**
 
 Na tabela acima, os *drivers* em negrito permitem a criação de bancos como *output*.
 

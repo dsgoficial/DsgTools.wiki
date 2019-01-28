@@ -20,8 +20,15 @@ Pré-requisitos:
 dict_capt = {
     # 0 : "_Sidebar.md", # ignorada
     0 : "Home.md",
-    1 : "Ferramentas-de-Servidor.md",
-    2 : "DSGTools:-Provedor-de-Algoritmos.md"   
+    1 : "Introdução.md",
+    2 : "Requisitos-Mínimos-do-DSGTools.md",
+    3 : "Ferramentas-de-Servidor.md",
+    4 : "Ferramentas-de-Banco-de-Dados.md",
+    5 : "Ferramentas-de-Camadas.md",
+    6 : "BDGEx.md",
+    7 : "DSGTools:-Provedor-de-Algoritmos.md",
+    8 : "Ferramentas-de-Produção.md",
+    9 : "Opções.md"
 }
 ## converter links
 dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + '/../' # diretório base local
@@ -187,8 +194,10 @@ latex_content = """
 # são tornadas estáticas, ou seja, a posição delas não mais varia de
 # acordo com o texto. Um dos replace é pra garantir que as imagens 
 # da capa mantenham os temanhos desejados.
-with open(latex_name, "w") as latex_file: 
-	latex_file.write(latex_content.replace('\includegraphics', \
+bibliographyDir = os.path.join(dirBaseLocal, 'scripts_conversao_pdf', 'bibliografia', 'bib.tex')
+with open(latex_name, "w") as latex_file, open(bibliographyDir, 'r') as f:
+    latex_content += f.read()
+    latex_file.write(latex_content.replace('\includegraphics', \
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]').replace(\
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImg +r'dsg.png}', \
         r'\includegraphics[width=0.15\textwidth, keepaspectratio]{'+ dirImg +r'dsg.png}').replace(\
