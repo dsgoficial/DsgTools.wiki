@@ -25,9 +25,9 @@ dict_capt = {
     3 : "Ferramentas-de-Servidor.md",
     4 : "Ferramentas-de-Banco-de-Dados.md",
     5 : "Ferramentas-de-Camadas.md",
-    6 : "BDGEx.md",
-    7 : "DSGTools:-Provedor-de-Algoritmos.md",
-    8 : "Ferramentas-de-Produção.md",
+    6 : "DSGTools:-Provedor-de-Algoritmos.md",
+    7 : "Ferramentas-de-Produção.md",
+    8 : "BDGEx.md",
     9 : "Opções.md"
 }
 ## converter links
