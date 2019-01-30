@@ -8,3 +8,4 @@
 
 [API do DsgTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
 
+Changelog da versão 4.0 em elaboração
