@@ -31,7 +31,7 @@ dict_capt = {
     9 : "Opções.md"
 }
 ## converter links
-dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + '/../' # diretório base local
+dirBaseLocal = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') # diretório base local
 md_dir = dirBaseLocal + r'scripts_conversao_pdf/out/consolidado.md' # md bruto de saída 
 md_dir_out = dirBaseLocal + r'scripts_conversao_pdf/out/Manual_DSG_Tools.md' # md refinado - pronto para o início do bloco de conversão para PDF
 img_dir_git_dsg = r'https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/' # diretório base Github
@@ -42,7 +42,7 @@ dirImg = dirBaseLocal + r'imagens/'
 latex_name = os.path.abspath(md_dir_out).split('.md')[0] + '.tex'
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 #gifDict = dict() # dicionário de .GIF no texto
-GIT_CHANGE_LOG_TITLE = '## Alterações da versão 3.2' # se preenchido, removerá o changelog da Intro do PDF
+GIT_CHANGE_LOG_TITLE = '## Alterações da versão 4.0' # se preenchido, removerá o changelog da Intro do PDF
 VERSAO_DSG_TOOLS = '4.0dev'
 DATA_EDICAO_MANUAL = '23 de janeiro de 2019'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
