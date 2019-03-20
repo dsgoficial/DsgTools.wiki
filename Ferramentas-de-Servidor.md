@@ -2,15 +2,11 @@ Conjunto de ferramentas disponibilizadas para a gestão de bancos de dados geoes
 
 ## Configurar servidores
 
-Aqui é possível ver um vídeo mostrando como realizar a configuração de servidores. Para maiores detalhes conceituais existem, abaixo do vídeo, os conceitos relacionados.
-
-[![Configurar Sevidor 1](http://img.youtube.com/vi/7jUluKrOz44/0.jpg)](http://www.youtube.com/watch?v=7jUluKrOz44)
-
 Para se iniciar o uso do plugin os servidores de banco de dados devem ser catalogados. Este catálogo é feito no menu:
 
 `DSGTools` > `Ferramentas de Servidor` > `Configurar servidores`
 
-A janela a seguir é onde são listados os servidores configurados. É possivel adicionar ( `Adicionar` ), remover ( `Remover` ), editar ( `Editar` ) e testar ( `Testar` ) uma se a conexão está acessível.
+A janela a seguir é onde são listados os servidores configurados. É possivel adicionar ( `Adicionar` ), remover ( `Remover` ), editar ( `Editar` ) e testar ( `Testar` ) se uma conexão está acessível.
 
 ![janela de configuração de bancos de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/2-catalogo_de_servidores/2-catalogo_de_servidores.png)
 

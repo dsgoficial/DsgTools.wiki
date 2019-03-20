@@ -18,6 +18,8 @@ Estas alterações instigaram o DSGTools realizar, também, uma grande modifica�
 
 A ferramenta de configuração de servidores, agora, conta com um campo ```Padrão```, que define qual a conexão PostgreSQL globalmente para o DSGTools, de modo que ferramentas tenham acesso agilizado aos bancos de dados da conexão escolhida.
 
+![janela da ferramenta de configuração de servidores.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/create_db.png)
+
 ## Ferramentas de Bancos de Dados
 
 1. **Criação de bancos de dados**

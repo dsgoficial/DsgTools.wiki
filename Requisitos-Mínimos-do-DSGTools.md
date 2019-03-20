@@ -7,8 +7,8 @@ São necessários ao funcionamento adequado do plugin os seguintes programas:
 
 __Usuários de Linux__
 
-É necessário que se instale algumas dependências para o funcionamento do plugin em ambiente Linux: ```python-qt4-sql``` , ```libqt4-sql-psql``` e ```libqt4-sql-sqlite```. Basta executar as linhas de comando abaixo:
+É necessário que se instale algumas dependências para o funcionamento do plugin em ambiente Linux: ```python3-pyqt5.qtsql``` , ```libqt5sql5-psql``` e ```libqt5sql5-sqlite```. Basta executar as linhas de comando abaixo:
 
-- `sudo apt-get install python-qt4-sql`
-- `sudo apt-get install libqt4-sql-psql`
-- `sudo apt-get install libqt4-sql-sqlite`
+- `sudo apt-get install python3-pyqt5.qtsql`
+- `sudo apt-get install libqt5sql5-psql`
+- `sudo apt-get install libqt5sql5-sqlite`
