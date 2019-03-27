@@ -11,7 +11,7 @@ Correção      | desc
 Identificação | desc
 Manipuçação   | desc
 De Rede       | desc
-Toplógicos    | desc
+Topológicos   | desc
 Outros        | desc
 
 ## Processos geométricos
@@ -235,7 +235,7 @@ Raio de busca | Real | Não | Distância mínima de uma feição a outra (de uma
 Camada de filtro do tipo linha | Lista de camadas vetoriais | Sim | Camadas do tipo linhas a serem adicionadas à regra de checagem de proximidade quando for buscar feições próximas à analisada.
 Camada de filtro do tipo polígono | Lista de camadas vetoriais | Sim | Camadas do tipo polígono a serem adicionadas à regra de checagem de proximidade quando for buscar feições próximas à analisada.
 Ignorar pontas soltas em linhas não segmentadas | Booleano | Não | .
-Ignorar raio de busca na própria camada | Booleano | Não | Indica se o algoritmo deve considerar que as linhas de uma mesma camada devem SEMPRE se tocar.
+Ignorar raio de busca na própria camada | Booleano | Não | Indica se o algoritmo deve considerar que as linhas de uma mesma camada SEMPRE se tocam.
 
 ### Identificar pontos duplicados na cobertura terrestre
 
