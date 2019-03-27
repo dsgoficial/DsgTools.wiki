@@ -31,7 +31,7 @@ dict_capt = {
     9 : "Opções.md"
 }
 ## converter links
-dirBaseLocal = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') # diretório base local
+dirBaseLocal = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../') # diretório base local
 md_dir = dirBaseLocal + r'scripts_conversao_pdf/out/consolidado.md' # md bruto de saída 
 md_dir_out = dirBaseLocal + r'scripts_conversao_pdf/out/Manual_DSG_Tools.md' # md refinado - pronto para o início do bloco de conversão para PDF
 img_dir_git_dsg = r'https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/' # diretório base Github
