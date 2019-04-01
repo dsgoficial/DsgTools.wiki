@@ -178,17 +178,6 @@ Parâmetro | Tipo | Opcional | Descrição
 Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de geometrias duplicadas.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 
-### Identificar geometrias duplicadas
-
-Processo que identifica feições com geometrias iguais (não considera o conjunto de atributos das feições).
-
-Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
-
-Parâmetro | Tipo | Opcional | Descrição
-------------|:-------:|:-------:|------------------------------------
-Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de geometrias duplicadas.
-Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-
 ### Identificar linhas duplicadas na cobertura terrestre
 
 VAI SER RENOMEADO
@@ -205,9 +194,16 @@ Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Tolerância de comprimento de linha | Real | Não | Indica o comprimento mínimo que uma linha pode ter para que não seja considerada pequena.
 
-### Identificar polígonos duplicados na cobertura terrestre
+### Identificar polígonos duplicados intercamadas
 
-VAI SER RENOMEADO
+Processo que busca por polígonos de mesma geometria. Não é considerado a tupla de atributos das feições, de modo a considerar todas as camadas selecionadas como uma única (e.g. **geometrias** iguais de camadas diferentes também são identificadas como _flag_).
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camadas do tipo linha da cobertura terrestre | Lista de camadas vetoriais | Não | Camadas que serão processadas em busca de polígonos duplicados, considerando-se apenas a geometria das feições, como se fossem uma camada única.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
 
 ### Identificar polígonos pequenos
 
@@ -237,9 +233,16 @@ Camada de filtro do tipo polígono | Lista de camadas vetoriais | Sim | Camadas 
 Ignorar pontas soltas em linhas não segmentadas | Booleano | Não | .
 Ignorar raio de busca na própria camada | Booleano | Não | Indica se o algoritmo deve considerar que as linhas de uma mesma camada SEMPRE se tocam.
 
-### Identificar pontos duplicados na cobertura terrestre
+### Identificar pontos duplicados intercamadas
 
-VAI SER RENOMEADO
+Processo que busca por pontos de mesma geometria. Não é considerado a tupla de atributos das feições, de modo a considerar todas as camadas selecionadas como uma única (e.g. **geometrias** iguais de camadas diferentes também são identificadas como _flag_).
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Camadas do tipo linha da cobertura terrestre | Lista de camadas vetoriais | Não | Camadas que serão processadas em busca de pontos duplicados, considerando-se apenas a geometria das feições, como se fossem uma camada única.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.
 
 ### Identificar sobreposições
 
@@ -266,7 +269,7 @@ Camada de entrada | Camada vetorial | Não | Camada a ser processada .
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Tolerância | Real | Não | .
 
-### Colar camada em camada
+### Colar camadas em camadas
 
 Atrai feições de uma camada a outra, de referência, quando a distância entre elas é menor ou igual ao raio de atração.
 
@@ -307,7 +310,7 @@ Parâmetro | Tipo | Opcional | Descrição
 Camada de entrada | Camada vetorial | Não | Camada a ter a geometria de suas feições desagregada.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 
-### Dissolve polígonos com mesmo conjunto de atributos
+### Dissolve polígono com mesmo conjunto de atributos
 
 Une polígonos adjacentes que compartilham um mesmo conjunto de atributos.
 
@@ -341,7 +344,7 @@ Problemas como os presentes na figura a seguir poderão ser resolvidos automatic
 
 ![feições da figura anterior após a aplicação do processo `Limpar geometrias`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao23_resultados.png)
 
-### Remover geometrias vazias e atualizar camadas
+### Remover geometrias vazias e atualizar camada
 
 Remove feições registradas na camada associadas a uma geometria vazia.
 
@@ -423,7 +426,7 @@ As classes dos nós da rede estão conforme <CITAÇÃO DO ARTIGO!>, sendo adicio
 
 <TABELA DE CLASSES DE NÓS!>
 
-### Verificar direcionamento de rede de drenagem
+### Verificar direcionamento de redes de drenagem
 
 Identifica e cria os nós de uma rede de drenagem.
 
