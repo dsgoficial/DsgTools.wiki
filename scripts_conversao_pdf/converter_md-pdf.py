@@ -44,7 +44,7 @@ dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 #gifDict = dict() # dicionário de .GIF no texto
 GIT_CHANGE_LOG_TITLE = '## Alterações da versão 4.0' # se preenchido, removerá o changelog da Intro do PDF
 VERSAO_DSG_TOOLS = '4.0dev'
-DATA_EDICAO_MANUAL = '23 de janeiro de 2019'
+DATA_EDICAO_MANUAL = '5 de abril de 2019'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
 VERSAO_QGIS_SUPORTE = '3.4'
 EQUIPE_EDICAO_MANUAL = 'Cap Philipe \\textbf{BORBA} \\\\1º Ten João P. \\textbf{ESPERIDIÃO}' # '\\' = nova linha - não esquecer de escape

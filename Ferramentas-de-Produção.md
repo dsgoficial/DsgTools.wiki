@@ -1,4 +1,6 @@
-Um conjunto de ferramentas de produção está sendo adicionado ao DsgTools, de forma que possam auxiliar os usuários em suas atividades de produção de geoinformação.
+As `Ferramentas de Produção` do DSGTools são desenvolvidas considerando as necessidades técnicas das linhas de produção das diversas unidades subordinadas à Diretoria de Serviço Geográfico (DSG).
+
+Em geral, são disponibilizadas ferramentas para a manipulação de geodados vetoriais, embora hajam algumas para _raster_, como `Visualização Dinâmica de Histograma` e `Tooltip de Bandas`.
 
 ![ferramentas de produção.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao1.png)
 
