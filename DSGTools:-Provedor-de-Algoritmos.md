@@ -1,6 +1,6 @@
 Os processos de validação do DSGTools são disponibilizados por meio da estrutra da ferramenta _`Processing`_, do próprio QGIS, por meio da criação de um provedor de algoritmos do DSGToools, tal qual o do GRASS, por exemplo.
 
-A estrutura de provedor de algoritmos permite a criação de modelos pelo `Modelador em processamento` da `Caixa de Ferramentas de processamento` do QGIS, de modo a criar encadeamentos entre os próprios algoritmos do DSGTools, além de todos os outros disponibilizados pelo QGIS.
+A estrutura de provedor de algoritmos permite a criação de modelos pelo `Modelador em processamento` da `Caixa de Ferramentas de processamento` do QGIS, de modo a criar encadeamentos entre os próprios algoritmos do DSGTools, além de todos os outros disponibilizados pelo QGIS. Além disso, os algoritmos de validação podem ser aplicados em quaisquer formato de dados vetoriais lidos pelo QGIS, não mais sendo exclusivo para bancos PostgreSQL, como era na versão para o QGIS2.
 
 Os algoritmos foram classificados em 7 (sete) categorias:
 
@@ -94,16 +94,6 @@ Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Ângulo mínimo | Real | Não | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para que não seja considerado inválido.
 
-Abaixo, pode-se ver a entrada do valor de 10° como limite.
-
-![parâmetros do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao20.png)
-
-Considere que a feição analisada será a da próxima figura.
-
-![feição a ser analisada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao21.png)
-
-Quando finalizado, o processo levantará _flags_ para posterior intervenção do operador, marcando os vértices mostrados na figura abaixo.
-
 ![_flags_ indicadas pelo processo `Identificar ângulos fora de limites`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao22.png)
 
 ### Identificar ângulos fora de limites na cobertura terrestre
@@ -130,6 +120,8 @@ Camadas do tipo polígono da CT | Lista de camadas vetoriais | Não | Camadas co
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Camada de referência | Camada vetorial | Sim | Camada de limites da região a ser analisada.
 
+![exemplo de _flag_ identificada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/gap_and_overlaps_earth_coverage_flag.png)
+
 ### Identificar buracos na camada
 
 Identifica feições de camadas do tipo polígono que possuem buracos em sua composição.
@@ -140,6 +132,8 @@ Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
 Camada de polígono de entrada | Camada vetorial | Não | Camada a ser processada em busca de buracos em suas feições.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+
+![exemplo de _flag_ identificada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/gap_on_layer_flag.png)
 
 ### Identificar e consertar geometrias inválidas
 
@@ -233,6 +227,8 @@ Camada de filtro do tipo polígono | Lista de camadas vetoriais | Sim | Camadas 
 Ignorar pontas soltas em linhas não segmentadas | Booleano | Não | .
 Ignorar raio de busca na própria camada | Booleano | Não | Indica se o algoritmo deve considerar que as linhas de uma mesma camada SEMPRE se tocam.
 
+![_zoom_ em uma das _flags_ levantadas.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao60.png)
+
 ### Identificar pontos duplicados intercamadas
 
 Processo que busca por pontos de mesma geometria. Não é considerado a tupla de atributos das feições, de modo a considerar todas as camadas selecionadas como uma única (e.g. **geometrias** iguais de camadas diferentes também são identificadas como _flag_).
@@ -254,6 +250,8 @@ Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
 Camada de polígonos de entrada | Camada vetorial | Não | Camada a ser processada em busca de sobreposições entre suas feições.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+
+![exemplo de _flag_ identificada.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/overlap_on_layer_flag.png)
 
 ## Processos de Manipulação
 
@@ -325,6 +323,10 @@ Campos a ignorar | Lista de atributos | Sim | Atributos que devem ser ignorados 
 Ignorar campos virtuais | Booleano | Não | Indica se o algoritmo deve levar atributos virtuais gerados pelo usuário em consideração quando for comparar feições.
 Ignorar campos de chaves primárias | Booleano | Não | Indica se o algoritmo deve levar atributos usados como chaves primárias (e.g. ID) gerados pelo usuário em consideração quando for comparar feições.
 
+![antes da execução do processo `Dissolver Polígonos com Atributos Comuns`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/diss_pol_atr_comum_antes.png)
+
+![após a execução do processo `Dissolver Polígonos com Atributos Comuns`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/diss_pol_atr_comum_depois.png)
+
 ### Limpar geometrias
 
 Algoritmo que utiliza o GRASS. Executa operações de _snap_, remoção de pontas soltas, quebra de linhas/limites em interseções de geometrias (remoção de _loop_ colapsado, por exemplo), remoção de ângulos pequenos (precisão do GRASS) e _snaps_.
@@ -366,6 +368,10 @@ Parâmetro | Tipo | Opcional | Descrição
 Camada de entrada | Camada vetorial | Não | Camada a ter a geometria de suas feições avaliadas.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Raio de atração (_snap_) | Real | Não | Distância entre as feições para que sejam consideradas conectadas.
+
+![antes do execução do processo `Seccionar Linhas com Linhas`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/line_on_line_overlay_before.png)
+
+![resultados do processo.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/line_on_line_overlay_after.png)
 
 ### _Snap_ hierárquico entre camadas
 
@@ -425,6 +431,8 @@ Camada de nós da rede | Camada vetorial | Não | Camada do tipo ponto que irá 
 As classes dos nós da rede estão conforme <CITAÇÃO DO ARTIGO!>, sendo adicionada a classe ```Nó próximo a vala```, conforme a tabela abaixo:
 
 <TABELA DE CLASSES DE NÓS!>
+
+![classes de nós.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/node_classes.png)
 
 ### Verificar direcionamento de redes de drenagem
 
