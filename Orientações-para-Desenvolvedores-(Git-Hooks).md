@@ -1,6 +1,6 @@
 ## Versionamento das distribuições em desenvolvimento
 
-Considerando o alto dinamismo do código das versões em desenvolvimento, foi proposto a adição do último _commit_ realizado à _tag_ de versão das distribuições `dev` (e.g. `4.0-dev_40e7fbadcf4fb92229c281122b64b276d5c0ab94`).
+Considerando o alto dinamismo do código das versões em desenvolvimento, foi proposto a adição do último _commit_ realizado à _tag_ de versão das distribuições `dev` (e.g. `4.0-dev_40e7fbadcf4fb92229c281122b64b276d5c0ab94`), de modo a facilitar a identificação de _bugs_ e acompanhamento dos _issues_ abertos.
 
 Para isso, considerou-se:
 
@@ -32,7 +32,7 @@ Vale destacar alguns pontos:
 - o nome do arquivo dentro da pasta _hook_ define o "instante" de execução do _script_ durante o processo de funcionamento do git;
 - o arquivo deve ser executável (```chmod +x file```);
 - não há restrição de linguagem, mas há de se observar o que consta no item anterior. A adição de _shebangs_ (`#!/usr/bin/python`) no começo do arquivo é importante para a definição de qual executável irá "usar" o _script_;
-- como **a modificação de qualquer arquivo no repositório altera a _hash_ do _commit_**, o hash associado às versões dev são referentes ao commit **anterior ao mais recente** (o que está sendo feito); e
+- como **a modificação de qualquer arquivo no repositório altera a _hash_ do _commit_**, o _hash_ associado às versões dev são referentes ao commit **anterior ao mais recente** (o que está sendo feito); e
 - versões estáveis não possuem um _commit_ associado à sua _tag_.
 
 ## Links de apoio
