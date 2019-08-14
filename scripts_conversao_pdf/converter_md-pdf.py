@@ -4,13 +4,8 @@ import os # , sys
 """
 Script geral para a conversão a partir dos arquivos da Wiki do DsgTools.
 
-Este script é a junção, na sequência, dos arquivos 'consolida_mardown.py',
-'conver_link2dir.py' e 'markdown2pdf.py'.
-Para fins de teste e observação de comportamento, estes arquivos foram
-mantidos no git e são atualizados conforme o que consta neste script.
-
 Nota: há o "suporte a GIF", comentado. Caso queira utilizar os GIF no PDF,
-descomentar as linhas e adicionar "\usepackage{movie15}" ao preâmbulo do 
+descomente as linhas e adicione "\usepackage{movie15}" ao preâmbulo do 
 LaTeX.
 
 Pré-requisitos:
@@ -26,19 +21,17 @@ dict_capt = {
     # 0 : "_Sidebar.md", # ignorada
     0 : "Home.md",
     1 : "Introdução.md",
-    2 : "Requisitos-Mínimos-do-Plugin-DSG-Tools.md",    
-    3 : "Catálogo-de-Servidores.md",
+    2 : "Requisitos-Mínimos-do-DSGTools.md",
+    3 : "Ferramentas-de-Servidor.md",
     4 : "Ferramentas-de-Banco-de-Dados.md",
     5 : "Ferramentas-de-Camadas.md",
-    6 : "BDGEx.md",
+    6 : "DSGTools:-Provedor-de-Algoritmos.md",
     7 : "Ferramentas-de-Produção.md",
-    8 : "Ferramentas-para-Imagens.md",
-    9 : "Ferramentas-de-Inventário.md",
-    10 : "Instalador-de-Modelos-e-Scripts.md",
-    11 : "Converter-Banco-de-Dados.md"    
+    8 : "BDGEx.md",
+    9 : "Opções.md"
 }
 ## converter links
-dirBaseLocal = os.path.dirname(os.path.abspath(__file__)) + '/../' # diretório base local
+dirBaseLocal = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../') # diretório base local
 md_dir = dirBaseLocal + r'scripts_conversao_pdf/out/consolidado.md' # md bruto de saída 
 md_dir_out = dirBaseLocal + r'scripts_conversao_pdf/out/Manual_DSG_Tools.md' # md refinado - pronto para o início do bloco de conversão para PDF
 img_dir_git_dsg = r'https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/' # diretório base Github
@@ -49,12 +42,12 @@ dirImg = dirBaseLocal + r'imagens/'
 latex_name = os.path.abspath(md_dir_out).split('.md')[0] + '.tex'
 dir_cover = dirBaseLocal + 'scripts_conversao_pdf/cover-template.tex'
 #gifDict = dict() # dicionário de .GIF no texto
-GIT_CHANGE_LOG_TITLE = '## Alterações da versão 3.2' # se preenchido, removerá o changelog da Intro do PDF
-VERSAO_DSG_TOOLS = '3.2'
-DATA_EDICAO_MANUAL = '30 de julho de 2018'
+GIT_CHANGE_LOG_TITLE = '## Alterações da versão 4.0' # se preenchido, removerá o changelog da Intro do PDF
+VERSAO_DSG_TOOLS = '4.0dev'
+DATA_EDICAO_MANUAL = '5 de abril de 2019'
 LOCAL_EDICAO_MANUAL = 'Brasília-DF'
-VERSAO_QGIS_SUPORTE = '2.18'
-EQUIPE_EDICAO_MANUAL = 'Cap Luiz Cláudio e 1º Ten Borba \\\\ 1º Ten Esperidião' # '\\' = nova linha - não esquecer de escape
+VERSAO_QGIS_SUPORTE = '3.4'
+EQUIPE_EDICAO_MANUAL = 'Cap Philipe \\textbf{BORBA} \\\\1º Ten João P. \\textbf{ESPERIDIÃO}' # '\\' = nova linha - não esquecer de escape
 
 print '\nConsolidação de arquivos Markdown iniciada.\n'
 
@@ -201,8 +194,10 @@ latex_content = """
 # são tornadas estáticas, ou seja, a posição delas não mais varia de
 # acordo com o texto. Um dos replace é pra garantir que as imagens 
 # da capa mantenham os temanhos desejados.
-with open(latex_name, "w") as latex_file: 
-	latex_file.write(latex_content.replace('\includegraphics', \
+bibliographyDir = os.path.join(dirBaseLocal, 'scripts_conversao_pdf', 'bibliografia', 'bib.tex')
+with open(latex_name, "w") as latex_file, open(bibliographyDir, 'r') as f:
+    latex_content += f.read()
+    latex_file.write(latex_content.replace('\includegraphics', \
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]').replace(\
         r'\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{'+ dirImg +r'dsg.png}', \
         r'\includegraphics[width=0.15\textwidth, keepaspectratio]{'+ dirImg +r'dsg.png}').replace(\

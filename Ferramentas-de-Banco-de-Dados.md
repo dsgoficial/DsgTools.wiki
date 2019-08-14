@@ -2,9 +2,11 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 
 ![ferramentas de banco de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/1-ferramentas_de_bd.png)
 
-## Criar PostGIS
+## Criar banco de dados
 
-_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DsgTools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não serão traduzidas adequadamente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
+### Criar PostGIS
+
+_Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSGTools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não serão traduzidas adequadamente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
 
 A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 
@@ -15,7 +17,7 @@ A criação de bancos de dados em PostGIS é feita a partir da seleção de:
 
 ![criação de um banco PostGIS.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
 
-## Criar SpatiaLite
+### Criar SpatiaLite
 
 A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 
@@ -28,7 +30,7 @@ A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
 
 ## Criação de Banco de Dados em Lote
 
-Visando os grandes produtores de geoinformação o DsgTools permite a criação de bancos de dados em lote, como se pode ver na figura abaixo, facilitando a criação de bancos para grandes projetos.
+Visando os grandes produtores de geoinformação o DSGTools permite a criação de bancos de dados em lote, como se pode ver na figura abaixo, facilitando a criação de bancos para grandes projetos.
 
 ![criação de um lote de bancos de dados.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/4-ferramentas_de_bd.png)
 
@@ -63,3 +65,19 @@ Como resultado do exemplo da figura será criado os seguintes bancos de dados:
                     projeto_ram2_2016
 	    
                     projeto_ram3_2016
+
+## Converter banco de dados
+
+A ferramenta de conversão de banco de dados foi reestruturada para o QGIS 3.0. Esta ferramenta permite a filtragem de quais camadas devem ser convertidas, assim como um filtro por meio de expressão pode ser aplicado além das opções de filtro espacial: _buffer_ e _clip_.
+
+Além disso, a conversão oferece mais opções de conversão: saída em Geopackage e a incorporação da criação de bancos PostGIS, SpatiaLite e Geopackage ao processo de conversão.
+
+_Drivers_ atualmente suportados:
+
+Leitura | Escrita
+--------------------|--------------------
+Shapefile, Geopackage, PostGIS, SpatiaLite | **Geopackage**, **PostGIS**, **SpatiaLite**
+
+Na tabela acima, os *drivers* em negrito permitem a __criação__ de bancos como *output*.
+
+Por enquanto há apenas o suporte para a conversão entre modelos EDGV de mesma versão (conversão simples).
