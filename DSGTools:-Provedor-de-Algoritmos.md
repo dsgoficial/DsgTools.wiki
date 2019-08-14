@@ -9,7 +9,7 @@ Classificação | Descrição
 Geométricos   | desc
 Correção      | desc
 Identificação | desc
-Manipuçação   | desc
+Manipulação   | desc
 De Rede       | desc
 Topológicos   | desc
 Outros        | desc
