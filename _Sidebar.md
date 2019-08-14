@@ -46,7 +46,7 @@
    [7.18-DSGTools: Visualização Dinâmica de Histograma](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-visualiza%C3%A7%C3%A3o-din%C3%A2mica-de-histograma)  
    [7.19-DSGTools: Definir Valor de Ponto](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-definir-valor-de-ponto)  
 ### [8-BDGEx](https://github.com/dsgoficial/DsgTools/wiki/BDGEx)  
-### [9-Opções do DSGTools](https://github.com/dsgoficial/DsgTools/wiki/BDGEx)  
+### [9-Opções do DSGTools](https://github.com/dsgoficial/DsgTools/wiki/Opções)  
 ### [10-Requisitos Mínimos do Plugin DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Requisitos-M%C3%ADnimos-do-Plugin-DSG-Tools)  
 
 ### [Changelogs](https://github.com/dsgoficial/DsgTools/wiki/Changelogs)
