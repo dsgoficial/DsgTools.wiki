@@ -32,7 +32,7 @@ Vale destacar alguns pontos:
 - o nome do arquivo dentro da pasta _hook_ define o "instante" de execução do _script_ durante o processo de funcionamento do git;
 - o arquivo deve ser executável (```chmod +x file```);
 - não há restrição de linguagem, mas há de se observar o que consta no item anterior. A adição de _shebangs_ (`#!/usr/bin/python`) no começo do arquivo é importante para a definição de qual executável irá "usar" o _script_;
-- como **a modificação de qualquer arquivo no repositório altera a _hash_ do _commit_**, o _hash_ associado às versões dev são referentes ao _commit_ **anterior ao mais recente** (logo, **o último _commit_ que já foi realizado**); e
+- como **a modificação de qualquer arquivo no repositório altera a _hash_ do _commit_**, a _hash_ associada às versões dev são referentes ao _commit_ **anterior ao mais recente** (logo, **o último _commit_ que já foi realizado**); e
 - versões estáveis não possuem um _commit_ associado à sua _tag_.
 
 ## Links de apoio

@@ -4,29 +4,29 @@ Para se iniciar a aquisicação de dados com o uso do padrão da EDGV é necess�
 
 ## Criar banco de dados
 
-### Criar PostGIS
+### Criar PostGIS, SpatiaLite ou Geopackage
 
 _Observação: Caso se deseje acessar um banco de dados já criado em vez de criar um novo através do DSGTools, é possível utilizar a ferramenta Adicionar camada PostGIS. As listas de domínio, no entanto, não serão traduzidas adequadamente. Para tanto, basta configurar o servidor e carregar as camadas/categorias através do plugin no menu `Ferramentas de Camadas` ._
 
-A criação de bancos de dados em PostGIS é feita a partir da seleção de:
+A criação de bancos de dados sob a modelagem EDGV é suportada pelo DSGTools para os formatos PostGIS, SpatiaLite e Geopackage. Para se definir, basta escolher a opção desejada e clicar na aba correspondente.
 
-- escolha de um servidor previamente cadastrado ( `Servidor:` ) ou crie um clicando em `Configurar Servidor` ;
-- definição de um nome para o banco de dados ( `Banco de Dados:` );
-- escolha de um sistema de referência espacial ( `SRS:` ); e
-- seleção da versão da ET-EDGV ( `Versão da EDGV:` ) que será usada para a criação do banco de dados.
+O processo de criação é análogo entre os formatos, havendo diferenças apenas na seleção da base de destino, uma vez que bancos PostGIS funcionam sob a forma de **serviço**, e SpatiaLite e Geopackage, **arquivos**.
 
-![criação de um banco PostGIS.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/3-ferramentas_de_bd.png)
+Assim, como reflexo desta diferença fundamental, o parâmetro que de seleção do "local de armazenamento" da nova instância de banco é diferente: para PostGIS escolhe-se o servidor que irá receber o novo banco, enquanto nos demais, escolhe-se o diretório onde o arquivo do banco de saída será criado.
 
-### Criar SpatiaLite
+Os parâmetros de criação de bancos de dados EDGV são, portanto:
 
-A criação de bancos de dados em SpatiaLite é feita a partir da seleção de:
+Parâmetro | Exclusivo para | Descrição
+:----:|:----:|:---------
+`Server` | PostGIS | Servidor que irá abrigar o novo banco PostGIS criado.
+`Select Database` | SpatiaLite | Diretório para o arquivo gerado contendo o novo banco SpatiaLite.
+`Select File` | Geopackage | Diretório para o arquivo gerado contendo o novo banco Geopackage.
+`Select Projection` | Todos | Sistema de coordenadas de todas as camadas criadas.
+`Create from EDGV template` | Todos | Modelagem da EDGV cuja estrutura será criada no novo banco.
+`Create from database template` | Todos | Caso o usuário queira criar um banco cujo modelo não seja ofertado pelo DSGTools mas tenha uma "semenete", basta indicá-lo (deve ser PostGIS).
+`Database Name` | Todos | Nome do banco a ser criado.
 
-- uma pasta de destino para o arquivo SQLite ( `Selecionar Pasta` );
-- um sistema de referência espacial ( `Sistema de Coordenadas` );
-- definição de um nome do arquivo SQLite( `Nome do Arquivo` ); e
-- seleção da versão da versão da ET-EDGV ( `Versão EDGV` ) que será usada para a criação do banco de dados.
-
-![criação de um banco SpatiaLite.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/2-ferramentas_de_bd.png)
+![criação de bancos pelo DSGTools.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/3-ferramentas_de_bd/create_db.png)
 
 ## Criação de Banco de Dados em Lote
 
