@@ -166,6 +166,19 @@ IMPORTANTE: para a utilização da ferramenta é necessário que a camada ativa 
 
 ![aquisição de feição com a ferramenta `DSGTools: Ferramenta de Aquisição à Mão Livre`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
 
+## DSGTools: Ferramenta de Reshape à Mão Livre
+
+Tal qual a `Ferramenta de Aquisição à Mão Livre`, `Ferramenta de Reshape à Mão Livre` se baseia no movimento do mouse, porém com o objetivo de **alterar** a geometria das feições que cruza.
+
+Ativada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_reshape_button.png), ele possui dois comportamentos:
+
+>1. quando não existe feição selecionada na camada ativa e em edição, TODAS as feições cruzadas serão modificadas; e
+>2. quando existe ao menos uma feição selecionada na camada ativa e em modo de edição, SOMENTE feições selecionadas serão alteradas (e.g. caso a geometria desenhada cruze feições não selecionadas da camada em trabalho, estas NÃO serão modificadas).
+
+IMPORTANTE: para a utilização da ferramenta é necessário que a camada ativa seja do tipo polígono ou linha e que esteja em modo de edição.
+
+![aquisição de feição com a ferramenta `DSGTools: Ferramenta de Aquisição à Mão Livre`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
+
 ## DSGTools: Ferramenta de Área Mínima
 
 Esta é uma ferramenta voltada para a aquisição vetorial de acordo com a ET-ADGV. Ela permite que o operador defina a escala do produto e defina a área mínima a ser adquirida. Também é possível escolher a forma geométrica que auxiliará o operador (círculo ou quadrado). A ferramenta pode ser acessada pelo seguinte botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/botao_area_minima.png) a imagem presente na barra de ferramentas do DSGTools.
