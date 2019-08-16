@@ -32,7 +32,7 @@ A criação de bancos PostgreSQL e SpatiaLite, agora dividem uma mesma interface
 
 O conversor de dados foi completamente redesenhado. A interface foi refeita a fim de comportar uma nova proposta de conversão, que permite ao usuário a conversão M -> N (de mais de um banco para mais de uma fonte), sendo possível a conversão entre Geopackages, SpatiaLite, PostgreSQL e Shapefiles (?), sem restrições de qual o formato dos bancos de entrada ou dos de saída.
 
-Mais informações em: [seção de conversão de dados do manual]().
+Mais informações em: [seção de conversão de dados do manual](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#converter-banco-de-dados).
 
 ## Ferramentas de Produção
 
@@ -42,17 +42,19 @@ As ferramentas de produção tiveram mudanças pontuais, desde a apresentação 
 
 1. Caixa de Ferramentas de Validação
 
-Replanejou-se a interface de modo a propiciar ao usuário um ambiente de validação em que sejam bem definidos os fluxos de trabalho a serem executados, mantendo-se, assim, o passo com a gestão de projeto.
+(Ainda não está disponível)
+
+A interface está sendo reprojetada de modo a propiciar ao usuário um ambiente de validação em que sejam bem definidos os fluxos de trabalho a serem executados, mantendo-se, assim, o passo com a gestão de projeto.
 
 Além disso, os algoritmos de validação do DSGTools foram todos migrados para implementação em Python, adptou-se à caixa de algoritmos do Processing, criando o provedor de algoritmos do DSGTools. Esta alteração, além de permitir a integração com outros algoritmos disponibilizados no QGIS, permitiu a inclusão de rotinas do FME no fluxo de trabalho de validação pelo QGIS. Mais sobre os algoritmos do DSGTools na [seção de algoritmos de validação]().
 
 2. A ```Ferramenta de (Re)Classificação de Feições``` foi renomeada para ```Ferramenta de Classificação de Feição```
 
-3. Ferramenta de ângulo reto ?
+3. Ferramenta de Círculo foi removida do plugin, uma vez que há a disponibilização de uma, nativa do QGIS, que cumpre o que a ferramenta se propunha a realizar.
 
-4. A ```Ferramenta de Aquisição à Mão Livre``` agora oferece a opção de _reshape_ ao se segurar a tecla `Ctrl`.
+4. Adicionada a (```DSGTools: Ferramenta de Reshape à Mão Livre```)[], que ofere a opção de _reshape_ tal qual a ```DSGTools: Ferramenta de Aquisição à Mão Livre```.
 
-![exemplo de _reshape_]()
+![exemplo de _reshape_](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-reshape-%C3%A0-m%C3%A3o-livre)
 
 ## BDGEx
 
