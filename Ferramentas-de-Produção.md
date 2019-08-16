@@ -154,13 +154,9 @@ Por fim, finaliza-se a criação de uma feição de forma usual, clicando-se com
 
 ![feição adquirida.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/producao59.png)
 
-## DSGTools: Ferramenta de Aquisição de Círculos
-
-Tal qual a ferramenta `DSGTools: Ferramenta de aquisição com ângulos retos`, porém esta é utilizada para adquirir feições circulares. Inicia-se com o botão esquerdo do _mouse_, que será o centro do círculo e termina com o botão direito do _mouse_, após mover o mouse até que a feição tome o tamanho desejado. Pode ser utilizada em classes de geometria tipo linha.
-
 ## DSGTools: Ferramenta de Aquisição à Mão Livre
 
-Ferramenta que permite a aquisição de feições acompanhando o movimento do mouse sem a necessidade de cliques. Funciona para camadas de primitivas polígono ou linha. Iniciado pelo botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition_button.png).
+Ferramenta que permite a aquisição de feições acompanhando o movimento do _mouse_ sem a necessidade de cliques. Funciona para camadas de primitivas polígono ou linha. Iniciado pelo botão ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition_button.png).
 
 IMPORTANTE: para a utilização da ferramenta é necessário que a camada ativa seja do tipo polígono ou linha e que esteja em modo de edição.
 
@@ -258,4 +254,4 @@ Para utilizar a ferramenta `DSGTools: Definir Valor de Ponto` deve-se:
 
 ![escolha do campo "cota" a ser preenchido.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/set_point_value_from_raster1.png)
 
-A ferramenta pode ser utilizada tanto para adquirir um ponto (por meio de um clique em tela), ou (re)atributa um conjunto de pontos que for selecionados dentro de uma *bounding box* criada ao arrastar o mouse e segurando o clique esquerdo do mouse ao se segurar a tecla `Shift`.
+A ferramenta pode ser utilizada tanto para adquirir um ponto (por meio de um clique em tela), ou (re)atributa um conjunto de pontos que for selecionados dentro de uma *bounding box* criada ao arrastar o _mouse_ e segurando o clique esquerdo do _mouse_ ao se segurar a tecla `Shift`.
