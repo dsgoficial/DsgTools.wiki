@@ -17,7 +17,7 @@
 ### [5-Ferramentas de Camadas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Camadas)  
    [5.1-Carregar Camadas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Camadas#carregar-camadas)  
    [5.2-Criar Moldura](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Camadas#criar-moldura)  
-### [6-DSGTools: Provedor de Algoritmos](https://github.com/dsgoficial/DsgTools/wiki/BDGEx)  
+### [6-DSGTools: Provedor de Algoritmos](https://github.com/dsgoficial/DsgTools/wiki/DSGTools:-Provedor-de-Algoritmos)  
    [6.1-Processos Geométricos](https://github.com/dsgoficial/DsgTools/wiki/DSGTools:-Provedor-de-Algoritmos#processos-geom%C3%A9tricos)  
    [6.2-Processos de Correção](https://github.com/dsgoficial/DsgTools/wiki/DSGTools:-Provedor-de-Algoritmos#processos-de-corre%C3%A7%C3%A3o)  
    [6.3-Processos de Identificação](https://github.com/dsgoficial/DsgTools/wiki/DSGTools:-Provedor-de-Algoritmos#processos-de-identifica%C3%A7%C3%A3o)  
