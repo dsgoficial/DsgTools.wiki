@@ -34,6 +34,10 @@ O conversor de dados foi completamente redesenhado. A interface foi refeita a fi
 
 Mais informações em: [seção de conversão de dados do manual](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#converter-banco-de-dados).
 
+## Ferramentas de Camadas
+
+Foi adicionado o suporte ao carregamento de bancos Geopackage por meio do ```Layer Loader```.
+
 ## Ferramentas de Produção
 
 As ferramentas de produção tiveram mudanças pontuais, desde a apresentação das ferramentas no QGIS, conforme imagem abaixo, ao código _core_ de algumas de suas funcionalidades.
@@ -52,9 +56,11 @@ Além disso, os algoritmos de validação do DSGTools foram todos migrados para 
 
 3. Ferramenta de Círculo foi removida do plugin, uma vez que há a disponibilização de uma, nativa do QGIS, que cumpre o que a ferramenta se propunha a realizar.
 
-4. Adicionada a (```DSGTools: Ferramenta de Reshape à Mão Livre```)[], que ofere a opção de _reshape_ tal qual a ```DSGTools: Ferramenta de Aquisição à Mão Livre```.
+4. Adicionada a [```DSGTools: Ferramenta de Reshape à Mão Livre```](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-reshape-%C3%A0-m%C3%A3o-livre), que ofere a opção de _reshape_ tal qual a ```DSGTools: Ferramenta de Aquisição à Mão Livre```.
 
-![exemplo de _reshape_](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-reshape-%C3%A0-m%C3%A3o-livre)
+![exemplo de _reshape_](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_reshape1.png)
+
+5. Adicionada a [```DSGTools: Toggle Labels Visibility```](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-toggle-labels-visibility), que permite alternar de maneira eficiente a visibilidade de _labels_.
 
 ## BDGEx
 
