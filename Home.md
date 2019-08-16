@@ -14,7 +14,7 @@ O lançamento da nova versão LTR do QGIS ([QGIS Madeira '3.4'](https://www.qgis
 
 Estas alterações instigaram o DSGTools realizar, também, uma grande modificação em sua API, com refatorações de código, resenho de interfaces e, claro, correções de _bugs_ e melhorias de _performance_ e UX. A seguir, é apresentado as principais alterações do DSGTools.
 
-## [Ferramentas de Servidores]()
+## [Ferramentas de Servidor](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Servidor)
 
 A ferramenta de configuração de servidores, agora, conta com um campo ```Padrão```, que define qual a conexão PostgreSQL globalmente para o DSGTools, de modo que ferramentas tenham acesso agilizado aos bancos de dados da conexão escolhida.
 
