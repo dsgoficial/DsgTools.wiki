@@ -5,14 +5,14 @@ A estrutura de provedor de algoritmos permite a criação de modelos pelo `Model
 Os algoritmos foram classificados em 7 (sete) categorias:
 
 Classificação | Descrição
-----|------------------------
-Geométricos   | desc
-Correção      | desc
-Identificação | desc
-Manipulação   | desc
-De Rede       | desc
-Topológicos   | desc
-Outros        | desc
+|----|------------------------|
+| Geométricos   | Algoritmos que não compõem o grupo de **validação** do DSGTools que manipulam geometrias. |
+| Correção      | Processos de validação que corrigem problemas apontados por outros de identificação do DSGTools. |
+| Identificação | Apontam possíveis erros de validação. |
+| Manipulação   | Alteram as geometrias de feição, sem a necessidade de identificação dos locais de atuação anteriormente. |
+| De Rede       | Processos relacionados à validação de redes, utilizando-se de um conjunto de regras particular a cada rede (e.g. rede hidrográfica). |
+| Topológicos   | Consideram o relacionamento topológico na checagem das regras de validação dos dados. |
+| Outros        | Algoritmos complementares aos disponibilizados.​ |
 
 ## Processos geométricos
 
