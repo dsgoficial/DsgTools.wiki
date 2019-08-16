@@ -177,7 +177,17 @@ Ativada por meio do botão ![](https://raw.githubusercontent.com/wiki/dsgoficial
 
 IMPORTANTE: para a utilização da ferramenta é necessário que a camada ativa seja do tipo polígono ou linha e que esteja em modo de edição.
 
-![aquisição de feição com a ferramenta `DSGTools: Ferramenta de Aquisição à Mão Livre`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_acquisition1.png)
+![antes (a) e depois (b) do uso da `DSGTools: Ferramenta de Reshape à Mão Livre`.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_reshape1.png)
+
+## DSGTools: Toggle Labels Visibility
+
+Por meio da `DSGTools: Toggle Labels Visibility`, pode-se, rapidamente, alternar a visibilidade de _labels_ das camadas do canvas.
+
+Dispõe-se de 3 modos:
+
+1. alternar a visibilidade para TODAS as camadas registradas no canvas (por meio do ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/toggleAllLabels.png));
+2. alternar a visibilidade para o conjunto de camadas selecionadas no canvas (por meio do ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/toggleSelectedLayersLabel.png)); e
+3. alternar a visibilidade para SOMENTE a camadas ativa no canvas (por meio do ícone ![](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/toggleActiveLayerLabel.png)).
 
 ## DSGTools: Ferramenta de Área Mínima
 
