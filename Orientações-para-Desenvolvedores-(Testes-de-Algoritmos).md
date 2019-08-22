@@ -8,6 +8,8 @@ Neste protótipo, há apenas os testes para algoritmos de saída simples:
 - os que geram uma camada de saída de _output_ (camada derivada da de entrada, porém não é a mesma); e
 - algoritmos que alteram a própria camada de entrada e, assim, a saída seria "ela mesma".
 
+Ressalta-se que, devido às traduções serem um fator que adultera o teste de comparação (a camada exportada fica com a mensagem traduzida enquanto a de execução depende da seleção do usuário no momento), escolheu-se padronizar que **todas as os testes deverão ser realizado com o QGIS em INGLÊS**.
+
 ## Funcionamento dos testes
 
 Os testes possuem um comportamento simples:
@@ -72,9 +74,12 @@ Para a adição de um teste que, por exemplo, verifique se o resultado esperado 
 
 > O parâmetro `__comment` serve apenas para descrever o teste para os demais desenvolvedores. Deve ser sucinto, claro e direto.
 
-1. executar o algoritmo normalmente pelas diversas opções de execução do QGIS;
-2. confirmar se o resultado é o esperado manualmente/visualmente;
-3. adicionar o novo conjunto de parâmetros ao mapa de parâmetros do método [`algorithmParameters`](https://github.com/dsgoficial/DsgTools/blob/4414187223a07a51c950586a910bbdeec2920ec8/tests/test_ValidationAlgorithms.py#L215)
+Assim, para se adicionar o novo teste, deves-e:
+
+1. confirmar que o QGIS está em inglês;
+2. executar o algoritmo normalmente pelas diversas opções de execução do QGIS;
+3. confirmar se o resultado é o esperado manualmente/visualmente;
+4. adicionar o novo conjunto de parâmetros ao mapa de parâmetros do método [`algorithmParameters`](https://github.com/dsgoficial/DsgTools/blob/4414187223a07a51c950586a910bbdeec2920ec8/tests/test_ValidationAlgorithms.py#L215)
 
 Assim, o mapa de parâmetros passa a ser:
 
@@ -109,7 +114,7 @@ parameters = {
 }
 ```
 
-4. exportar a camada de saída (observar os casos apontados na primeira parte deste documento) como Geopackage com o nome test_**2** (uma vez que `NREXEC = 2`) tanto para o arquivo, quanto para a camada.
+5. exportar a camada de saída (observar os casos apontados na primeira parte deste documento) como Geopackage com o nome test_**2** (uma vez que `NREXEC = 2`) tanto para o arquivo, quanto para a camada.
 
 > IMPORTANTE: não altere definições da camada de saída (CRS, nome de atributo, etc) e atenção com a coluna de chave primária: se já existir uma coluna `OGC_FID` use `fid` (e vice-versa)!
 
