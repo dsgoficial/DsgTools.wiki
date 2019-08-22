@@ -50,9 +50,9 @@
 ### [10-Requisitos Mínimos do Plugin DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Requisitos-M%C3%ADnimos-do-Plugin-DSG-Tools)  
 
 ## Apêndices
-### [(DEV) Usando `Git Hooks`](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Git-Hooks))  
-### [(DEV) Suite de Testes de Algoritmos de Validação](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Testes-de-Algoritmos))  
-### [Changelogs](https://github.com/dsgoficial/DsgTools/wiki/Changelogs)  
+[(DEV) Usando `Git Hooks`](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Git-Hooks))  
+[(DEV) Suite de Testes de Algoritmos de Validação](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Testes-de-Algoritmos))  
+[Changelogs](https://github.com/dsgoficial/DsgTools/wiki/Changelogs)  
 
 # Licença
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Esta obra está licenciada como uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Atribuição-NãoComercial-Compartilha Igual 4.0 Internacional</a>.
