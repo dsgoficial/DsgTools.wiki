@@ -50,7 +50,6 @@
 ### [10-Requisitos Mínimos do Plugin DSG Tools](https://github.com/dsgoficial/DsgTools/wiki/Requisitos-M%C3%ADnimos-do-Plugin-DSG-Tools)  
 
 ## Apêndices
-
 ### [(DEV) Usando `Git Hooks`](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Git-Hooks))  
 ### [(DEV) Suite de Testes de Algoritmos de Validação](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Testes-de-Algoritmos))  
 ### [Changelogs](https://github.com/dsgoficial/DsgTools/wiki/Changelogs)  
