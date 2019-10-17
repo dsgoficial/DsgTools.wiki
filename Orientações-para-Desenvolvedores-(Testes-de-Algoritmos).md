@@ -22,7 +22,7 @@ Os testes possuem um comportamento simples:
 
 ## Registrando um novo teste
 
-Os testes buscam abarcar casos de uso da ferramenta em situação de produção e, assim, é necessário que um mesmo algoritmo seja testado sob diversos cenários possíveis. Assim, pode-se adicionar vários _test cases_ há um mesmo algoritmo.
+Os testes buscam abarcar casos de uso da ferramenta em situação de produção e, assim, é necessário que um mesmo algoritmo seja testado sob diversos cenários possíveis. Assim, pode-se adicionar vários _test cases_ a um mesmo algoritmo.
 
 ### Adicionando um _test case_ para um algoritmo já registrado
 
