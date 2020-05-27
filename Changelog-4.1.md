@@ -35,6 +35,8 @@ Também redesenhada, a `Caixa de Ferramentas de Classificação` agora pode ser 
 
 Além da manutenção de algoritmos já existentes, foram adicionados alguns outros, conforme apresentados a seguir.
 
+Obs.: o algoritmo `Identify Contour Line Out of Threshold` foi removido, uma vez que será englobado por outro processo, o `Identify Terrain Model Errors (Identificar erros de modelagem do terreno)`.
+
 #### Algoritmos de validação
 
 **1. Build polygons from center points and boundaries**
