@@ -36,7 +36,7 @@ Além da manutenção de algoritmos já existentes, foram adicionados alguns out
 
 #### Algoritmos de validação
 
-1. Build polygons from center points and boundaries
+**1. Build polygons from center points and boundaries**
 
 Nome traduzido proposto: `Construir polígonos a partir de limites e centroides`
 
@@ -48,7 +48,7 @@ Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
 Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
 
-2. Enforce spatial rules
+**2. Enforce spatial rules**
 
 Nome traduzido proposto: `Aplicar regras espaciais`
 
@@ -62,7 +62,7 @@ Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
 Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
 
-3. Identify unshared vertex on intersections
+**3. Identify unshared vertex on intersections**
 
 Nome traduzido proposto: `Identificar vértice não compartilhado em interseções`
 
@@ -78,11 +78,25 @@ Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO 
 
 #### Outros algoritmos
 
-1. Create frames with constraints
+**1. Create frames with constraints**
 
 Nome traduzido proposto: ``.
 
 
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+
+**2. Multiple output unit test**
+
+Nome traduzido proposto: `Testes de unidade de algoritmos de saída múltipla`.
+
+Executa uma série de testes programados e compara saídas com dados de controle de modo a verificar o correto funcionamento de algoritmos com mais de uma camada de saída.
+
+Algoritmo desenvolvido apenas para o ambiente de desenvolvimento e não será distribuídos nas versões estáveis pelo repositório do QGIS.
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -96,7 +110,7 @@ Esta é uma nova categoria de algoritmos, introduzida na versão 4.1 do DSGTools
 
 Com este conjunto de algoritmos, busca-se facilitar a gerência do plugin por meio de sistemas independentes que tenham acesso à execução da mesma instância do QGIS em que se encontra o plugin. Assim, pode-se, por exemplo, configurar as ferramentas do DSGTools por meio do SAP - Sistema de Apoio à Produção.
 
-1. Set Free Hand tool parameters
+**1. Set Free Hand tool parameters**
 
 Nome traduzido proposto: `Definir parâmetros da Ferramenta à Mão Livre`.
 
