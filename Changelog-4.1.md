@@ -107,7 +107,15 @@ Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
 Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
 
-**6. Unbuild polygons**
+**6. Douglas Peucker simplification for lines**
+
+Nome traduzido proposto: `Simplificação de Douglas Peucker para linhas`
+
+Aplicação do algoritmo de simplificação de geometrias de Douglas Peucker para camadas do tipo linha.
+
+![gif de exemplo de funcionamento]()
+
+**7. Unbuild polygons**
 
 Nome traduzido proposto: `Identificar vértices próximos a arestas`
 
