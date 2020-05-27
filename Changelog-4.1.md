@@ -2,7 +2,7 @@
 
 Entre uma série de mudanças de versões do QGIS, o DSGTools se modernizou e acompanhou as atualizações do _software_ por meio de correções de _bugs_, melhorias de desempenho e experiência de usuário além de algumas novas ferramentas.
 
-Este lançamento é desenvolvido para a versão LTR atual do QGIS, a QGIS 3.10.6 - A Coruña, embora seja compatível com outras versões do QGIS, e é composto pelas novidades a seguir descritas.
+O DSGTools 4.1 é desenvolvido para a versão LTR atual do QGIS, a QGIS 3.10.6 - A Coruña, embora funcione com outras versões do QGIS.
 
 ## Lançamentos 
 
