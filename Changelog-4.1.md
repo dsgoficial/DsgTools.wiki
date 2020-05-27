@@ -67,7 +67,49 @@ Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO 
 
 Nome traduzido proposto: `Identificar vértice não compartilhado em interseções`
 
+Este algoritmo considera que as interseções entre feições de duas camadas exigem a presença de um vértice para cada uma delas. Assim, identifica como _flag_ as interseções entre duas feições que não possuem um vértice compartilhado por ambas as feições.
 
+![gif de exemplo de funcionamento]()
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+
+**4. Identify unshared vertex on shared edges**
+
+Nome traduzido proposto: `Identificar vértice não compartilhado em arestas`
+
+Similarmente ao `Identify unshared vertex on intersections`, identifica que para feições que compartilhem uma aresta devem, obrigatoriamente, compartilhar os vértices. _Flags_ são apontadas nos vértices de arestas compartilhadas que não pertençam a todas as feições que compartilhem esta aresta.
+
+![gif de exemplo de funcionamento]()
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+
+**5. Identify vertex near edges**
+
+Nome traduzido proposto: `Identificar vértices próximos a arestas`
+
+Algoritmo que busca identificar vértices de um mesmo polígono que estejam próximo a uma aresta do próprio polígono. Assim, situações em que o polígono "afina" demais são detectadas, por exemplo.
+
+![gif de exemplo de funcionamento]()
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+
+**6. Unbuild polygons**
+
+Nome traduzido proposto: `Identificar vértices próximos a arestas`
+
+Este algoritmo desconstrói polígonos, transformando-o em um conjunto de linhas, equivalentes aos seus limites, e tem seus atributos expostos em uma camada de pontos (centorides). Assim, é o equivalente a uma "operação inversa" do que executa o algoritmo `Build polygons from center points and boundaries`.
 
 ![gif de exemplo de funcionamento]()
 
@@ -81,9 +123,9 @@ Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO 
 
 **1. Create frames with constraints**
 
-Nome traduzido proposto: ``.
+Nome traduzido proposto: `Criar molduras a partir de geometrias`.
 
-
+Para uma dada camada de feições vetoriais, são geradas molduras em toda a extensão da camada, de modo que todas as partes de todas as feições tenham a moldura de sua região criada.
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
