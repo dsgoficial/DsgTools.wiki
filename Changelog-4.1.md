@@ -1,4 +1,5 @@
 [INCOMPLETO]
+## Alterações da versão 4.1
 
 Entre uma série de mudanças de versões do QGIS, o DSGTools se modernizou e acompanhou as atualizações do _software_ por meio de correções de _bugs_, melhorias de desempenho e experiência de usuário além de algumas novas ferramentas.
 
