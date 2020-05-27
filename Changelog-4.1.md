@@ -26,22 +26,84 @@ Conforme o funcionamento da própria estrutura de processamento do QGIS, os algo
 
 #### Caixa de Ferramentas de Classificação
 
-Também redesenhada, a `Caixa de Ferramentas de Classificação` agora pode ser usada genericamente para quaisquer camadas vetoriais suportadas e carregadas no QGIS.
+Também redesenhada, a `Caixa de Ferramentas de Classificação` agora pode ser usada genericamente para quaisquer camadas vetoriais suportadas e carregadas no QGIS. Caso a camada possua mapa de valor atribuído a seus atributos, estes serão refletidos pelas interfaces da ferramenta.
 
 ![gif de exemplo de funcionamento]()
 
-#### Servidor de Processamento do DSGTools
+### Provedor de Algoritmos do DSGTools no QGIS
 
-Além da manutenção de algoritmos já existentes, foram adicionados alguns outros:
+Além da manutenção de algoritmos já existentes, foram adicionados alguns outros, conforme apresentados a seguir.
 
-1. Algoritmo de Verificação de Regras Espaciais
+#### Algoritmos de validação
+
+1. Build polygons from center points and boundaries
+
+Nome traduzido proposto: `Construir polígonos a partir de limites e centroides`
+
+Algoritmo criado para que se possam gerar polígonos a partir de camadas do tipo linha que definam os limites de cada polígono e centroides, que possuem seus atributos. Ao se reconstruir os polígonos a partir dos limites, associa-se espacialmente os centroides dentro de cada polígono gerado para, então, definir os atributos do novo polígono.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+
+2. Enforce spatial rules
+
+Nome traduzido proposto: `Aplicar regras espaciais`
+
+Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma coleção de camadas respeita um conjunto de regras espaciais (e.g. feições Camada A intersecta 1 ou mais feições da Camada B). Neste algoritmo, pode-se verificar, por exemplo, se as camadas de um banco ET-EDGV seguem as regras de relacionamento espacial proposta pela ET-ADGV.
 
 ![gif de exemplo de funcionamento]()
 
-< INSERIR TABELA DE PARÂMETROS >
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-2. Simplificação de Douglas Peucker para Linhas
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+
+3. Identify unshared vertex on intersections
+
+Nome traduzido proposto: `Identificar vértice não compartilhado em interseções`
+
+
 
 ![gif de exemplo de funcionamento]()
 
-< INSERIR TABELA DE PARÂMETROS >
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+
+#### Outros algoritmos
+
+1. Create frames with constraints
+
+Nome traduzido proposto: ``.
+
+
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+
+#### Algoritmos de ambiente
+
+Esta é uma nova categoria de algoritmos, introduzida na versão 4.1 do DSGTools. Estes algoritmos serão utilizados para a configuração de parâmetros de todas as ferramentas do DSGTools.
+
+Com este conjunto de algoritmos, busca-se facilitar a gerência do plugin por meio de sistemas independentes que tenham acesso à execução da mesma instância do QGIS em que se encontra o plugin. Assim, pode-se, por exemplo, configurar as ferramentas do DSGTools por meio do SAP - Sistema de Apoio à Produção.
+
+1. Set Free Hand tool parameters
+
+Nome traduzido proposto: `Definir parâmetros da Ferramenta à Mão Livre`.
+
+Define os parâmetros que serão utilizados no funcionamento das `Ferramenta à Mão Livre` (aquisição e _reshape_) no QGIS.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
