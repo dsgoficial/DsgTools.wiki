@@ -194,7 +194,7 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
 Algorithms to be tested | Lista de opções | Não | Opções de algoritmos que terão seus testes unitários executados de modo a confirmar se todos estão passando.
-DSGTools Multiple Output Algorithms Unit Tests | Sim | Camada sem geometria que conterá o resultado da execução de todos os testes unitários para cada algoritmo de saída múltipla selecionado.
+DSGTools Multiple Output Algorithms Unit Tests | Camada vetorial | Sim | Camada sem geometria que conterá o resultado da execução de todos os testes unitários para cada algoritmo de saída múltipla selecionado.
 
 #### Algoritmos de ambiente
 
