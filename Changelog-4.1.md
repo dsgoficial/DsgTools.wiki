@@ -49,7 +49,13 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+Center Point Layer | Camada vetorial | Não | Camada de pontos que irão ser utilizadas como centroides das áreas formadas e que possuem os atributos dos polígonos formados.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
+Fields to ignore | Lista de atributos | Sim | Atributos da camada de centroides que serão ignorados ao se definir os atributos do polígono gerado.
+Line Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha que terão suas feições utilizadas como fronteiras para os polígonos formados.
+Polygon Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que terão as bordas de suas feições utilizadas como fronteiras para os polígonos formados, tal qual as linhas limitantes.
+Geographic Boundary | Camadas vetorial | Sim | Fronteira geográfica da região (moldura), que também servirão como limitantes dos novos polígonos.
+Ouput Polygons | Camadas vetorial | Sim | Camada de saída que conterá os polígonos gerados.
 
 **2. Enforce spatial rules**
 
@@ -63,7 +69,17 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+Spatial Rules Set | Real | Não | Tabela de criação de regras. Cada linha é uma regra espacial que será aplicada.
+Spatial Rules Set (Rule name) | Text | Não | Coluna que apresenta um nome amigável que representa a regra espacial aplicada. Não podem haver mais de uma regra com um mesmo nome.
+Spatial Rules Set (Layer A) | Camada vetorial | Não | Camada referência sob a qual será aplicado predicado espacial selecionado.
+Spatial Rules Set (Filter A) | Text | Sim | Filtro de feições aplicado na camada A, de modo a restringir as feições que serão utilizadas na regra espacial.
+Spatial Rules Set (Predicate) | Lista de opções | Não | Coluna que apresenta um nome amigável que representa a regra espacial aplicada.
+Spatial Rules Set (Layer B) | Text | Não | Camada que será relacionada à camada referência quando aplicado o predicado espacial selecionado (pode ser a mesma camada que A).
+Spatial Rules Set (Filter B) | Text | Sim | Filtro de feições aplicado na camada B, de modo a restringir as feições que serão utilizadas na regra espacial.
+Spatial Rules Set (Cardinality) | Text | Sim | Representa a multiplicade dos eventos observados ao se utilizar o predicado selecionado entre feições de A e B. Segue o padrão "Na..Nb", onde "Na" é o número de feições de A envolvidas, e "Nb", o de feições de B. Por default, é "1..*".
+Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo ponto observada por quaisquer das regras preenchidas.
+Linestring Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.
+Polygon Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
 
 **3. Identify unshared vertex on intersections**
 
@@ -77,7 +93,10 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo ponto que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
+Search radius | Real | Não | Distância máxima que se considera um nó próximo o suficiente de uma aresta de modo a considerá-lo "dividido" pelas feições.
 
 **4. Identify unshared vertex on shared edges**
 
@@ -91,7 +110,9 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo ponto que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
 
 **5. Identify vertex near edges**
 
@@ -105,7 +126,10 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+Input layer | Camada vetorial | Não | Camada de linhas ou polígonos que terá os nós de suas feições avaliados.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Search radius | Real | Não | Distância máxima para que se considere o nó de uma feição muito próximo a uma aresta desta mesma feição.
+Identify Vertex Near Edges Flags | Real | Não | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
 
 **6. Douglas Peucker simplification for lines**
 
@@ -114,6 +138,12 @@ Nome traduzido proposto: `Simplificação de Douglas Peucker para linhas`
 Aplicação do algoritmo de simplificação de geometrias de Douglas Peucker para camadas do tipo linha.
 
 ![gif de exemplo de funcionamento]()
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+< PARAM > | < PARAM_TYPE > | < OPTIONAL > | < SHORT_DESCRIPTION >.
 
 **7. Unbuild polygons**
 
@@ -127,7 +157,7 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+Polygon layers | Lista de camadas vetoriais | Não | Camadas de polígono que serão desconstruídos para centroides e linhas. Arestas compartilhadas, mesmo entre feições de camadas distintas, não serão duplicadas.
 
 #### Outros algoritmos
 
