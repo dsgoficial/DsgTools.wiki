@@ -158,10 +158,16 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
 Polygon layers | Lista de camadas vetoriais | Não | Camadas de polígono que serão desconstruídos para centroides e linhas. Arestas compartilhadas, mesmo entre feições de camadas distintas, não serão duplicadas.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entradas.
+Line Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha que terão suas feições utilizadas como fronteiras para os polígonos desconstruídos.
+Polygon Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que terão as bordas de suas feições utilizadas como fronteiras para os polígonos desconstruídos, tal qual as linhas limitantes.
+Geographic Boundary | Camadas vetorial | Sim | Fronteira geográfica da região (moldura), que também servirão como limitantes dos novos polígonos.
+Ouput Center Points | Camadas vetorial | Sim | Camada de saída que conterá os centroides gerados com os atributos dos polígonos desconstruídos.
+Ouput Boundaries | Camadas vetorial | Sim | Camada de saída que conterá os limites dos polígonos descontruídos.
 
 #### Outros algoritmos
 
-**1. Create frames with constraints**
+**1. Generate Systematic Grid Related to Layer**
 
 Nome traduzido proposto: `Criar molduras a partir de geometrias`.
 
@@ -171,7 +177,9 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+Input Polygon Layer | Camada vetorial | Não | Camada de polígonos que terá a extensão de suas feições cobertas por molduras geradas.
+Desired scale | Lista de opções | Não | Opções de escalas para as quais serão geradas as molduras.
+Created Frames | Camada vetorial | Sim | Camada de saída que irá conter as molduras geradas.
 
 **2. Multiple output unit test**
 
@@ -185,7 +193,8 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+Algorithms to be tested | Lista de opções | Não | Opções de algoritmos que terão seus testes unitários executados de modo a confirmar se todos estão passando.
+DSGTools Multiple Output Algorithms Unit Tests | Sim | Camada sem geometria que conterá o resultado da execução de todos os testes unitários para cada algoritmo de saída múltipla selecionado.
 
 #### Algoritmos de ambiente
 
@@ -203,4 +212,9 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Tolerância de comprimento de linha | Real | Não | < DESCRIÇÃO DO PARÂMETRO >.
+Free hand tolerance | Real | Não | .
+Free hand smooth iterations | Inteiro | Não | Quantidade de iterações do algoritmo de suavização de curvas de geometria adquirida.
+Free hand smooth offset | Real | Não | .
+Free hand algorithm iterations | Inteiro | Não | Quantidade de iterações do algoritmo de simplificação de geometria adquirida.
+Number of points removed on undo action | Inteiro | Não | Quantidade de nós que são desfeitos ao se voltar a última execução (desfazer) da feição em que se estiver trabalhando.
+Free hand tolerance | Real | Não | .
