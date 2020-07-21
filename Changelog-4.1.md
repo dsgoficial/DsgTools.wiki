@@ -121,15 +121,37 @@ Nome traduzido proposto: `Simplificação de Douglas Peucker para linhas`
 
 Aplicação do algoritmo de simplificação de geometrias de Douglas Peucker para camadas do tipo linha.
 
-![gif de exemplo de funcionamento]()
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/douglas_peucker_line.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-< PARAM > | < PARAM_TYPE > | < OPTIONAL > | < SHORT_DESCRIPTION >.
+Input Layers | Camada vetorial | Não | Camada, ou camadas de linhas, as quais serão simplificadas pelo algoritmo de Douglas Peucker.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Douglas Peucker Threshold | Real | Não | Corda do algoritmo Douglas Peucker dada em unidades do mapa. Para projeções geográficas é dada em graus decimais.
+Snap Radius | Real | Não | Raio de atração de vértices é dado em unidades do mapa. Para projeções geográficas é dada em graus decimais.
+Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
 
-**7. Unbuild polygons**
+**7. Douglas Peucker simplification for areas**
+
+Nome traduzido proposto: `Simplificação de Douglas Peucker para áreas`
+
+Aplicação do algoritmo de simplificação de geometrias de Douglas Peucker para camadas do tipo área.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/douglas_peucker_area.gif)
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Input Layers | Camada vetorial | Não | Camada, ou camadas de áreas, as quais serão simplificadas pelo algoritmo de Douglas Peucker.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Douglas Peucker Threshold | Real | Não | Corda do algoritmo Douglas Peucker dada em unidades do mapa. Para projeções geográficas é dada em graus decimais.
+Snap Radius | Real | Não | Raio de atração de vértices é dado em unidades do mapa. Para projeções geográficas é dada em graus decimais.
+Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
+
+**8. Unbuild polygons**
 
 Nome traduzido proposto: `Identificar vértices próximos a arestas`
 
