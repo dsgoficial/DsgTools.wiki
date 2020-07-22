@@ -1,4 +1,3 @@
-[INCOMPLETO]
 ## Alterações da versão 4.1
 
 Entre uma série de mudanças de versões do QGIS, o DSGTools se modernizou e acompanhou as atualizações do _software_ por meio de correções de _bugs_, melhorias de desempenho e experiência de usuário além de algumas novas ferramentas.
@@ -13,7 +12,7 @@ O DSGTools 4.1 é desenvolvido para a versão LTR atual do QGIS, a QGIS 3.10.6 -
 
 Também redesenhada, a `Caixa de Ferramentas de Classificação` agora pode ser usada genericamente para quaisquer camadas vetoriais suportadas e carregadas no QGIS. Caso a camada possua mapa de valor atribuído a seus atributos, estes serão refletidos pelas interfaces da ferramenta.
 
-![gif de exemplo de funcionamento]()
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/reclassification_toolbox.gif)
 
 ### Provedor de Algoritmos do DSGTools no QGIS
 
@@ -88,9 +87,9 @@ Search radius | Real | Não | Distância máxima que se considera um nó próxim
 
 Nome traduzido proposto: `Identificar vértice não compartilhado em arestas`
 
-Similarmente ao `Identify unshared vertex on intersections`, identifica que para feições que compartilhem uma aresta devem, obrigatoriamente, compartilhar os vértices. _Flags_ são apontadas nos vértices de arestas compartilhadas que não pertençam a todas as feições que compartilhem esta aresta.
+Similarmente ao `Identify unshared vertex on intersections`, identifica que para feições que compartilhem uma aresta(tanto em uma mesma camada quanto em camadas diferentes), estas devem obrigatoriamente, compartilhar os vértices. _Flags_ são apontadas nos vértices de arestas compartilhadas que não pertençam a todas as feições que compartilhem esta aresta.
 
-![gif de exemplo de funcionamento]()
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_unshared_vertex_on_shared_edges.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -106,7 +105,7 @@ Nome traduzido proposto: `Identificar vértices próximos a arestas`
 
 Algoritmo que busca identificar vértices de um mesmo polígono que estejam próximo a uma aresta do próprio polígono. Assim, situações em que o polígono "afina" demais são detectadas, por exemplo.
 
-![gif de exemplo de funcionamento]()
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_vertex_near_edges.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -156,11 +155,11 @@ Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | C
 
 **8. Unbuild polygons**
 
-Nome traduzido proposto: `Identificar vértices próximos a arestas`
+Nome traduzido proposto: `Desconstruir polígonos`
 
 Este algoritmo desconstrói polígonos, transformando-o em um conjunto de linhas, equivalentes aos seus limites, e tem seus atributos expostos em uma camada de pontos (centorides). Assim, é o equivalente a uma "operação inversa" do que executa o algoritmo `Build polygons from center points and boundaries`.
 
-![gif de exemplo de funcionamento]()
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/unbuild_polygons.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -181,6 +180,8 @@ Ouput Boundaries | Camadas vetorial | Sim | Camada de saída que conterá os lim
 Nome traduzido proposto: `Criar molduras a partir de geometrias`.
 
 Para uma dada camada de feições vetoriais, são geradas molduras em toda a extensão da camada, de modo que todas as partes de todas as feições tenham a moldura de sua região criada.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/generate_systematic_grid_related_2_layer.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -216,6 +217,8 @@ Com este conjunto de algoritmos, busca-se facilitar a gerência do plugin por me
 Nome traduzido proposto: `Definir parâmetros da Ferramenta à Mão Livre`.
 
 Define os parâmetros que serão utilizados no funcionamento das `Ferramenta à Mão Livre` (aquisição e _reshape_) no QGIS.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/set_freehand_tool_parameters.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
