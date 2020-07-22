@@ -29,6 +29,8 @@ Nome traduzido proposto: `Construir polígonos a partir de limites e centroides`
 
 Algoritmo criado para que se possam gerar polígonos a partir de camadas do tipo linha que definam os limites de cada polígono e centroides, que possuem seus atributos. Ao se reconstruir os polígonos a partir dos limites, associa-se espacialmente os centroides dentro de cada polígono gerado para, então, definir os atributos do novo polígono.
 
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/build_polygons_from_center_points.gif)
+
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 Parâmetro | Tipo | Opcional | Descrição
@@ -47,7 +49,7 @@ Nome traduzido proposto: `Aplicar regras espaciais`
 
 Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma coleção de camadas respeita um conjunto de regras espaciais (e.g. feições Camada A intersecta 1 ou mais feições da Camada B). Neste algoritmo, pode-se verificar, por exemplo, se as camadas de um banco ET-EDGV seguem as regras de relacionamento espacial proposta pela ET-ADGV.
 
-![gif de exemplo de funcionamento]()
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/enforce_spatial_rules.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -69,9 +71,9 @@ Polygon Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primi
 
 Nome traduzido proposto: `Identificar vértice não compartilhado em interseções`
 
-Este algoritmo considera que as interseções entre feições de duas camadas exigem a presença de um vértice para cada uma delas. Assim, identifica como _flag_ as interseções entre duas feições que não possuem um vértice compartilhado por ambas as feições.
+Este algoritmo considera que as interseções entre feições da mesma camada e de camadas diferentes exigem a presença de um vértice para cada uma delas. Assim, identifica como _flag_ as interseções entre duas feições que não possuem um vértice compartilhado por ambas as feições.
 
-![gif de exemplo de funcionamento]()
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_unshared_vertex_on_intersections.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -149,6 +151,7 @@ Input Layers | Camada vetorial | Não | Camada, ou camadas de áreas, as quais s
 Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
 Douglas Peucker Threshold | Real | Não | Corda do algoritmo Douglas Peucker dada em unidades do mapa. Para projeções geográficas é dada em graus decimais.
 Snap Radius | Real | Não | Raio de atração de vértices é dado em unidades do mapa. Para projeções geográficas é dada em graus decimais.
+Minimum area |
 Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
 
 **8. Unbuild polygons**
