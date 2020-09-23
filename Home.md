@@ -12,7 +12,7 @@
 
 O lançamento da nova versão LTR do QGIS ([QGIS Madeira '3.4'](https://www.qgis.org/pt_BR/site/forusers/download.html)) vem acompanhada de diversas [alterações de API](https://qgis.org/api/api_break.html) e tecnologias utilizadas (como PyQt5 e Python3).
 
-Estas alterações instigaram o DSGTools a realizar, também, uma grande modificação em sua API, com refatorações de código, resenho de interfaces e, claro, correções de _bugs_ e melhorias de _performance_ e UX. A seguir, é apresentado as principais alterações do DSGTools.
+Estas alterações instigaram o DSGTools a realizar, também, uma grande modificação em sua API, com refatorações de código, redesenho de interfaces, e claro, correções de _bugs_ e melhorias de _performance_ e UX. A seguir, é apresentado as principais alterações do DSGTools.
 
 Dentre as principais mudanças, destaca-se o novo paradigma de funcionamento da caixa de validação, que teve seus processos migrados para o Processing, estrutura nativa do QGIS, além da extensão de suporte a bancos Geopackage de modelagem EDGV em diversas ferramentas do DSGTools.
 
@@ -22,11 +22,11 @@ A ferramenta de configuração de servidores (PostgreSQL), agora, conta com um c
 
 ![janela da ferramenta de configuração de servidores.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/create_db.png)
 
-## Ferramentas de Bancos de Dados
+## [Ferramentas de Bancos de Dados](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Banco-de-Dados)
 
 1. **Criação de bancos de dados**
 
-A ferramenta de criação de bancos, agora dividem uma mesma interface, definindo-se qual o formato de banco a ser criado por meio de uma guia na sua janela.
+A ferramenta de criação de bancos de dados, agora dividem uma mesma interface, definindo-se qual o formato de banco a ser criado por meio de uma guia na sua janela.
 
 A criação de bancos de modelagem EDGV pelo DSGTools não mais oferece suporte à modelagem F Ter 2ª Ed (Força Terrestre 2ª Edição) e passa a oferecer bancos no formato Geopackage para as modelagens suportadas, além das já suportadas anteriormente PostgreSQL e SpatiaLite.
 
@@ -34,15 +34,19 @@ A criação de bancos de modelagem EDGV pelo DSGTools não mais oferece suporte 
 
 2. **Conversão de bancos de dados**
 
-O conversor de dados foi completamente redesenhado. A interface foi refeita a fim de comportar uma nova proposta de conversão, que permite ao usuário a conversão M -> N (de mais de uma fonte de dados para mais de um destino), sendo possível a conversão entre Geopackages, SpatiaLite e PostgreSQL, sendo possível a conversão direta entre formatos distintos.
+O conversor de dados foi completamente redesenhado. A interface foi refeita a fim de comportar uma nova proposta de conversão, que permite ao usuário a conversão M -> N (de mais de uma fonte de dados para mais de um destino), sendo possível a conversão entre Geopackages, SpatiaLite e PostgreSQL, e também a conversão direta entre formatos distintos.
 
 Mais informações em: [seção de conversão de dados do manual](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#converter-banco-de-dados).
 
-## Ferramentas de Camadas
+## [Ferramentas de Camadas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Camadas)
 
-Foi adicionado o suporte ao carregamento de bancos Geopackage por meio do ```Layer Loader```.
+Foi adicionado o suporte ao carregamento de bancos de dados Geopackage por meio do ```Layer Loader```.
 
-## Ferramentas de Produção
+## [Provedor de Algoritmos](https://github.com/dsgoficial/DsgTools/wiki/DSGTools-Provedor-de-Algoritmos)
+
+Os processos de validação do DSGTools são disponibilizados por meio da estrutra da ferramenta `_Processing_`, do próprio QGIS. Permitindo a criação de modelos pelo `Modelador em processamento` da `Caixa de Ferramentas de processamento` nativos do QGIS, de modo a criar encadeamentos entre os próprios algoritmos do DSGTools, além de todos os outros disponibilizados pelo QGIS. 
+
+## [Ferramentas de Produção](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o)
 
 As ferramentas de produção tiveram mudanças pontuais, desde a apresentação das ferramentas no QGIS, conforme imagem abaixo, ao código _core_ de algumas de suas funcionalidades.
 
@@ -50,11 +54,11 @@ As ferramentas de produção tiveram mudanças pontuais, desde a apresentação 
 
 1. Caixa de Ferramentas de Validação
 
-A interface foi reprojetada de modo a propiciar ao usuário um ambiente de validação em que sejam bem definidos os fluxos de trabalho a serem executados, mantendo-se, assim, o passo com a nova perspectiva gestão de projetos cartográficos proposto dentro da DSG.
+A interface foi reprojetada de modo a propiciar ao usuário um ambiente de validação em que sejam bem definidos os fluxos de trabalho a serem executados, mantendo-se, assim, o passo com a nova perspectiva de gestão de projetos cartográficos proposto dentro da DSG.
 
-Além disso, os algoritmos de validação do DSGTools foram todos migrados para implementação em exclusivamente Python, adaptando-os à caixa de algoritmos do Processing, criando o provedor de algoritmos do DSGTools. Esta alteração, além de permitir a integração com outros algoritmos disponibilizados no QGIS, permitiu a inclusão de rotinas do FME no fluxo de trabalho de validação pelo QGIS. Mais sobre os algoritmos do DSGTools na [seção de algoritmos de validação]().
+Além disso, os algoritmos de validação do DSGTools foram todos migrados para implementação exclusivamente em Python, adaptando-os à caixa de algoritmos do Processing, criando o provedor de algoritmos do DSGTools. Esta alteração, além de permitir a integração com outros algoritmos disponibilizados no QGIS, permitiu a inclusão de rotinas do FME no fluxo de trabalho de validação pelo QGIS. Mais sobre os algoritmos do DSGTools na [seção de algoritmos de validação]().
 
-A unidade básica de trabalho da Caixa de Validação passou a ser o `Fluxo de Trabalho`. O fluxo de trabalho é uma materialização da sequência de passos a realizados em etapas de validação/asserção de qualidade de dados geoespaciais. Nele são definidos como "passos" **modelos** criados pelo usuário por meio do [Modeler](https://docs.qgis.org/2.8/pt_BR/docs/user_manual/processing/modeler.html), que, por sua vez, incluem um ou mais algoritmos disponibilizados no Processing.
+A unidade básica de trabalho da Caixa de Validação passou a ser o `Fluxo de Trabalho`. O fluxo de trabalho é uma materialização da sequência de passos a serem realizados em etapas de validação/asserção de qualidade de dados geoespaciais. Nele são definidos como "passos" os **modelos** criados pelo usuário por meio do [Modeler](https://docs.qgis.org/2.8/pt_BR/docs/user_manual/processing/modeler.html), que, por sua vez, incluem um ou mais algoritmos disponibilizados no Processing.
 
 Destaca-se que o `Fluxo de Trabalho` pode ser exportado e importado, tornando seu compartilhamento algo trivial, com preservação de seus metadados e algoritmos encapsulados. Destaca-se que há a necessidade de o algoritmo estar disponível na máquina anteriormente à importação do `Fluxo de Trabalho`.
 
@@ -71,11 +75,11 @@ O `Fluxo de Trabalho` exige que os modelos cadastrados tenham já registrados to
 
 ![exemplo de validação.]()
 
-2. A ```Ferramenta de (Re)Classificação de Feições``` foi renomeada para ```Ferramenta de Classificação de Feição```
+2. A ```Ferramenta de (Re)Classificação de Feições``` foi renomeada para ```Ferramenta de Classificação de Feições```
 
-3. Ferramenta de Círculo foi removida do plugin, uma vez que há a disponibilização de uma, nativa do QGIS, que cumpre o que a ferramenta se propunha a realizar.
+3. Ferramenta de Círculo foi removida do plugin, uma vez que foi disponibilizada uma ferramenta nativa do QGIS, que cumpre o que a a mesma se propunha a realizar.
 
-4. Adicionada a [```DSGTools: Ferramenta de Reshape à Mão Livre```](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-reshape-%C3%A0-m%C3%A3o-livre), que ofere a opção de _reshape_ tal qual a ```DSGTools: Ferramenta de Aquisição à Mão Livre```.
+4. Adicionada a [```DSGTools: Ferramenta de Reshape à Mão Livre```](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-reshape-%C3%A0-m%C3%A3o-livre), que oferece a opção de _reshape_ tal qual a ```DSGTools: Ferramenta de Aquisição à Mão Livre```.
 
 ![exemplo de _reshape_.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_reshape1.png)
 
@@ -89,11 +93,11 @@ Atualmente, os modelos executados não estão em _threads_ secundárias de modo 
 
 ![exemplo de execução de modelo com a ```DSGTools: Quality Assurance Toolbar```.]()
 
-## BDGEx
+## [BDGEx](https://github.com/dsgoficial/DsgTools/wiki/BDGEx)
 
 Foi atualizado o catálogo de serviços disponibilizados pelo [Banco de Dados Geográficos do Exército](https://bdgex.eb.mil.br/mediador/).
 
-## Opções do DSGTools
+## [Opções do DSGTools](https://github.com/dsgoficial/DsgTools/wiki/Op%C3%A7%C3%B5es)
 
 Foi adicionada uma parte de parâmetros que controlam o funcionamento da ```DSGTools: Quality Assurance Toolbar```, sendo eles:
 
