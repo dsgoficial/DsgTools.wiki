@@ -6,11 +6,12 @@ Neste módulo, há a possibilidade de se definir alguns parâmetros das ferarame
 
 | Parâmetro | Tipo | Descrição |
 |------------|:-------:|------------------------------------|
-| Tolerância | Real | . |
-| Iterações de suavização | Inteiro | . |
-| _Offset_ de suavização | Real | . |
-| Iterações de algoritmo | Inteiro | . |
-| Nr. de pontos removidos ao desfazer ação | Inteiro | . |
+| Tolerância | Real | Distância usada como tolerância para o algoritmo de Douglas Peucker usado para simplificação **inicial**: distância entre um nó a corda que une os nós adjacentes |
+| Iterações de suavização | Inteiro | Indica a quantidade de vezes que o algoritmo de suavização será aplicado |
+| _Offset_ de suavização | Real | Distância máxima que os vértices poderão ser movidos durante a suavização |
+| Iterações de algoritmo | Inteiro | Indica a quantidade de vezes que o algoritmo da ferramenta será aplicado |
+| Nr. de pontos removidos ao desfazer ação | Inteiro | Número máximo de vértices que podem ser deletados da geometria durante o desenho |
+| Tolerância final de simplificação | Real | Distância usada como tolerância para o algoritmo de Douglas Peucker usado para simplificação **final**: distância entre um nó a corda que une os nós adjacentes |
 
 ## Parâmetros de `DSGTools: Seletor Genérico`
 
@@ -27,3 +28,12 @@ Distância mínima para segmento (metros) | Real | Tamanho mínimo que um segmen
 | Parâmetro | Tipo | Descrição |
 |------------|:-------:|------------------------------------|
 Precisão da ferramenta Definir Valor de Pontos (quantidade de casas decimais) | Inteiro | Precisão definida aos valores de bandas capturadas de raster ao serem inseridos como atributo da camada de pontos desejada.
+
+## Parâmetros de `DSGTools: Barra de Ferramentas de Validação`
+
+| Parâmetro | Tipo | Descrição |
+|------------|:-------:|------------------------------------|
+| Diretório de leitura dos modelos | Escolha | Permite escolher qual a pasta contém os modelos a serem adicionados às ferramentas de validação |
+| Carregar automaticamente as camadas de saída para a área de trabalho do QGIS | Booleano | . |
+| Pedir a confirmação do usuário antes de executar os modelos | Booleano | . |
+| Remover os modelos adicionados quando sair da aplicação | Booleano | . |
