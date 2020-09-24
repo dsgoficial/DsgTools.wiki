@@ -958,6 +958,8 @@ Limiar de Douglas Peucker | Real | Não | Distância usada como tolerância para
 Raio de atração (_snap_) | Real | Não | Raio de atração entre feições distintas.
 Área mínima | Real | Não | Área mínima para que o polígono seja considerado como válido, de modo a não ser "colapsado".
 Topological Douglas Peucker Area Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
+
+
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/douglas_peucker_area.gif)
 
 ### Simplificação topológica de Douglas Peucker para linhas
@@ -973,6 +975,8 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 Limiar de Douglas Peucker | Real | Não | Distância usada como tolerância para o algoritmo de Douglas Peucker: distância entre um nó a corda que une os nós adjacentes.
 Raio de atração (_snap_) | Real | Não | Raio de atração entre feições distintas.
 Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
+
+
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/douglas_peucker_line.gif)
 
 ## Outros Algoritmos
