@@ -952,12 +952,13 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Camadas do tipo polígono | Lista de camadas vetoriais | Não | Camadas do tipo polígono a serem simplificadas.
+Camadas do tipo polígono | Lista de camadas vetoriais | Não | Camada ou camadas do tipo polígono a serem simplificadas.
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Limiar de Douglas Peucker | Real | Não | Distância usada como tolerância para o algoritmo de Douglas Peucker: distância entre um nó a corda que une os nós adjacentes.
 Raio de atração (_snap_) | Real | Não | Raio de atração entre feições distintas.
 Área mínima | Real | Não | Área mínima para que o polígono seja considerado como válido, de modo a não ser "colapsado".
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+Topological Douglas Peucker Area Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/douglas_peucker_area.gif)
 
 ### Simplificação topológica de Douglas Peucker para linhas
 
@@ -971,7 +972,8 @@ Camadas do tipo linha | Lista de camadas vetoriais | Não | Camadas do tipo pol�
 Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Limiar de Douglas Peucker | Real | Não | Distância usada como tolerância para o algoritmo de Douglas Peucker: distância entre um nó a corda que une os nós adjacentes.
 Raio de atração (_snap_) | Real | Não | Raio de atração entre feições distintas.
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/douglas_peucker_line.gif)
 
 ## Outros Algoritmos
 
