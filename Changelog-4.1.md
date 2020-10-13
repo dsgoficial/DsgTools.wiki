@@ -50,9 +50,6 @@ Este algoritmo provê uma interface de modo que o usuário consiga verificar se 
 
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/enforce_spatial_rules.gif)
 
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/enforce_spatial_rules_2.gif) |
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/enforce_spatial_rules_3.gif)
-
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 Parâmetro | Tipo | Opcional | Descrição
