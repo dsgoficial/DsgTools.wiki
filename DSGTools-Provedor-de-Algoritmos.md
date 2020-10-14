@@ -321,29 +321,25 @@ Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os 
 
 ### Aplicar regras espaciais
 
-Verifica as regras de restrição espacial definidas pelo usuário, retornando os locais que falharam e seus motivos.
+Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma coleção de camadas respeita um conjunto de regras espaciais (e.g. feições da Camada A intersecta 1 ou mais feições da Camada B). Neste algoritmo, pode-se verificar, por exemplo, se as camadas de um banco ET-EDGV seguem as regras de relacionamento espacial proposta pela ET-ADGV.
 
-Os parâmetros do processo estão dispostos na figura abaixo:
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/enforce_spatial_rules.gif)
 
-![parametros do processo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg16.png)
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-Predicado 
-|---------------|
-|Igual          |
-|Não é igual    |
-|Disjunto       |
-|Intersecta     |
-|Não intersecta |
-|Toca           |
-|Não toca       |
-|Cruza          |
-|Não cruza      |
-|Dentro         |
-|Não está dentro|
-|Sobrepõem      |
-|Não sobrepõem  |
-|Contém         |
-|Não contém     |
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Spatial Rules Set | Real | Não | Tabela de criação de regras. Cada linha é uma regra espacial que será aplicada.
+Spatial Rules Set (Rule name) | Text | Não | Coluna que apresenta um nome amigável que representa a regra espacial aplicada. Não podem haver mais de uma regra com um mesmo nome.
+Spatial Rules Set (Layer A) | Camada vetorial | Não | Camada referência sob a qual será aplicado predicado espacial selecionado.
+Spatial Rules Set (Filter A) | Text | Sim | Filtro de feições aplicado na camada A, de modo a restringir as feições que serão utilizadas na regra espacial.
+Spatial Rules Set (Predicate) | Lista de opções | Não | Coluna que apresenta um nome amigável que representa a regra espacial aplicada.
+Spatial Rules Set (Layer B) | Text | Não | Camada que será relacionada à camada referência quando aplicado o predicado espacial selecionado (pode ser a mesma camada que A).
+Spatial Rules Set (Filter B) | Text | Sim | Filtro de feições aplicado na camada B, de modo a restringir as feições que serão utilizadas na regra espacial.
+Spatial Rules Set (Cardinality) | Text | Sim | Representa a multiplicade dos eventos observados ao se utilizar o predicado selecionado entre feições de A e B. Segue o padrão "Nmin..Nmax", onde "Nmin" é o número de mínimo de feições de B que se relacionam com uma feição de A, e "Nmax", o máximo de feições de B. Por default, é "1..\*", em que "\*" indica "qualquer valor" (e.g. leia-se 1 ou mais, neste caso).
+Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo ponto observada por quaisquer das regras preenchidas.
+Linestring Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.
+Polygon Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
 
 ### Identificar Ângulos de Construção Incorretos
 
@@ -553,47 +549,45 @@ Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algor
 
 ### Identificar Vértices Não Compartilhados em Bordas Compartilhadas
 
-Identifica vértices em bordas compartilhadas de linhas ou polígonos que existem em apenas parte das feições compartilhadas, e não nas demais.
+Similarmente ao `Identificar Vértices Não Compartilhados em Interseções`, identifica que para feições que compartilhem uma aresta(tanto em uma mesma camada quanto em camadas diferentes), estas devem obrigatoriamente, compartilhar os vértices. _Flags_ são apontadas nos vértices de arestas compartilhadas que não pertençam a todas as feições que compartilhem esta aresta.
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Camadas do tipo linha | Lista de camadas vetoriais | Não | Camadas da primitiva linha que serão processadas em busca de vértices não compartilhados.
-Camadas do tipo polígono | Lista de camadas vetoriais | Não | Camadas da primitiva polígono que serão processadas em busca de vértices não compartilhados.
-Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Raio de busca | Real | Não | Distância mínima de uma vértice de uma feição a outra um segmento de reta/borda de outra.
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo ponto que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
 
 ![exemplo de vértices não compartilhados em bordas compartilhadas em polígonos.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg14.png)
 
 ### Identificar Vértices Não Compartilhados em Interseções
 
-Identifica vértices em interseções de linhas ou polígonos que não existem nos polígonos/linhas originais.
+Este algoritmo considera que as interseções entre feições da mesma camada e de camadas diferentes exigem a presença de um vértice para cada uma delas. Assim, identifica como _flag_ as interseções entre duas feições que não possuem um vértice compartilhado por ambas as feições.
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Camadas do tipo linha | Lista de camadas vetoriais | Não | Camadas da primitiva linha que serão processadas.
-Camadas do tipo polígono | Lista de camadas vetoriais | Não | Camadas da primitiva polígono que serão processadas.
-Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo ponto que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
+Search radius | Real | Não | Distância máxima que se considera um nó próximo o suficiente de uma aresta de modo a considerá-lo "dividido" pelas feições.
 
 ![exemplo de vértices não compartilhados em interseções de polígonos.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg15.png)
 
 ### Identificar vértices próximos à bordas
 
-Identifica vértices de uma feição que estão no raio de busca de um segmento de reta ou borda da mesma feição ou de outras feições da mesma camada. 
+Algoritmo que busca identificar vértices de um mesmo polígono que estejam próximo a uma aresta do próprio polígono. Assim, situações em que o polígono "afina" demais são detectadas, por exemplo. 
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de ângulos pequenos.
-Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Raio de busca | Real | Não | Distância mínima de uma vértice de uma feição a outra um segmento de reta/borda de outra.
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+Input layer | Camada vetorial | Não | Camada de linhas ou polígonos que terá os nós de suas feições avaliados.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Search radius | Real | Não | Distância máxima para que se considere o nó de uma feição muito próximo a uma aresta desta mesma feição.
+Identify Vertex Near Edges Flags | Real | Não | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
 
 ![exemplo de vértice próximo a borda identificado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg13.png)
 
@@ -655,24 +649,21 @@ Atração apenas entre os últimos pontos | Apenas encaixa os pontos inicial / f
 
 ### Construir polígonos a partir de centroides e linhas
 
-Contrói polígonos a partir de linhas delimitadoras e centroides.
+Algoritmo criado para que se possam gerar polígonos a partir de camadas do tipo linha que definam os limites de cada polígono e centroides, que possuem seus atributos. Ao se reconstruir os polígonos a partir dos limites, associa-se espacialmente os centroides dentro de cada polígono gerado para, então, definir os atributos do novo polígono.
 
-Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+s parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Camada de ponto central | Camada vetorial | Não | Camada a ser colada à referência.
-Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Campos a ignorar | Lista de atributos | Sim | Atributos que devem ser ignorados pelo algoritmo quando for executado.
-Delimitadores do tipo linha | Lista de camadas vetoriais | Sim | Camadas do tipo linhas a serem usadas como delimitadores.
-Delimitadores do tipo polígono | Lista de camadas vetoriais | Sim | Camadas do tipo polígono a serem usadas como delimitadores.
-Limite geográfico | Camada vetorial | Sim | Camada com limite geográfico usado para delimitar os polígonos a serem gerados.
-Polígonos de saída | Camada vetorial | Não | Camada na qual serão exibidos os polígonos construídos.
-Flags | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+Center Point Layer | Camada vetorial | Não | Camada de pontos que irão ser utilizadas como centroides das áreas formadas e que possuem os atributos dos polígonos formados.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
+Fields to ignore | Lista de atributos | Sim | Atributos da camada de centroides que serão ignorados ao se definir os atributos do polígono gerado.
+Line Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha que terão suas feições utilizadas como fronteiras para os polígonos formados.
+Polygon Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que terão as bordas de suas feições utilizadas como fronteiras para os polígonos formados, tal qual as linhas limitantes.
+Geographic Boundary | Camadas vetorial | Sim | Fronteira geográfica da região (moldura), que também servirão como limitantes dos novos polígonos.
+Ouput Polygons | Camadas vetorial | Sim | Camada de saída que conterá os polígonos gerados.
 
 ![contruir_poligonos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg11.png)
-
-![contruir_poligonos_resultado](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg11_res.png)
 
 ### Cortar feições com áreas
 
@@ -709,23 +700,21 @@ Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritm
 
 ### Desmontar polígonos
 
-A partir de camada de polígonos, gera camadas de linhas delimitadoras e centroides.
+A partir de camada de polígonos, gera camadas de linhas delimitadoras e centroides, os quais guardam os atributos dos polígonos. Assim, é o equivalente a uma "operação inversa" do que executa o algoritmo `Construir polígonos a partir de centroides e linhas`.
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 Parâmetro | Tipo | Opcional | Descrição
 ------------|:-------:|:-------:|------------------------------------
-Camada do tipo polígono | Camada vetorial | Não | Camada com polígonos a serem desconstruídos.
-Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Delimitadores do tipo linha | Lista de camadas vetoriais | Sim | Camadas do tipo linhas a serem usadas como delimitadores.
-Delimitadores do tipo polígono | Lista de camadas vetoriais | Sim | Camadas do tipo polígono a serem usadas como delimitadores.
-Limite geográfico | Camada vetorial | Sim | Camada com limite geográfico usado para delimitar os polígonos a serem gerados.
-Saída de pontos centrais | Camada vetorial | Não | Camada contendo os centroides dos polígonos.
-Limites de saída | Camada vetorial | Não | Camada contendo os limites dos polígonos.
+Polygon layers | Lista de camadas vetoriais | Não | Camadas de polígono que serão desconstruídos para centroides e linhas. Arestas compartilhadas, mesmo entre feições de camadas distintas, não serão duplicadas.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entradas.
+Line Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha que terão suas feições utilizadas como fronteiras para os polígonos desconstruídos.
+Polygon Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que terão as bordas de suas feições utilizadas como fronteiras para os polígonos desconstruídos, tal qual as linhas limitantes.
+Geographic Boundary | Camadas vetorial | Sim | Fronteira geográfica da região (moldura), que também servirão como limitantes dos novos polígonos.
+Ouput Center Points | Camadas vetorial | Sim | Camada de saída que conterá os centroides gerados com os atributos dos polígonos desconstruídos.
+Ouput Boundaries | Camadas vetorial | Sim | Camada de saída que conterá os limites dos polígonos descontruídos.
 
 ![desmontar_poligonos](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg12.png)
-
-![desmontar_poligonos_resultado](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg12_res.png)
 
 ### Dissolve polígono com mesmo conjunto de atributos
 

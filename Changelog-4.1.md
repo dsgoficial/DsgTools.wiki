@@ -46,7 +46,7 @@ Ouput Polygons | Camadas vetorial | Sim | Camada de saída que conterá os polí
 
 Nome traduzido proposto: `Aplicar regras espaciais`
 
-Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma coleção de camadas respeita um conjunto de regras espaciais (e.g. feições Camada A intersecta 1 ou mais feições da Camada B). Neste algoritmo, pode-se verificar, por exemplo, se as camadas de um banco ET-EDGV seguem as regras de relacionamento espacial proposta pela ET-ADGV.
+Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma coleção de camadas respeita um conjunto de regras espaciais (e.g. feições da Camada A intersecta 1 ou mais feições da Camada B). Neste algoritmo, pode-se verificar, por exemplo, se as camadas de um banco ET-EDGV seguem as regras de relacionamento espacial proposta pela ET-ADGV.
 
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/enforce_spatial_rules.gif)
 
@@ -218,7 +218,7 @@ Nome traduzido proposto: `Definir parâmetros da Ferramenta à Mão Livre`.
 
 Define os parâmetros que serão utilizados no funcionamento das `Ferramenta à Mão Livre` (aquisição e _reshape_) no QGIS.
 
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/set_freehand_tool_parameters.gif)
+![gif de exemplo de funcionamento]
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
