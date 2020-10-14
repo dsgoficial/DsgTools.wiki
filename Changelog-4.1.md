@@ -20,6 +20,8 @@ Além da manutenção de algoritmos já existentes, foram adicionados alguns out
 
 Obs.: o algoritmo `Identify Contour Line Out of Threshold` foi removido, uma vez que será englobado por outro processo, o `Identify Terrain Model Errors (Identificar erros de modelagem do terreno)`.
 
+Obs. 2: o algoritmo `Topological Douglas Peucker Simplification` foi renomeado para `Topological Douglas Peucker Area Simplification` uma vez que era exclusivo para camadas de polígonos.
+
 #### Algoritmos de validação
 
 **1. Build polygons from center points and boundaries**
@@ -66,7 +68,45 @@ Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primiti
 Linestring Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.
 Polygon Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
 
-**3. Identify unshared vertex on intersections**
+**3. Identify Angles in Invalid Range**
+
+Nome traduzido proposto: `Identificar ângulos em um intervalo inválido`
+
+Identifica os vértices de feições de camadas de primtiva do tipo linha ou polígono que formam ângulos fora dos limites. Este ângulo é o menor dos ângulos (interno) formados por duas arestas consecutivas. 
+
+![gif de exemplo de funcionamento]()
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Input layer | Camada vetorial | Não | Camada do tipo linha ou polígono que será verificada por vértices que formam ângulos fora dos limites.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Minimum angle | Inteiro | Não | Valor mínimo tolerável para o ângulo formado por duas arestas consecutivas de uma mesma feição da camada de entrada.
+Maximum angle | Inteiro | Não | Valor máximo tolerável para o ângulo formado por duas arestas consecutivas de uma mesma feição da camada de entrada.
+Identify Angles in Invalid Range Flags | Camada Vetorial | Sim | Camada de pontos que apontam os vértices que formam ângulos fora dos limites.
+
+**4. Identify Terrain Model Errors Algorithm**
+
+Nome traduzido proposto: `Identificar de Erros na Modelagem do Terreno`
+
+.
+
+![gif de exemplo de funcionamento]()
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Input layer | Camada vetorial | Não | Camada do tipo linha que representam as curvas de nivel de uma região.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Contour value field | Atributo | Não | Atributo que possui as informações de valor de cota da curva de nível (camada de entrada).
+Threshold | Inteiro | Não | Medida de equidistância das curvas de nível que deve ser verificada.
+Geographic bounds layer | Camada vetorial | Não | Camada do tipo polígono que representa os limites geográficos da região tratada (moldura).
+Identify Terrain Model Errors Algorithm Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo ponto observadas.
+Identify Terrain Model Errors Algorithm Line Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observadas.
+
+**5. Identify unshared vertex on intersections**
 
 Nome traduzido proposto: `Identificar vértice não compartilhado em interseções`
 
@@ -83,7 +123,7 @@ Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono qu
 Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
 Search radius | Real | Não | Distância máxima que se considera um nó próximo o suficiente de uma aresta de modo a considerá-lo "dividido" pelas feições.
 
-**4. Identify unshared vertex on shared edges**
+**6. Identify unshared vertex on shared edges**
 
 Nome traduzido proposto: `Identificar vértice não compartilhado em arestas`
 
@@ -99,7 +139,7 @@ Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo ponto que
 Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
 Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
 
-**5. Identify vertex near edges**
+**7. Identify vertex near edges**
 
 Nome traduzido proposto: `Identificar vértices próximos a arestas`
 
@@ -116,7 +156,7 @@ Process only selected features | Booleano | Não | Indica se serão processadas 
 Search radius | Real | Não | Distância máxima para que se considere o nó de uma feição muito próximo a uma aresta desta mesma feição.
 Identify Vertex Near Edges Flags | Real | Não | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
 
-**6. Douglas Peucker simplification for lines**
+**8. Douglas Peucker simplification for lines**
 
 Nome traduzido proposto: `Simplificação de Douglas Peucker para linhas`
 
@@ -134,7 +174,7 @@ Douglas Peucker Threshold | Real | Não | Corda do algoritmo Douglas Peucker dad
 Snap Radius | Real | Não | Raio de atração de vértices é dado em unidades do mapa. Para projeções geográficas é dada em graus decimais.
 Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
 
-**7. Douglas Peucker simplification for areas**
+**9. Douglas Peucker simplification for areas**
 
 Nome traduzido proposto: `Simplificação de Douglas Peucker para áreas`
 
@@ -153,7 +193,7 @@ Snap Radius | Real | Não | Raio de atração de vértices é dado em unidades d
 Minimum area |
 Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
 
-**8. Unbuild polygons**
+**10. Unbuild polygons**
 
 Nome traduzido proposto: `Desconstruir polígonos`
 
