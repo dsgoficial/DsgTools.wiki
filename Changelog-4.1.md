@@ -90,7 +90,12 @@ Identify Angles in Invalid Range Flags | Camada Vetorial | Sim | Camada de ponto
 
 Nome traduzido proposto: `Identificar de Erros na Modelagem do Terreno`
 
-.
+Identifica erros de construção dos elementos do terreno, segundo a Lei do Modelado. Neste algoritmo, os seguintes aspectos são verificados:
+
+* curvas de nível abertas que não tocam a moldura ("se encerram" no limite geográfico da região);
+* intersecção de curvas de nível;
+* curvas de nível que se tocam e possuem valores de cotas distintos; e
+* curvas de nível consecutivas que não respeitam a equidistância esperada.
 
 ![gif de exemplo de funcionamento]()
 
