@@ -97,11 +97,6 @@ Identifica erros de construção dos elementos do terreno, segundo a Lei do Mode
 * curvas de nível que se tocam e possuem valores de cotas distintos; e
 * curvas de nível consecutivas que não respeitam a equidistância esperada.
 
-* curvas de nível abertas que não tocam a moldura ("se encerram" no limite geográfico da região);
-* intersecção de curvas de nível;
-* curvas de nível que se tocam e possuem valores de cotas distintos; e
-* curvas de nível consecutivas que não respeitam a equidistância esperada.
-
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_terrain_model_errors.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
