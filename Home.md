@@ -16,15 +16,15 @@ O DSGTools 4.1 é desenvolvido para a versão LTR atual do QGIS, a QGIS 3.10.6 -
 
 ## Lançamentos 
 
-### Ferramentas de Produção
+## [Ferramentas de Produção](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o)
 
-#### Caixa de Ferramentas de Classificação
+### Caixa de Ferramentas de Classificação
 
 Também redesenhada, a `Caixa de Ferramentas de Classificação` agora pode ser usada genericamente para quaisquer camadas vetoriais suportadas e carregadas no QGIS. Caso a camada possua mapa de valor atribuído a seus atributos, estes serão refletidos pelas interfaces da ferramenta.
 
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/reclassification_toolbox.gif)
 
-### Provedor de Algoritmos do DSGTools no QGIS
+## [Provedor de Algoritmos do DSGTools no QGIS](https://github.com/dsgoficial/DsgTools/wiki/DSGTools-Provedor-de-Algoritmos)
 
 Além da manutenção de algoritmos já existentes, foram adicionados alguns outros, conforme apresentados a seguir.
 
@@ -32,7 +32,7 @@ Obs.: o algoritmo `Identify Contour Line Out of Threshold` foi removido, uma vez
 
 Obs. 2: o algoritmo `Topological Douglas Peucker Simplification` foi renomeado para `Topological Douglas Peucker Area Simplification` uma vez que era exclusivo para camadas de polígonos.
 
-#### Algoritmos de validação
+### Algoritmos de validação
 
 **1. Build polygons from center points and boundaries**
 
@@ -228,7 +228,7 @@ Geographic Boundary | Camadas vetorial | Sim | Fronteira geográfica da região 
 Ouput Center Points | Camadas vetorial | Sim | Camada de saída que conterá os centroides gerados com os atributos dos polígonos desconstruídos.
 Ouput Boundaries | Camadas vetorial | Sim | Camada de saída que conterá os limites dos polígonos descontruídos.
 
-#### Outros algoritmos
+### Outros algoritmos
 
 **1. Generate Systematic Grid Related to Layer**
 
@@ -261,7 +261,7 @@ Parâmetro | Tipo | Opcional | Descrição
 Algorithms to be tested | Lista de opções | Não | Opções de algoritmos que terão seus testes unitários executados de modo a confirmar se todos estão passando.
 DSGTools Multiple Output Algorithms Unit Tests | Camada vetorial | Sim | Camada sem geometria que conterá o resultado da execução de todos os testes unitários para cada algoritmo de saída múltipla selecionado.
 
-#### Algoritmos de ambiente
+### Algoritmos de ambiente
 
 Esta é uma nova categoria de algoritmos, introduzida na versão 4.1 do DSGTools. Estes algoritmos serão utilizados para a configuração de parâmetros de todas as ferramentas do DSGTools.
 
