@@ -8,100 +8,280 @@
 
 [API do DSGTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
 
-## Alterações da versão 4.0
+## Alterações da versão 4.1
 
-O lançamento da nova versão LTR do QGIS ([QGIS Madeira '3.4'](https://www.qgis.org/pt_BR/site/forusers/download.html)) vem acompanhada de diversas [alterações de API](https://qgis.org/api/api_break.html) e tecnologias utilizadas (como PyQt5 e Python3).
+Entre uma série de mudanças de versões do QGIS, o DSGTools se modernizou e acompanhou as atualizações do _software_ por meio de correções de _bugs_, melhorias de desempenho e experiência de usuário além de algumas novas ferramentas.
 
-Estas alterações instigaram o DSGTools a realizar, também, uma grande modificação em sua API, com refatorações de código, redesenho de interfaces, e claro, correções de _bugs_ e melhorias de _performance_ e UX. A seguir, é apresentado as principais alterações do DSGTools.
+O DSGTools 4.1 é desenvolvido para a versão LTR atual do QGIS, a QGIS 3.10.6 - A Coruña, embora funcione com outras versões do QGIS.
 
-Dentre as principais mudanças, destaca-se o novo paradigma de funcionamento da caixa de validação, que teve seus processos migrados para o Processing, estrutura nativa do QGIS, além da extensão de suporte a bancos Geopackage de modelagem EDGV em diversas ferramentas do DSGTools.
+## Lançamentos 
 
-## [Ferramentas de Servidor](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Servidor)
+### Ferramentas de Produção
 
-A ferramenta de configuração de servidores (PostgreSQL), agora, conta com um campo ```Padrão```, que define qual a conexão PostgreSQL globalmente para o DSGTools, de modo que ferramentas tenham acesso agilizado aos bancos de dados da conexão escolhida.
+#### Caixa de Ferramentas de Classificação
 
-![janela da ferramenta de configuração de servidores.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/create_db.png)
+Também redesenhada, a `Caixa de Ferramentas de Classificação` agora pode ser usada genericamente para quaisquer camadas vetoriais suportadas e carregadas no QGIS. Caso a camada possua mapa de valor atribuído a seus atributos, estes serão refletidos pelas interfaces da ferramenta.
 
-## [Ferramentas de Bancos de Dados](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Banco-de-Dados)
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/reclassification_toolbox.gif)
 
-1. **Criação de bancos de dados**
+### Provedor de Algoritmos do DSGTools no QGIS
 
-A ferramenta de criação de bancos de dados, agora dividem uma mesma interface, definindo-se qual o formato de banco a ser criado por meio de uma guia na sua janela.
+Além da manutenção de algoritmos já existentes, foram adicionados alguns outros, conforme apresentados a seguir.
 
-A criação de bancos de modelagem EDGV pelo DSGTools não mais oferece suporte à modelagem F Ter 2ª Ed (Força Terrestre 2ª Edição) e passa a oferecer bancos no formato Geopackage para as modelagens suportadas, além das já suportadas anteriormente PostgreSQL e SpatiaLite.
+Obs.: o algoritmo `Identify Contour Line Out of Threshold` foi removido, uma vez que será englobado por outro processo, o `Identify Terrain Model Errors (Identificar erros de modelagem do terreno)`.
 
-![janela da ferramenta de criação de bancos.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/create_db.png)
+Obs. 2: o algoritmo `Topological Douglas Peucker Simplification` foi renomeado para `Topological Douglas Peucker Area Simplification` uma vez que era exclusivo para camadas de polígonos.
 
-2. **Conversão de bancos de dados**
+#### Algoritmos de validação
 
-O conversor de dados foi completamente redesenhado. A interface foi refeita a fim de comportar uma nova proposta de conversão, que permite ao usuário a conversão M -> N (de mais de uma fonte de dados para mais de um destino), sendo possível a conversão entre Geopackages, SpatiaLite e PostgreSQL, e também a conversão direta entre formatos distintos.
+**1. Build polygons from center points and boundaries**
 
-Mais informações em: [seção de conversão de dados do manual](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Banco-de-Dados#converter-banco-de-dados).
+Nome traduzido proposto: `Construir polígonos a partir de limites e centroides`
 
-## [Ferramentas de Camadas](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Camadas)
+Algoritmo criado para que se possam gerar polígonos a partir de camadas do tipo linha que definam os limites de cada polígono e centroides, que possuem seus atributos. Ao se reconstruir os polígonos a partir dos limites, associa-se espacialmente os centroides dentro de cada polígono gerado para, então, definir os atributos do novo polígono.
 
-Foi adicionado o suporte ao carregamento de bancos de dados Geopackage por meio do ```Layer Loader```.
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/build_polygons_from_center_points.gif)
 
-## [Provedor de Algoritmos](https://github.com/dsgoficial/DsgTools/wiki/DSGTools-Provedor-de-Algoritmos)
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-Os processos de validação do DSGTools são disponibilizados por meio da estrutra da ferramenta `_Processing_`, do próprio QGIS. Permitindo a criação de modelos pelo `Modelador em processamento` da `Caixa de Ferramentas de processamento` nativos do QGIS, de modo a criar encadeamentos entre os próprios algoritmos do DSGTools, além de todos os outros disponibilizados pelo QGIS. 
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Center Point Layer | Camada vetorial | Não | Camada de pontos que irão ser utilizadas como centroides das áreas formadas e que possuem os atributos dos polígonos formados.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
+Fields to ignore | Lista de atributos | Sim | Atributos da camada de centroides que serão ignorados ao se definir os atributos do polígono gerado.
+Line Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha que terão suas feições utilizadas como fronteiras para os polígonos formados.
+Polygon Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que terão as bordas de suas feições utilizadas como fronteiras para os polígonos formados, tal qual as linhas limitantes.
+Geographic Boundary | Camadas vetorial | Sim | Fronteira geográfica da região (moldura), que também servirão como limitantes dos novos polígonos.
+Ouput Polygons | Camadas vetorial | Sim | Camada de saída que conterá os polígonos gerados.
 
-## [Ferramentas de Produção](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o)
+**2. Enforce spatial rules**
 
-As ferramentas de produção tiveram mudanças pontuais, desde a apresentação das ferramentas no QGIS, conforme imagem abaixo, ao código _core_ de algumas de suas funcionalidades.
+Nome traduzido proposto: `Aplicar regras espaciais`
 
-[divisórias entre _toolboxes_, _map tools_ e _toolbars_.]()
+Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma coleção de camadas respeita um conjunto de regras espaciais (e.g. feições da Camada A intersecta 1 ou mais feições da Camada B). Neste algoritmo, pode-se verificar, por exemplo, se as camadas de um banco ET-EDGV seguem as regras de relacionamento espacial proposta pela ET-ADGV.
 
-1. Caixa de Ferramentas de Validação
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/enforce_spatial_rules.gif)
 
-A interface foi reprojetada de modo a propiciar ao usuário um ambiente de validação em que sejam bem definidos os fluxos de trabalho a serem executados, mantendo-se, assim, o passo com a nova perspectiva de gestão de projetos cartográficos proposto dentro da DSG.
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-Além disso, os algoritmos de validação do DSGTools foram todos migrados para implementação exclusivamente em Python, adaptando-os à caixa de algoritmos do Processing, criando o provedor de algoritmos do DSGTools. Esta alteração, além de permitir a integração com outros algoritmos disponibilizados no QGIS, permitiu a inclusão de rotinas do FME no fluxo de trabalho de validação pelo QGIS. Mais sobre os algoritmos do DSGTools na [seção de algoritmos de validação]().
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Spatial Rules Set | Real | Não | Tabela de criação de regras. Cada linha é uma regra espacial que será aplicada.
+Spatial Rules Set (Rule name) | Text | Não | Coluna que apresenta um nome amigável que representa a regra espacial aplicada. Não podem haver mais de uma regra com um mesmo nome.
+Spatial Rules Set (Layer A) | Camada vetorial | Não | Camada referência sob a qual será aplicado predicado espacial selecionado.
+Spatial Rules Set (Filter A) | Text | Sim | Filtro de feições aplicado na camada A, de modo a restringir as feições que serão utilizadas na regra espacial.
+Spatial Rules Set (Predicate) | Lista de opções | Não | Coluna que apresenta um nome amigável que representa a regra espacial aplicada.
+Spatial Rules Set (Layer B) | Text | Não | Camada que será relacionada à camada referência quando aplicado o predicado espacial selecionado (pode ser a mesma camada que A).
+Spatial Rules Set (Filter B) | Text | Sim | Filtro de feições aplicado na camada B, de modo a restringir as feições que serão utilizadas na regra espacial.
+Spatial Rules Set (Cardinality) | Text | Sim | Representa a multiplicade dos eventos observados ao se utilizar o predicado selecionado entre feições de A e B. Segue o padrão "Nmin..Nmax", onde "Nmin" é o número de mínimo de feições de B que se relacionam com uma feição de A, e "Nmax", o máximo de feições de B. Por default, é "1..\*", em que "\*" indica "qualquer valor" (e.g. leia-se 1 ou mais, neste caso).
+Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo ponto observada por quaisquer das regras preenchidas.
+Linestring Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.
+Polygon Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
 
-A unidade básica de trabalho da Caixa de Validação passou a ser o `Fluxo de Trabalho`. O fluxo de trabalho é uma materialização da sequência de passos a serem realizados em etapas de validação/asserção de qualidade de dados geoespaciais. Nele são definidos como "passos" os **modelos** criados pelo usuário por meio do [Modeler](https://docs.qgis.org/2.8/pt_BR/docs/user_manual/processing/modeler.html), que, por sua vez, incluem um ou mais algoritmos disponibilizados no Processing.
+**3. Identify Angles in Invalid Range**
 
-Destaca-se que o `Fluxo de Trabalho` pode ser exportado e importado, tornando seu compartilhamento algo trivial, com preservação de seus metadados e algoritmos encapsulados. Destaca-se que há a necessidade de o algoritmo estar disponível na máquina anteriormente à importação do `Fluxo de Trabalho`.
+Nome traduzido proposto: `Identificar ângulos em um intervalo inválido`
 
-O `Fluxo de Trabalho` exige que os modelos cadastrados tenham já registrados todas as camadas de entrada nominalmente, sendo as camadas de saída populadas automaticamente e direcionadas a camadas temporárias. Sobre as camadas de saída, considerando-se que, em geral, são camadas de _flags_, foram definidos os seguintes comportamentos:
+Identifica os vértices de feições de camadas de primtiva do tipo linha ou polígono que formam ângulos fora dos limites. Este ângulo é o menor dos ângulos (interno) formados por duas arestas consecutivas. 
 
-- possibilidade de se carregar as camadas de saída ao final da execução do modelo;
-- possibilidade de aviso de que um determinado modelo tenha levantado _flags_;
-- possibilidade de interrupção do `Fluxo de Trabalho` imediatamente após a conclusão de um modelo, caso este tenha levantado _flags_;
-- possibilidade de interrupção manual do `Fluxo de Trabalho`;
-- possibilidade de continuidade do `Fluxo de Trabalho` a partir do primeiro algoritmo que não tenha sido concluído (ou que não tenha interrompido o `Fluxo de Trabalho`);
-- todos os modelos são executados de maneira sequencial, de acordo com a ordem definida na criação do `Fluxo de Trabalho` e jamais havendo concorrência de modelos;
-- os modelos são executados em _threads_ secundárias, de modo que o trabalho no QGIS não precise ser interrompido durante a execução do `Fluxo de Trabalho` (deve-se evitar, porém, alterar os dados que possam ser utilizados pelo fluxos durante sua execução); e
-- os `Fluxo de Trabalho` definidos em projeto são salvos em uma variável de projeto do QGIS (há a conservação de estado dos fluxos importados).
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/indentify_angles_in_invalid_range.gif)
 
-![exemplo de validação.]()
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-2. A ```Ferramenta de (Re)Classificação de Feições``` foi renomeada para ```Ferramenta de Classificação de Feições```
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Input layer | Camada vetorial | Não | Camada do tipo linha ou polígono que será verificada por vértices que formam ângulos fora dos limites.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Minimum angle | Inteiro | Não | Valor mínimo tolerável para o ângulo formado por duas arestas consecutivas de uma mesma feição da camada de entrada.
+Maximum angle | Inteiro | Não | Valor máximo tolerável para o ângulo formado por duas arestas consecutivas de uma mesma feição da camada de entrada.
+Identify Angles in Invalid Range Flags | Camada Vetorial | Sim | Camada de pontos que apontam os vértices que formam ângulos fora dos limites.
 
-3. Ferramenta de Círculo foi removida do plugin, uma vez que foi disponibilizada uma ferramenta nativa do QGIS, que cumpre o que a a mesma se propunha a realizar.
+**4. Identify Terrain Model Errors Algorithm**
 
-4. Adicionada a [```DSGTools: Ferramenta de Reshape à Mão Livre```](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-ferramenta-de-reshape-%C3%A0-m%C3%A3o-livre), que oferece a opção de _reshape_ tal qual a ```DSGTools: Ferramenta de Aquisição à Mão Livre```.
+Nome traduzido proposto: `Identificar de Erros na Modelagem do Terreno`
 
-![exemplo de _reshape_.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_reshape1.png)
+Identifica erros de construção dos elementos do terreno, segundo a Lei do Modelado. Neste algoritmo, os seguintes aspectos são verificados:
 
-5. Adicionada a [```DSGTools: Toggle Labels Visibility```](https://github.com/dsgoficial/DsgTools/wiki/Ferramentas-de-Produ%C3%A7%C3%A3o#dsgtools-toggle-labels-visibility), que permite alternar de maneira eficiente a visibilidade de _labels_.
+* curvas de nível abertas que não tocam a moldura ("se encerram" no limite geográfico da região);
+* intersecção de curvas de nível;
+* curvas de nível que se tocam e possuem valores de cotas distintos; e
+* curvas de nível consecutivas que não respeitam a equidistância esperada.
 
-![exemplo de uso da ferramenta de gestão de visibilidade de rótulos.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/6-ferramenta_de_producao/free_hand_reshape1.png)
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_terrain_model_errors.gif)
 
-6. Adicionada a [```DSGTools: Quality Assurance Toolbar```](), que permite a execução de modelos do Processing de maneira facilitada.
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-Atualmente, os modelos executados não estão em _threads_ secundárias de modo que o usuário deve esperar a execução do modelo para resumir suas atividades. Além disso, tal qual os modelos da Caixa de Validação, a ferramenta assume que todas as variáveis que porventura não tenham sido pré-definidas serão camadas de saída e, automaticamente, serão direcionadas a camadas temporárias.
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Input layer | Camada vetorial | Não | Camada do tipo linha que representam as curvas de nivel de uma região.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Contour value field | Atributo | Não | Atributo que possui as informações de valor de cota da curva de nível (camada de entrada).
+Threshold | Inteiro | Não | Medida de equidistância das curvas de nível que deve ser verificada.
+Geographic bounds layer | Camada vetorial | Não | Camada do tipo polígono que representa os limites geográficos da região tratada (moldura).
+Identify Terrain Model Errors Algorithm Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo ponto observadas.
+Identify Terrain Model Errors Algorithm Line Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observadas.
 
-![exemplo de execução de modelo com a ```DSGTools: Quality Assurance Toolbar```.]()
+**5. Identify unshared vertex on intersections**
 
-## [BDGEx](https://github.com/dsgoficial/DsgTools/wiki/BDGEx)
+Nome traduzido proposto: `Identificar vértice não compartilhado em interseções`
 
-Foi atualizado o catálogo de serviços disponibilizados pelo [Banco de Dados Geográficos do Exército](https://bdgex.eb.mil.br/mediador/).
+Este algoritmo considera que as interseções entre feições da mesma camada e de camadas diferentes exigem a presença de um vértice para cada uma delas. Assim, identifica como _flag_ as interseções entre duas feições que não possuem um vértice compartilhado por ambas as feições.
 
-## [Opções do DSGTools](https://github.com/dsgoficial/DsgTools/wiki/Op%C3%A7%C3%B5es)
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_unshared_vertex_on_intersections.gif)
 
-Foi adicionada uma parte de parâmetros que controlam o funcionamento da ```DSGTools: Quality Assurance Toolbar```, sendo eles:
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-- o diretório dos quais os modelos são lidos (por padrão, utiliza-se o diretório padrão do QGIS);
-- o carregamento de camadas de saída do modelo executado ao _canvas_;
-- necessidade de confirmação do usuário antes da execução de modelos; e
-- se o usuário deseja que os modelos adicionados ao diretório de execução sejam removidos ao final da sessão.
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo ponto que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
+Search radius | Real | Não | Distância máxima que se considera um nó próximo o suficiente de uma aresta de modo a considerá-lo "dividido" pelas feições.
+
+**6. Identify unshared vertex on shared edges**
+
+Nome traduzido proposto: `Identificar vértice não compartilhado em arestas`
+
+Similarmente ao `Identify unshared vertex on intersections`, identifica que para feições que compartilhem uma aresta(tanto em uma mesma camada quanto em camadas diferentes), estas devem obrigatoriamente, compartilhar os vértices. _Flags_ são apontadas nos vértices de arestas compartilhadas que não pertençam a todas as feições que compartilhem esta aresta.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_unshared_vertex_on_shared_edges.gif)
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Linestring Layers | Lista de camadas vetoriais | Sim | Camadas do tipo ponto que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Polygon Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entrada.
+
+**7. Identify vertex near edges**
+
+Nome traduzido proposto: `Identificar vértices próximos a arestas`
+
+Algoritmo que busca identificar vértices de um mesmo polígono que estejam próximo a uma aresta do próprio polígono. Assim, situações em que o polígono "afina" demais são detectadas, por exemplo.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_vertex_near_edges.gif)
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Input layer | Camada vetorial | Não | Camada de linhas ou polígonos que terá os nós de suas feições avaliados.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Search radius | Real | Não | Distância máxima para que se considere o nó de uma feição muito próximo a uma aresta desta mesma feição.
+Identify Vertex Near Edges Flags | Real | Não | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
+
+**8. Douglas Peucker simplification for lines**
+
+Nome traduzido proposto: `Simplificação de Douglas Peucker para linhas`
+
+Aplicação do algoritmo de simplificação de geometrias de Douglas Peucker para camadas do tipo linha.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/douglas_peucker_line.gif)
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Input Layers | Camada vetorial | Não | Camada, ou camadas de linhas, as quais serão simplificadas pelo algoritmo de Douglas Peucker.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Douglas Peucker Threshold | Real | Não | Corda do algoritmo Douglas Peucker dada em unidades do mapa. Para projeções geográficas é dada em graus decimais.
+Snap Radius | Real | Não | Raio de atração de vértices é dado em unidades do mapa. Para projeções geográficas é dada em graus decimais.
+Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
+
+**9. Douglas Peucker simplification for areas**
+
+Nome traduzido proposto: `Simplificação de Douglas Peucker para áreas`
+
+Aplicação do algoritmo de simplificação de geometrias de Douglas Peucker para camadas do tipo área.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/douglas_peucker_area.gif)
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Input Layers | Camada vetorial | Não | Camada, ou camadas de áreas, as quais serão simplificadas pelo algoritmo de Douglas Peucker.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas da camada de entrada.
+Douglas Peucker Threshold | Real | Não | Corda do algoritmo Douglas Peucker dada em unidades do mapa. Para projeções geográficas é dada em graus decimais.
+Snap Radius | Real | Não | Raio de atração de vértices é dado em unidades do mapa. Para projeções geográficas é dada em graus decimais.
+Minimum area |
+Topological Douglas Peucker Line Simplification Flags | Camada vetorial |Sim | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.
+
+**10. Unbuild polygons**
+
+Nome traduzido proposto: `Desconstruir polígonos`
+
+Este algoritmo desconstrói polígonos, transformando-o em um conjunto de linhas, equivalentes aos seus limites, e tem seus atributos expostos em uma camada de pontos (centorides). Assim, é o equivalente a uma "operação inversa" do que executa o algoritmo `Build polygons from center points and boundaries`.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/unbuild_polygons.gif)
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Polygon layers | Lista de camadas vetoriais | Não | Camadas de polígono que serão desconstruídos para centroides e linhas. Arestas compartilhadas, mesmo entre feições de camadas distintas, não serão duplicadas.
+Process only selected features | Booleano | Não | Indica se serão processadas apenas feições selecionadas das camadas de entradas.
+Line Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo linha que terão suas feições utilizadas como fronteiras para os polígonos desconstruídos.
+Polygon Contraint Layers | Lista de camadas vetoriais | Sim | Camadas do tipo polígono que terão as bordas de suas feições utilizadas como fronteiras para os polígonos desconstruídos, tal qual as linhas limitantes.
+Geographic Boundary | Camadas vetorial | Sim | Fronteira geográfica da região (moldura), que também servirão como limitantes dos novos polígonos.
+Ouput Center Points | Camadas vetorial | Sim | Camada de saída que conterá os centroides gerados com os atributos dos polígonos desconstruídos.
+Ouput Boundaries | Camadas vetorial | Sim | Camada de saída que conterá os limites dos polígonos descontruídos.
+
+#### Outros algoritmos
+
+**1. Generate Systematic Grid Related to Layer**
+
+Nome traduzido proposto: `Criar molduras a partir de geometrias`.
+
+Para uma dada camada de feições vetoriais, são geradas molduras em toda a extensão da camada, de modo que todas as partes de todas as feições tenham a moldura de sua região criada.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/generate_systematic_grid_related_2_layer.gif)
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Input Polygon Layer | Camada vetorial | Não | Camada de polígonos que terá a extensão de suas feições cobertas por molduras geradas.
+Desired scale | Lista de opções | Não | Opções de escalas para as quais serão geradas as molduras.
+Created Frames | Camada vetorial | Sim | Camada de saída que irá conter as molduras geradas.
+
+**2. Multiple output unit test**
+
+Nome traduzido proposto: `Testes de unidade de algoritmos de saída múltipla`.
+
+Executa uma série de testes programados e compara saídas com dados de controle de modo a verificar o correto funcionamento de algoritmos com mais de uma camada de saída.
+
+Algoritmo desenvolvido apenas para o ambiente de desenvolvimento e não será distribuídos nas versões estáveis pelo repositório do QGIS.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Algorithms to be tested | Lista de opções | Não | Opções de algoritmos que terão seus testes unitários executados de modo a confirmar se todos estão passando.
+DSGTools Multiple Output Algorithms Unit Tests | Camada vetorial | Sim | Camada sem geometria que conterá o resultado da execução de todos os testes unitários para cada algoritmo de saída múltipla selecionado.
+
+#### Algoritmos de ambiente
+
+Esta é uma nova categoria de algoritmos, introduzida na versão 4.1 do DSGTools. Estes algoritmos serão utilizados para a configuração de parâmetros de todas as ferramentas do DSGTools.
+
+Com este conjunto de algoritmos, busca-se facilitar a gerência do plugin por meio de sistemas independentes que tenham acesso à execução da mesma instância do QGIS em que se encontra o plugin. Assim, pode-se, por exemplo, configurar as ferramentas do DSGTools por meio do SAP - Sistema de Apoio à Produção.
+
+**1. Set Free Hand tool parameters**
+
+Nome traduzido proposto: `Definir parâmetros da Ferramenta à Mão Livre`.
+
+Define os parâmetros que serão utilizados no funcionamento das `Ferramenta à Mão Livre` (aquisição e _reshape_) no QGIS.
+
+![gif de exemplo de funcionamento]
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Free hand tolerance | Real | Não | .
+Free hand smooth iterations | Inteiro | Não | Quantidade de iterações do algoritmo de suavização de curvas de geometria adquirida.
+Free hand smooth offset | Real | Não | .
+Free hand algorithm iterations | Inteiro | Não | Quantidade de iterações do algoritmo de simplificação de geometria adquirida.
+Number of points removed on undo action | Inteiro | Não | Quantidade de nós que são desfeitos ao se voltar a última execução (desfazer) da feição em que se estiver trabalhando.
+Free hand tolerance | Real | Não | .
