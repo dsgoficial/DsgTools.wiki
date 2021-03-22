@@ -355,8 +355,7 @@ Description | Text | Não | Descrição da regra a ser aplicada ao atributo.
 Layer and field | Camada vetorial | Não | Camada referência sob a qual será aplicada a regra de atributo.
 Expression | Text | Não | Expressão no formato QgsExpression que será aplicada ao atributo em questão.
 Error type | Lista de opções | Não | Tipo do erro a ser atribuído à feição no arquivo de flags.
-Color | Named color/HTML color notation/HEX color | Não | Cor que será aplicada ao atributo na tabela de atributos da camada em questão.
-Spatial Rules Set (Layer B) | Text | Não | Camada que será relacionada à camada referência quando aplicado o predicado espacial selecionado (pode ser a mesma camada que A).
+Color | Named color/HTML color notation | Não | Cor que será aplicada ao atributo na tabela de atributos da camada em questão.
 Process only selected features | Bolean | Sim | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
 Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo ponto observada por quaisquer das regras preenchidas.
 Linestring Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.
