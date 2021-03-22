@@ -341,6 +341,27 @@ Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primiti
 Linestring Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.
 Polygon Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
 
+### Aplicar regras de atributos
+
+Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma camada respeita um conjunto de regras para o preenchimento correto de atributos ou conjunto de atributos.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_wrong_set_of_attributes.gif)
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+Description | Text | Não | Descrição da regra a ser aplicada ao atributo.
+Layer and field | Camada vetorial | Não | Camada referência sob a qual será aplicada a regra de atributo.
+Expression | Text | Não | Expressão no formato QgsExpression que será aplicada ao atributo em questão.
+Error type | Lista de opções | Não | Tipo do erro a ser atribuído à feição no arquivo de flags.
+Color | Named color/HTML color notation/HEX color | Não | Cor que será aplicada ao atributo na tabela de atributos da camada em questão.
+Spatial Rules Set (Layer B) | Text | Não | Camada que será relacionada à camada referência quando aplicado o predicado espacial selecionado (pode ser a mesma camada que A).
+Process only selected features | Bolean | Sim | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo ponto observada por quaisquer das regras preenchidas.
+Linestring Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.
+Polygon Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
+
 ### Identificar Ângulos de Construção Incorretos
 
 Identifica vértices de linhas ou polígonos cujos ângulos estão próximos (dentro da tolerância) de 90º, porém, não foram construídos como tal, apontando erro na construção.
