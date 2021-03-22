@@ -345,7 +345,13 @@ Polygon Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primi
 
 Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma camada respeita um conjunto de regras para o preenchimento correto de atributos ou conjunto de atributos.
 
+Criando as regras
+
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_wrong_set_of_attributes.gif)
+
+Importando as regras
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_wrong_set_of_attributes2.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
