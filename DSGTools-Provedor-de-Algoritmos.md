@@ -503,6 +503,22 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 | Tolerância de comprimento de linha    |      Real       |   Não    | Indica o comprimento mínimo que uma linha pode ter para que não seja considerada pequena.          |
 | Flags                                 | Camada vetorial |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                                   |
 
+### Identificar polígonos alongados
+
+Processo que busca por polígonos cuja proporção entre área e perímetro sejam menores que uma determinada proporção, de modo a identificar polígonos cuja feição é muito alongada.
+
+Importante considerar o fato de que áreas crescem em razão quadrática, ao passo que o perímetro é uma medida linear, de modo que este efeito é melhor percebido em polígonos maiores.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+| Parâmetro                                       |            Tipo            | Opcional | Descrição                                                                                                                                        |
+| ----------------------------------------------- | :------------------------: | :------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Polígonos a serem verificados | Lista de camadas vetoriais | Não | Camadas que serão processadas em busca de polígonos considerados alongados. |
+| Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada. |
+| Ignorar geometrias vazias e inválidas | Booleano | Não | Indica se o algoritmo deve desconsiderar feições cuja geometria seja inválida ou vazia. Caso não se ignore e exista uma feição deste tipo, o algoritmo encerrará com erro. |
+| Tolerância para a razão área-perímetro | Real | Não | Valor mínimo (inclusive) tolerável para a razão entre área e perímetro de uma feição de modo que esta feição seja considerada OK. Caso a razão seja inferior a este valor, o polígono será apontado como uma _flag_. |
+| Identificar polígonos alongados flags | Camada vetorial | Sim | Camada na qual serão exibidos as _flags_ do algoritmo e seu local. |
+
 ### Identificar polígonos duplicados intercamadas
 
 Processo que busca por polígonos de mesma geometria. Não é considerado a tupla de atributos das feições, de modo a considerar todas as camadas selecionadas como uma única (ex. **geometrias** iguais de camadas diferentes também são identificadas como _flag_).
