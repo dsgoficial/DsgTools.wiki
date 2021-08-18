@@ -1,74 +1,107 @@
-\begin{titlepage} % Suppresses displaying the page number on the title page and the subsequent page counts as page 1
-	\thispagestyle{alim}
-	\newcommand{\HRule}{\rule{\linewidth}{0.5mm}} % Defines a new command for horizontal lines, change thickness here
-	
-	\center % Centre everything on the page
-	
-	%------------------------------------------------
-	%	Headings
-	%------------------------------------------------
-	
-	\includegraphics{DIRETORIO_PNG_BRASAO}\\[0.8cm]
-	{\setstretch{0.5}
-		\small
-		\textsc{\small MINISTÉRIO DA DEFESA}\\[0.1cm]
-		\textsc{\small EXÉRCITO BRASILEIRO}\\[0.1cm]
-		\textsc{\small DCT - DSG}\\[0.1cm]
-		\textsc{\small 2º CENTRO DE GEOINFORMAÇÃO}\\[1.5cm]
-	}
-	
-	%------------------------------------------------
-	%	Title
-	%------------------------------------------------
-	
-	\HRule\\[0.4cm]
-	
-	{\huge\bfseries Manual de Uso do Complemento DSGTools para o QGIS}\\[0.4cm] % Title of your document
-	
-	\HRule\\[1.5cm]
-	
-	%------------------------------------------------
-	%	Author(s)
-	%------------------------------------------------
-	
-	\begin{minipage}{0.48\textwidth}
-		\begin{flushleft}
-			\large
-			\textit{Versão Atual: VERSAO_DSG_TOOLS}\\
-		\end{flushleft}
-	\end{minipage}
-	~
-	\begin{minipage}{0.48\textwidth}
-		\begin{flushright}
-			\large
-			\textit{Versão do QGIS suportada: VERSAO_QGIS_SUPORTE}\\
-		\end{flushright}
-	\end{minipage}
-	
-	\begin{minipage}{0.8\textwidth}
-		\center
+\documentclass[a4paper,12pt,parskip=full]{scrartcl}
+\usepackage{setspace}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\def\tightlist{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{fancyhdr}
+\fancypagestyle{alim}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[R]{
+	\href{http://creativecommons.org/licenses/by-nc-sa/4.0/}{\includegraphics[max height=0.38\textheight,max width=0.8\textwidth,keepaspectratio]{imagens/licenca_small.png}}
+}}
+\usepackage{float}
+\usepackage[utf8x]{inputenc}
+\setlength{\parskip}{0.81em}
+\setlength{\parindent}{4em}
+\usepackage{bookmark}
+\usepackage[export]{adjustbox}
+\usepackage{hyperref}
+\hypersetup{
+		colorlinks,
+		citecolor=red,
+		filecolor=green,
+		linkcolor=black,
+		urlcolor=blue
+			}
+\doublespacing
+\renewcommand{\contentsname}{Conteúdo}
+\renewcommand{\figurename}{Fig.}
+
+
+\begin{document}
+	\begin{titlepage} % Suppresses displaying the page number on the title page and the subsequent page counts as page 1
+		\thispagestyle{alim}
+		\newcommand{\HRule}{\rule{\linewidth}{0.5mm}} % Defines a new command for horizontal lines, change thickness here
+		
+		\center % Centre everything on the page
+		
+		%------------------------------------------------
+		%	Headings
+		%------------------------------------------------
+		\includegraphics[width=0.15\textwidth, keepaspectratio]{imagens/brasao.png}
+		\\[0.8cm]
+		{\setstretch{0.5}
 			\small
-			\textit{Equipe de edição:}\\
-			\textsc{EQUIPE_EDICAO_MANUAL}
-	\end{minipage}
-	
-	%------------------------------------------------
-	%	Date
-	%------------------------------------------------
-	
-	\vfill\vfill\vfill % Position the date 3/4 down the remaining page
-	
-	{\large DATA_EDICAO_MANUAL, LOCAL_EDICAO_MANUAL} % Date, change the \today to a set date if you want to be precise
-	
-	%------------------------------------------------
-	%	Logo
-	%------------------------------------------------
-	
-	\vfill\vfill
-	\includegraphics{DIRETORIO_PNG_DSG}
-	 
-	%----------------------------------------------------------------------------------------
-	
-	\vfill % Push the date up 1/4 of the remaining page
-	
-\end{titlepage}
+			\textsc{\small MINISTÉRIO DA DEFESA}\\[0.1cm]
+			\textsc{\small EXÉRCITO BRASILEIRO}\\[0.1cm]
+			\textsc{\small DCT - DSG}\\[0.1cm]
+			\textsc{\small 2º CENTRO DE GEOINFORMAÇÃO}\\[1.5cm]
+		}
+		
+		%------------------------------------------------
+		%	Title
+		%------------------------------------------------
+		
+		\HRule\\[0.4cm]
+		
+		{\huge\bfseries Manual de Uso do Complemento DSGTools para o QGIS}\\[0.4cm] % Title of your document
+		
+		\HRule\\[1.5cm]
+		
+		%------------------------------------------------
+		%	Author(s)
+		%------------------------------------------------
+		
+		\begin{minipage}{0.48\textwidth}
+			\begin{flushleft}
+				\large
+				\textit{Versão Atual: VERSAO_DSG_TOOLS}\\
+			\end{flushleft}
+		\end{minipage}
+		~
+		\begin{minipage}{0.48\textwidth}
+			\begin{flushright}
+				\large
+				\textit{Versão do QGIS suportada: VERSAO_QGIS_SUPORTE}\\
+			\end{flushright}
+		\end{minipage}
+		
+		\begin{minipage}{0.8\textwidth}
+			\center
+				\small
+				\textit{Equipe de edição:}\\
+				\textsc{EQUIPE_EDICAO_MANUAL}
+		\end{minipage}
+		
+		%------------------------------------------------
+		%	Date
+		%------------------------------------------------
+		
+		\vfill\vfill\vfill % Position the date 3/4 down the remaining page
+		
+		{\large DATA_EDICAO_MANUAL, LOCAL_EDICAO_MANUAL} % Date, change the \today to a set date if you want to be precise
+		
+		%------------------------------------------------
+		%	Logo
+		%------------------------------------------------
+		
+		\vfill\vfill
+		\includegraphics[width=0.17\textwidth, keepaspectratio]{imagens/dsg.png}
+		
+		%----------------------------------------------------------------------------------------
+		\vfill % Push the date up 1/4 of the remaining page
+		
+	\end{titlepage}
+	\tableofcontents
+	\newpage
+	CONTENTS
+\end{document}
