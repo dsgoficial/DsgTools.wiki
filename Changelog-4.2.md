@@ -48,18 +48,20 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 **1. Identify polygon slivers**
 
-Nome traduzido proposto: `Aplicar regras de atributos`
+Processo que busca por polígonos cuja proporção entre área e perímetro sejam menores que uma determinada proporção, de modo a identificar polígonos cuja feição é muito alongada.
 
-Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma camada respeita um conjunto de regras para o preenchimento correto de atributos ou conjunto de atributos.  
+Importante considerar o fato de que áreas crescem em razão quadrática, ao passo que o perímetro é uma medida linear, de modo que este efeito é melhor percebido em polígonos maiores.
+
 
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_polygon_slivers.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:  
 
-Parâmetro | Tipo | Opcional | Descrição
-------------|:-------:|:-------:|------------------------------------
-Polygons to be checked | Camada vetorial | Não | Camada de polígonos a ser verificada.
-Process only selected features |    Booleano     |   Sim    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Ignore empty and invalid geometries |    Booleano     |   Sim    | Indica se o algoritmo deve ignorar geometrias vazias ou inválidas.
-Tolerance area-perimeter ratio | Real | Não | Camada de saída que irá conter as molduras geradas.
+| Parâmetro | Tipo | Opcional | Descrição |
+| ----------------------------------------------- | :------------------------: | :------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Polígonos a serem verificados | Lista de camadas vetoriais | Não | Camadas que serão processadas em busca de polígonos considerados alongados. |
+| Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada. |
+| Ignorar geometrias vazias e inválidas | Booleano | Não | Indica se o algoritmo deve desconsiderar feições cuja geometria seja inválida ou vazia. Caso não se ignore e exista uma feição deste tipo, o algoritmo encerrará com erro. |
+| Tolerância para a razão área-perímetro | Real | Não | Valor mínimo (inclusive) tolerável para a razão entre área e perímetro de uma feição de modo que esta feição seja considerada OK. Caso a razão seja inferior a este valor, o polígono será apontado como uma _flag_. |
+| Identificar polígonos alongados flags | Camada vetorial | Sim | Camada na qual serão exibidos as _flags_ do algoritmo e seu local. |
 
