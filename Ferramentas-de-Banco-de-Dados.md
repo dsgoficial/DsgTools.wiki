@@ -17,7 +17,7 @@ Assim, como reflexo desta diferença fundamental, o parâmetro que de seleção 
 Os parâmetros de criação de bancos de dados EDGV são, portanto:
 
 Parâmetro | Exclusivo para | Descrição
-:----:|:----:|:---------
+:----------:|:--------------:|:---------------------------------------:|
 `Server` | PostGIS | Servidor que irá abrigar o novo banco PostGIS criado.
 `Select Database` | SpatiaLite | Diretório para o arquivo gerado contendo o novo banco SpatiaLite.
 `Select File` | Geopackage | Diretório para o arquivo gerado contendo o novo banco Geopackage.

@@ -27,7 +27,7 @@ Processo que cria estilo para a feição especificada com grid e seus rótulos s
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                        |      Tipo       | Opcional | Descrição                                                                                |
-| -------------------------------- | :-------------: | :------: | ---------------------------------------------------------------------------------------- |
+| -------------------------------- | :-------------: | :----------------: | ---------------------------------------------------------------------------------------- |
 | Camadas de entrada               | Camada vetorial |   Não    | Camadas com feição moldura na qual o estilo será aplicado.                               |
 | Campo de INOM                    |    Atributo     |   Não    | Atributo da camada selecionada contendo índice de nomenclatura da folha final.           |
 | Campo de ID                      |    Atributo     |   Sim    | Atributo da camada selecionada que será usado para definir a feição a ser utilizada.     |
@@ -51,7 +51,7 @@ Processo que aplica regras/formulários às camadas selecionadas, seguindo defin
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                   |            Tipo            | Opcional | Descrição                                                            |
-| ------------------------------------------- | :------------------------: | :------: | -------------------------------------------------------------------- |
+| ------------------------------------------- | :------------------------: | :----------------: | -------------------------------------------------------------------- |
 | Camadas de entrada                          | Lista de camadas vetoriais |   Não    | Camadas às quais regras/formulários serão aplicados.                 |
 | Arquivo ".json" com regas                   |  Arquivo em formato .json  |   Não    | Arquivo com regras definindo regras/formulários que serão aplicadas. |
 | Regras no formato ".json"                   |           Texto            |   Sim    | Editor de texto para entrada manual das regras, caso desejado.       |
@@ -71,7 +71,7 @@ Atribui estilo às camadas selecionadas com base no nome do estilo especificado 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro          |            Tipo            | Opcional | Descrição                                                                           |
-| ------------------ | :------------------------: | :------: | ----------------------------------------------------------------------------------- |
+| ------------------ | :------------------------: | :----------------: | ----------------------------------------------------------------------------------- |
 | Camadas de entrada | Lista de camadas vetoriais |   Não    | Camadas as quais os estilos serão aplicados.                                        |
 | Nome do estilo     |           Texto            |   Não    | Nome do estilo salvo, no banco de dados, que será aplicado às camadas selecionadas. |
 
@@ -82,7 +82,7 @@ Processo que cria campo virtual com medidas de dimensões (comprimento para linh
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro          |            Tipo            | Opcional | Descrição                                           |
-| ------------------ | :------------------------: | :------: | --------------------------------------------------- |
+| ------------------ | :------------------------: | :----------------: | --------------------------------------------------- |
 | Camadas de entrada | Lista de camadas vetoriais |   Não    | Camadas que terão o campo com dimensões adicionado. |
 
 ### Atribuindo mapa de valores às camadas
@@ -92,7 +92,7 @@ Processo que aplica mapa de valores às camadas selecionadas, seguindo definiç�
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                         |            Tipo            | Opcional | Descrição                                                              |
-| --------------------------------- | :------------------------: | :------: | ---------------------------------------------------------------------- |
+| --------------------------------- | :------------------------: | :----------------: | ---------------------------------------------------------------------- |
 | Camadas de entrada                | Lista de camadas vetoriais |   Não    | Camadas às quais o mapa de valores será aplicado.                      |
 | Arquivo JSON com valores mapeados |  Arquivo em formato .json  |   Não    | Arquivo com mapa de valores.                                           |
 | Dado JSON                         |           Texto            |   Sim    | Editor de texto para entrada manual do mapa de valores, caso desejado. |
@@ -104,7 +104,7 @@ Processo que aplica apelidos às camadas selecionadas, seguindo as regras defini
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                 |            Tipo            | Opcional | Descrição                                                      |
-| ------------------------- | :------------------------: | :------: | -------------------------------------------------------------- |
+| ------------------------- | :------------------------: | :----------------: | -------------------------------------------------------------- |
 | Camadas de entrada        | Lista de camadas vetoriais |   Não    | Camadas às quais os apelidos serão aplicados.                  |
 | Arquivo ".json" com regas |  Arquivo em formato .json  |   Não    | Arquivo com relação de apelidos que serão aplicadas.           |
 | Regras no formato ".json" |           Texto            |   Sim    | Editor de texto para entrada manual das regras, caso desejado. |
@@ -115,8 +115,8 @@ Atribui filtro espacial às camadas, restringindo as feições disponíveis para
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-| Parâmetro          |            Tipo            | Opcional | Descrição                                                                                                                                                                                                                                                                                                                                                                                            |
-| ------------------ | :------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Parâmetro          |            Tipo            | Opcional | Descrição                                                                                                                                                                |
+| ------------------ | :------------------------: | :----------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Camadas de entrada | Lista de camadas vetoriais |   Não    | Camadas que serão unidas.                                                                                                                                                                                                                                                                                                                                                                            |
 | Filtro             |           Texto            |   Não    | Coordenadas delimitadoras da região de interesse, podendo ser escolhida automaticamente pelas opções do canto direito (desenhar no mapa, definir a partir de camada, ou definir a partir da extensão da tela) ou manualmente digitando valores de coordenadas x mínimo, x máximo, y mínimo, y máximo, nesta ordem, todos separados por vírgula, em coordenadas do sistema de coordenadas do projeto. |
 | Comportamento      |      Lista de opções       |   Não    | Modos como o filtro será aplicado.                                                                                                                                                                                                                                                                                                                                                                   |
@@ -134,7 +134,7 @@ Carrega tabelas de banco PostGIS especificadas pelo usuário como camadas no QGI
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro          |            Tipo            | Opcional | Descrição                                          |
-| ------------------ | :------------------------: | :------: | -------------------------------------------------- |
+| ------------------ | :------------------------: | :----------------: | -------------------------------------------------- |
 | Camadas de entrada | Lista de camadas vetoriais |   Não    | Camadas que serão unidas.                          |
 | Filtro             |           Texto            |   Não    | Filtro SQL a ser aplicado às camadas selecionadas. |
 | Comportamento      |      Lista de opções       |   Não    | Modos como o filtro será aplicado.                 |
@@ -152,7 +152,7 @@ Carrega tabelas de banco PostGIS especificadas pelo usuário como camadas no QGI
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                |   Tipo   | Opcional | Descrição                                                                                  |
-| ---------------------------------------- | :------: | :------: | ------------------------------------------------------------------------------------------ |
+| ---------------------------------------- | :----------------: | :----------------: | ------------------------------------------------------------------------------------------ |
 | Servidor                                 |  Texto   |   Não    | Endereço do servidor (nome do host ou ip).                                                 |
 | Porta                                    |  Texto   |   Não    | Porta de conexão ao banco PostgreSQL no servidor.                                          |
 | Banco de Dados                           |  Texto   |   Não    | Nome do banco de dados a ser conectado.                                                    |
@@ -169,7 +169,7 @@ Carrega tabelas de banco PostgreSQL especificadas pelo usuário como camadas nã
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                |   Tipo   | Opcional | Descrição                                                                                  |
-| ---------------------------------------- | :------: | :------: | ------------------------------------------------------------------------------------------ |
+| ---------------------------------------- | :----------------: | :----------------: | ------------------------------------------------------------------------------------------ |
 | Servidor                                 |  Texto   |   Não    | Endereço do servidor (nome do host ou ip).                                                 |
 | Porta                                    |  Texto   |   Não    | Porta de conexão ao banco PostgreSQL no servidor.                                          |
 | Banco de Dados                           |  Texto   |   Não    | Nome do banco de dados a ser conectado.                                                    |
@@ -187,7 +187,7 @@ Processo lê arquivos de estilo QML na pasta especificada e aplica os mesmos às
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |            Tipo            | Opcional | Descrição                                       |
-| ------------------------------------- | :------------------------: | :------: | ----------------------------------------------- |
+| ------------------------------------- | :------------------------: | :----------------: | ----------------------------------------------- |
 | Camadas de entrada                    | Lista de camadas vetoriais |   Não    | Camadas em que os estilos serão aplicados.      |
 | Diretório de entrada com arquivos QML |         Diretório          |   Não    | Pasta com arquivos de estilo a serem aplicados. |
 
@@ -198,7 +198,7 @@ Processo que filtra as camadas selecionadas de acordo com expressão definida pe
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                  |            Tipo            | Opcional | Descrição                                                                                     |
-| ------------------------------------------ | :------------------------: | :------: | --------------------------------------------------------------------------------------------- |
+| ------------------------------------------ | :------------------------: | :----------------: | --------------------------------------------------------------------------------------------- |
 | Camadas de entrada                         | Lista de camadas vetoriais |   Não    | Camadas que serão unidas.                                                                     |
 | Expressão usada para encontrar a categoria |           Texto            |   Não    | Expressão que será usada para filtrar e agrupar as camadas, bem como definir o nome do grupo. |
 
@@ -209,7 +209,7 @@ Processo que realizar Left Outer Join entre as camadas especificadas, com base e
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro          |            Tipo            | Opcional | Descrição                                                                                 |
-| ------------------ | :------------------------: | :------: | ----------------------------------------------------------------------------------------- |
+| ------------------ | :------------------------: | :----------------: | ----------------------------------------------------------------------------------------- |
 | Camadas de entrada | Lista de camadas vetoriais |   Não    | Camadas que serão unidas.                                                                 |
 | Início de edição   |          Booleano          |   Não    | Indica se as camadas unidas terão o modo de edição habilitado após execução do algoritmo. |
 
@@ -222,7 +222,7 @@ Processo que separa o buraco da feição ("rosquinha"), apresentando duas feiç�
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                                  |
-| ------------------------------------- | :-------------: | :------: | ---------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | ---------------------------------------------------------------------------------------------------------- |
 | Camada de polígonos de entrada        | Camada vetorial |   Não    | Camada a ser processada em busca de feições do tipo "rosquinha" de primitiva tipo polígono.                |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.         |
 | Camada externa                        | Camada vetorial |   Sim    | Camada na qual serão exibidas as feições representativas da parte externa das feições com buraco.          |
@@ -241,7 +241,7 @@ Processo usado para definir os parâmetros da ferramenta mão livre contidos no 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                       |  Tipo   | Opcional | Descrição                                                                                                                                                          |
-| ----------------------------------------------- | :-----: | :------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ----------------------------------------------- | :-----: | :-----------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Tolerância inicial de simplificação             |  Real   |   Não    | Distância usada como tolerância para o algoritmo de Douglas Peucker usado para simplificação **inicial**: distância entre um nó a corda que une os nós adjacentes. |
 | Iterações de suavização                         | Inteiro |   Não    | Indica a quantidade de vezes que o algoritmo de suavização será aplicado.                                                                                          |
 | Deslocamento da suavização                      |  Real   |   Não    | Distância máxima que os vértices poderão ser movidos durante a suavização.                                                                                         |
@@ -258,7 +258,7 @@ Processo que identifica e remove feições com um mesmo conjunto de atributos e 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |        Tipo        | Opcional | Descrição                                                                                                                                          |
-| ------------------------------------- | :----------------: | :------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :----------------: | :------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     |  Camada vetorial   |   Não    | Camada a ser processada em busca de feições duplicadas.                                                                                            |
 | Processar apenas feições selecionadas |      Booleano      |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                                                 |
 | Campos a ignorar                      | Lista de atributos |   Sim    | Atributos que devem ser ignorados pelo algoritmo quando for comparar as feições.                                                                   |
@@ -272,7 +272,7 @@ Processo que identifica e remove feições com geometrias iguais (não considera
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de geometrias duplicadas.                                         |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Flags                                 | Camada vetorial |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                                   |
@@ -284,7 +284,7 @@ Processo que identifica e remove feições de primitiva do tipo linha com compri
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de linhas pequenas.                                               |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Tolerância de comprimento de linha    |      Real       |   Não    | Indica o comprimento mínimo que uma linha pode ter para que não seja considerada pequena.          |
@@ -296,7 +296,7 @@ Processo que identifica e remove feições de primitiva do tipo polígono com á
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de polígonos pequenos.                                            |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Tolerância de área                    |      Real       |   Não    | Indica a área mínima que um polígono pode ter para que não seja considerado pequeno.               |
@@ -310,7 +310,7 @@ Identifica erros nas curvas de nível da região, como cotas incorretas, curvas 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de ângulos incorretos.                                            |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Campo de valor da cota                |    Atributo     |   Não    | Atributo da camada contendo os valores das cotas.                                                  |
@@ -323,12 +323,11 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma coleção de camadas respeita um conjunto de regras espaciais (e.g. feições da Camada A intersecta 1 ou mais feições da Camada B). Neste algoritmo, pode-se verificar, por exemplo, se as camadas de um banco ET-EDGV seguem as regras de relacionamento espacial proposta pela ET-ADGV.
 
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/enforce_spatial_rules.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-| Parâmetro                       |      Tipo       | Opcional | Descrição                                                                                                                                                                                                                                                                                                                                                                  |
-| ------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Parâmetro                       |      Tipo       | Opcional | Descrição                                                                                                                                                                         |                      
+| ------------------------------- | :-----------------: | :----------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Spatial Rules Set               |      Real       |   Não    | Tabela de criação de regras. Cada linha é uma regra espacial que será aplicada.                                                                                                                                                                                                                                                                                            |
 | Spatial Rules Set (Rule name)   |      Text       |   Não    | Coluna que apresenta um nome amigável que representa a regra espacial aplicada. Não podem haver mais de uma regra com um mesmo nome.                                                                                                                                                                                                                                       |
 | Spatial Rules Set (Layer A)     | Camada vetorial |   Não    | Camada referência sob a qual será aplicado predicado espacial selecionado.                                                                                                                                                                                                                                                                                                 |
@@ -345,18 +344,10 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma camada respeita um conjunto de regras para o preenchimento correto de atributos ou conjunto de atributos.
 
-Criando as regras
-
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_wrong_set_of_attributes.gif)
-
-Importando as regras
-
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identify_wrong_set_of_attributes_2.gif)
-
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                      |              Tipo               | Opcional | Descrição                                                                                                    |
-| ------------------------------ | :-----------------------------: | :------: | ------------------------------------------------------------------------------------------------------------ |
+| ------------------------------ | :-----------------------------: | :----------------: | ------------------------------------------------------------------------------------------------------------ |
 | Description                    |              Text               |   Não    | Descrição da regra a ser aplicada ao atributo.                                                               |
 | Layer and field                |         Camada vetorial         |   Não    | Camada referência sob a qual será aplicada a regra de atributo.                                              |
 | Expression                     |              Text               |   Não    | Expressão no formato QgsExpression que será aplicada ao atributo em questão.                                 |
@@ -374,7 +365,7 @@ Identifica vértices de linhas ou polígonos cujos ângulos estão próximos (de
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                           |
-| ------------------------------------- | :-------------: | :------: | --------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | --------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de ângulos incorretos.                                             |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.  |
 | Tolerância angular em graus decimais  |      Real       |   Não    | Indica a diferença máxima, em relação a 90º, que um ângulo pode ter para ser considerado incorreto. |
@@ -387,7 +378,7 @@ Identifica vértices de feições (polígonos ou linhas) que possuem ângulo com
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                                                   |
-| ------------------------------------- | :-------------: | :------: | --------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | --------------------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de ângulos pequenos.                                                                       |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                          |
 | Ângulo mínimo                         |      Real       |   Não    | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para que não seja considerado inválido. |
@@ -402,7 +393,7 @@ Identifica feições (polígonos ou linhas) que possuem vértices consecutivos q
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |            Tipo            | Opcional | Descrição                                                                                                                   |
-| ------------------------------------- | :------------------------: | :------: | --------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :------------------------: | :----------------: | --------------------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Lista de camadas vetoriais |   Não    | Camadas componentes da CT a serem processadas em busca de ângulos pequenos.                                                 |
 | Processar apenas feições selecionadas |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                          |
 | Ângulo mínimo                         |            Real            |   Não    | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para que não seja considerado inválido. |
@@ -415,7 +406,7 @@ Identifica feições (polígonos ou linhas) que possuem buracos ou sobreposiçõ
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |            Tipo            | Opcional | Descrição                                                                                                |
-| ------------------------------------- | :------------------------: | :------: | -------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :------------------------: | :----------------: | -------------------------------------------------------------------------------------------------------- |
 | Camadas do tipo polígono da CT        | Lista de camadas vetoriais |   Não    | Camadas componentes da CT de primitiva polígono a serem processadas em busca de buracos e sobreposições. |
 | Processar apenas feições selecionadas |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.       |
 | Camada de referência                  |      Camada vetorial       |   Sim    | Camada de limites da região a ser analisada.                                                             |
@@ -430,7 +421,7 @@ Identifica feições de camadas do tipo polígono que possuem buracos em sua com
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de polígono de entrada         | Camada vetorial |   Não    | Camada a ser processada em busca de buracos em suas feições.                                       |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Flags                                 | Camada vetorial |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                                   |
@@ -444,7 +435,7 @@ Identifica feições que possuem geometrias inválidas: autointerseção, geomet
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                         |      Tipo       | Opcional | Descrição                                                                                                                 |
-| ------------------------------------------------- | :-------------: | :------: | ------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------------------- | :-------------: | :----------------: | ------------------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                                 | Camada vetorial |   Não    | Camada a ser processada em busca de geometrias inválidas.                                                                 |
 | Processar apenas feições selecionadas             |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                        |
 | Ignorar flags no início ou fim de linhas fechadas |    Booleano     |   Não    | Indica se o algoritmo deve ignorar flags no início/fim de linhas fechadas.                                                |
@@ -458,7 +449,7 @@ Processo que identifica feições com um mesmo conjunto de atributos e geometria
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |        Tipo        | Opcional | Descrição                                                                                                                                          |
-| ------------------------------------- | :----------------: | :------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :----------------: | :----------------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     |  Camada vetorial   |   Não    | Camada a ser processada em busca de feições duplicadas.                                                                                            |
 | Processar apenas feições selecionadas |      Booleano      |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                                                 |
 | Campos a ignorar                      | Lista de atributos |   Sim    | Atributos que devem ser ignorados pelo algoritmo quando for comparar as feições.                                                                   |
@@ -473,7 +464,7 @@ Processo que identifica feições com geometrias iguais (não considera o conjun
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de geometrias duplicadas.                                         |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Flags                                 | Camada vetorial |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                                   |
@@ -485,7 +476,7 @@ Processo que busca por linhas de mesma geometria. Não é considerado a tupla de
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                    |            Tipo            | Opcional | Descrição                                                                                                                                     |
-| -------------------------------------------- | :------------------------: | :------: | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| -------------------------------------------- | :------------------------: | :-------------------: | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | Camadas do tipo linha da cobertura terrestre | Lista de camadas vetoriais |   Não    | Camadas que serão processadas em busca de linhas duplicadas, considerando-se apenas a geometria das feições, como se fossem uma camada única. |
 | Processar apenas feições selecionadas        |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.                                          |
 | Flags                                        |      Camada vetorial       |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                                                                              |
@@ -497,7 +488,7 @@ Processo que identifica feições de primitiva do tipo linha com comprimentos me
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de linhas pequenas.                                               |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Tolerância de comprimento de linha    |      Real       |   Não    | Indica o comprimento mínimo que uma linha pode ter para que não seja considerada pequena.          |
@@ -512,12 +503,13 @@ Importante considerar o fato de que áreas crescem em razão quadrática, ao pas
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                       |            Tipo            | Opcional | Descrição                                                                                                                                        |
-| ----------------------------------------------- | :------------------------: | :------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ----------------------------------------------- | :------------------------: | :--------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Polígonos a serem verificados | Lista de camadas vetoriais | Não | Camadas que serão processadas em busca de polígonos considerados alongados. |
 | Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada. |
 | Ignorar geometrias vazias e inválidas | Booleano | Não | Indica se o algoritmo deve desconsiderar feições cuja geometria seja inválida ou vazia. Caso não se ignore e exista uma feição deste tipo, o algoritmo encerrará com erro. |
 | Tolerância para a razão área-perímetro | Real | Não | Valor mínimo (inclusive) tolerável para a razão entre área e perímetro de uma feição de modo que esta feição seja considerada OK. Caso a razão seja inferior a este valor, o polígono será apontado como uma _flag_. |
 | Identificar polígonos alongados flags | Camada vetorial | Sim | Camada na qual serão exibidos as _flags_ do algoritmo e seu local. |
+
 
 ### Identificar polígonos duplicados intercamadas
 
@@ -526,7 +518,7 @@ Processo que busca por polígonos de mesma geometria. Não é considerado a tupl
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                       |            Tipo            | Opcional | Descrição                                                                                                                                        |
-| ----------------------------------------------- | :------------------------: | :------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ----------------------------------------------- | :------------------------: | :---------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Camadas do tipo polígono da cobertura terrestre | Lista de camadas vetoriais |   Não    | Camadas que serão processadas em busca de polígonos duplicados, considerando-se apenas a geometria das feições, como se fossem uma camada única. |
 | Processar apenas feições selecionadas           |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.                                             |
 | Flags                                           |      Camada vetorial       |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                                                                                 |
@@ -538,7 +530,7 @@ Processo que identifica feições de primitiva do tipo polígono com áreas meno
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de polígonos pequenos.                                            |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Tolerância de área                    |      Real       |   Não    | Indica a área mínima que um polígono pode ter para que não seja considerado pequeno.               |
@@ -551,7 +543,7 @@ Processo que identifica extremidades de feições de primitiva do tipo linha que
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                       |            Tipo            | Opcional | Descrição                                                                                                                                 |
-| ----------------------------------------------- | :------------------------: | :------: | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| ----------------------------------------------- | :------------------------: | :---------------------: | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                               |      Camada vetorial       |   Não    | Camada a ser processada em busca de linhas desconectadas.                                                                                 |
 | Processar apenas feições selecionadas           |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                                        |
 | Raio de busca                                   |            Real            |   Não    | Distância mínima de uma feição a outra (de uma camada que devesse ser atraí-la) para que não seja considerada desconectada (ponta solta). |
@@ -570,7 +562,7 @@ Processo que busca por pontos de mesma geometria. Não é considerado a tupla de
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                    |            Tipo            | Opcional | Descrição                                                                                                                                     |
-| -------------------------------------------- | :------------------------: | :------: | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| -------------------------------------------- | :------------------------: | :----------------------: | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | Camadas do tipo linha da cobertura terrestre | Lista de camadas vetoriais |   Não    | Camadas que serão processadas em busca de pontos duplicados, considerando-se apenas a geometria das feições, como se fossem uma camada única. |
 | Processar apenas feições selecionadas        |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas das camadas de entrada.                                          |
 | Flags                                        |      Camada vetorial       |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                                                                              |
@@ -582,7 +574,7 @@ Identifica feições de camadas do tipo polígono que se sobrepõem a outras.
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de polígonos de entrada        | Camada vetorial |   Não    | Camada a ser processada em busca de sobreposições entre suas feições.                              |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Flags                                 | Camada vetorial |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                                   |
@@ -596,7 +588,7 @@ Similarmente ao `Identificar Vértices Não Compartilhados em Interseções`, id
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                      |            Tipo            | Opcional | Descrição                                                                                                                                            |
-| ------------------------------ | :------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------ | :------------------------: | :---------------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Linestring Layers              | Lista de camadas vetoriais |   Sim    | Camadas do tipo ponto que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.    |
 | Polygon Layers                 | Lista de camadas vetoriais |   Sim    | Camadas do tipo polígono que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas. |
 | Process only selected features |          Booleano          |   Não    | Indica se serão processadas apenas feições selecionadas das camadas de entrada.                                                                      |
@@ -610,7 +602,7 @@ Este algoritmo considera que as interseções entre feições da mesma camada e 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                      |            Tipo            | Opcional | Descrição                                                                                                                                            |
-| ------------------------------ | :------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------ | :------------------------: | :---------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Linestring Layers              | Lista de camadas vetoriais |   Sim    | Camadas do tipo ponto que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas.    |
 | Polygon Layers                 | Lista de camadas vetoriais |   Sim    | Camadas do tipo polígono que serão verificadas por nós não compartilhados em interseções, inclusive entre feições de camadas distintas selecionadas. |
 | Process only selected features |          Booleano          |   Não    | Indica se serão processadas apenas feições selecionadas das camadas de entrada.                                                                      |
@@ -625,7 +617,7 @@ Algoritmo que busca identificar vértices de um mesmo polígono que estejam pró
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                        |      Tipo       | Opcional | Descrição                                                                                                |
-| -------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------------- |
+| -------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------------- |
 | Input layer                      | Camada vetorial |   Não    | Camada de linhas ou polígonos que terá os nós de suas feições avaliados.                                 |
 | Process only selected features   |    Booleano     |   Não    | Indica se serão processadas apenas feições selecionadas da camada de entrada.                            |
 | Search radius                    |      Real       |   Não    | Distância máxima para que se considere o nó de uma feição muito próximo a uma aresta desta mesma feição. |
@@ -640,7 +632,7 @@ Similar ao `Identificar ângulos fora de limites`, este processo identifica fei�
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                                       |
-| ------------------------------------- | :-------------: | :------: | --------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | --------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de ângulos pequenos.                                                           |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.              |
 | Ângulo mínimo                         |      Real       |   Não    | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para que seja identificado. |
@@ -656,7 +648,7 @@ Aproxima as coordenadas dos vértices para o inteiro mais próximo, podendo move
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada.                                                                           |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Tolerância                            |      Real       |   Não    | Distância máxima de deslocamento dos vértices.                                                     |
@@ -672,7 +664,7 @@ Atrai feições de uma camada a outra, de referência, quando a distância entre
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser colada à referência.                                                                  |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Camada de referência                  | Camada vetorial |   Não    | Camada a ser utilizada como referência para o deslocamento das feições da camada de entrada.       |
@@ -696,7 +688,7 @@ Algoritmo criado para que se possam gerar polígonos a partir de camadas do tipo
 s parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                      |            Tipo            | Opcional | Descrição                                                                                                                                          |
-| ------------------------------ | :------------------------: | :------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------ | :------------------------: | :----------------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Center Point Layer             |      Camada vetorial       |   Não    | Camada de pontos que irão ser utilizadas como centroides das áreas formadas e que possuem os atributos dos polígonos formados.                     |
 | Process only selected features |          Booleano          |   Não    | Indica se serão processadas apenas feições selecionadas das camadas de entrada.                                                                    |
 | Fields to ignore               |     Lista de atributos     |   Sim    | Atributos da camada de centroides que serão ignorados ao se definir os atributos do polígono gerado.                                               |
@@ -714,7 +706,7 @@ Cortar feições de uma camada que possuem interseção (sobreposição) com out
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                             |
-| ------------------------------------- | :-------------: | :------: | ----------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | ----------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser cortada.                                                                                 |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.    |
 | Camada de referência                  | Camada vetorial |   Não    | Camada a ser utilizada como referência para o corte das feições da camada de entrada.                 |
@@ -732,7 +724,7 @@ Separa as partes de feições com multi-partes em diversas partes simples.
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ter a geometria de suas feições desagregada.                                              |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 
@@ -747,7 +739,7 @@ A partir de camada de polígonos, gera camadas de linhas delimitadoras e centroi
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                      |            Tipo            | Opcional | Descrição                                                                                                                                                      |
-| ------------------------------ | :------------------------: | :------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------ | :------------------------: | :---------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Polygon layers                 | Lista de camadas vetoriais |   Não    | Camadas de polígono que serão desconstruídos para centroides e linhas. Arestas compartilhadas, mesmo entre feições de camadas distintas, não serão duplicadas. |
 | Process only selected features |          Booleano          |   Não    | Indica se serão processadas apenas feições selecionadas das camadas de entradas.                                                                               |
 | Line Contraint Layers          | Lista de camadas vetoriais |   Sim    | Camadas do tipo linha que terão suas feições utilizadas como fronteiras para os polígonos desconstruídos.                                                      |
@@ -765,7 +757,7 @@ Une polígonos adjacentes que compartilham um mesmo conjunto de atributos.
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |        Tipo        | Opcional | Descrição                                                                                                                                          |
-| ------------------------------------- | :----------------: | :------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :----------------: | :----------------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     |  Camada vetorial   |   Não    | Camada a ser dissolvida.                                                                                                                           |
 | Processar apenas feições selecionadas |      Booleano      |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                                                 |
 | Área max. a ser dissolvida            |        Real        |   Sim    | Área máxima para que uma feição possa ser dissolvida a outra adjacente.                                                                            |
@@ -784,7 +776,7 @@ Algoritmo que utiliza o GRASS. Executa operações de _snap_, remoção de ponta
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                                        |
-| ------------------------------------- | :-------------: | :------: | ---------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | ---------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser limpa.                                                                                              |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.               |
 | Raio de atração (_snap_)              |      Real       |   Não    | Distância entre as feições para que sejam coladas/atraídas.                                                      |
@@ -804,7 +796,7 @@ Remove feições registradas na camada associadas a uma geometria vazia.
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ter a geometria de suas feições avaliadas.                                                |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 
@@ -815,7 +807,7 @@ Atrai e quebra feições do tipo linha com outras da mesma camada que se tocam (
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ter a geometria de suas feições avaliadas.                                                |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Raio de atração (_snap_)              |      Real       |   Não    | Distância entre as feições para que sejam consideradas conectadas.                                 |
@@ -849,7 +841,7 @@ Une linhas adjacentes que compartilham um mesmo conjunto de atributos. Por padr�
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |        Tipo        | Opcional | Descrição                                                                                                                                          |
-| ------------------------------------- | :----------------: | :------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :----------------: | :----------------: | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     |  Camada vetorial   |   Não    | Camada a ser dissolvida.                                                                                                                           |
 | Processar apenas feições selecionadas |      Booleano      |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                                                 |
 | Campos a ignorar                      | Lista de atributos |   Sim    | Atributos que devem ser ignorados pelo algoritmo quando for comparar as feições.                                                                   |
@@ -869,7 +861,7 @@ Identifica pontas soltas e as une dentro de uma mesma camada (garante a conectiv
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :-------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :-------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Camada vetorial |   Não    | Camada da primitiva linha a ser ajustada.                                                          |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Raio de atração (_snap_)              |      Real       |   Não    | Distância entre as feições para que sejam consideradas conectadas.                                 |
@@ -881,7 +873,7 @@ Similar ao algoritmo anterior, porém, permite o ajuste de múltiplas camadas si
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |            Tipo            | Opcional | Descrição                                                                                          |
-| ------------------------------------- | :------------------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :------------------------: | :----------------------: | -------------------------------------------------------------------------------------------------- |
 | Camada de entrada                     | Lista de camadas vetoriais |   Não    | Camadas da primitiva linha a serem corrigidas.                                                     |
 | Processar apenas feições selecionadas |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada. |
 | Raio de atração (_snap_)              |            Real            |   Não    | Distância entre as feições para que sejam consideradas conectadas.                                 |
@@ -893,7 +885,7 @@ Identifica e cria os nós de uma rede de drenagem.
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                          |            Tipo            | Opcional | Descrição                                                                                                                                                                                |
-| ---------------------------------- | :------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ---------------------------------- | :------------------------: | :----------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Camada de rede                     |      Camada vetorial       |   Não    | Camada do tipo linha que possui as feições da rede a ter os nós criados.                                                                                                                 |
 | Campos a ignorar                   |     Lista de atributos     |   Sim    | Atributos que devem ser ignorados pelo algoritmo quando for comparar as feições sob o aspecto de continuidade da rede.                                                                   |
 | Ignorar campos virtuais            |          Booleano          |   Não    | Indica se o algoritmo deve levar atributos virtuais gerados pelo usuário em consideração quando for comparar feições sob o aspecto de continuidade da rede.                              |
@@ -920,7 +912,7 @@ Identifica e cria os nós de uma rede de drenagem.
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                                          |            Tipo            | Opcional | Descrição                                                                                                                                                                                |
-| ------------------------------------------------------------------ | :------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------------------------------------ | :------------------------: | :-----------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Camada de rede                                                     |      Camada vetorial       |   Não    | Camada do tipo linha que possui as feições da rede a ter os nós criados.                                                                                                                 |
 | Campos a ignorar                                                   |     Lista de atributos     |   Sim    | Atributos que devem ser ignorados pelo algoritmo quando for comparar as feições sob o aspecto de continuidade da rede.                                                                   |
 | Ignorar campos virtuais                                            |          Booleano          |   Não    | Indica se o algoritmo deve levar atributos virtuais gerados pelo usuário em consideração quando for comparar feições sob o aspecto de continuidade da rede.                              |
@@ -946,7 +938,7 @@ Semelhante ao processo `Limpar Geometrias`, funciona com a criação de uma cama
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |            Tipo            | Opcional | Descrição                                                                                                        |
-| ------------------------------------- | :------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :------------------------: | :----------------: | ---------------------------------------------------------------------------------------------------------------- |
 | Camadas do tipo linha                 | Lista de camadas vetoriais |   Não    | Camadas do tipo linha a serem, conjuntamente, limpas.                                                            |
 | Processar apenas feições selecionadas |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.               |
 | Raio de atração (_snap_)              |            Real            |   Não    | Distância entre as feições para que sejam coladas/atraídas.                                                      |
@@ -960,7 +952,7 @@ Semelhante ao processo `Limpar Geometrias`, funciona com a criação de uma cama
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |            Tipo            | Opcional | Descrição                                                                                                        |
-| ------------------------------------- | :------------------------: | :------: | ---------------------------------------------------------------------------------------------------------------- |
+| ------------------------------------- | :------------------------: | :----------------: | ---------------------------------------------------------------------------------------------------------------- |
 | Camadas do tipo polígono              | Lista de camadas vetoriais |   Não    | Camadas do tipo polígono a serem, conjuntamente, limpas.                                                         |
 | Processar apenas feições selecionadas |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.               |
 | Raio de atração (_snap_)              |            Real            |   Não    | Distância entre as feições para que sejam coladas/atraídas.                                                      |
@@ -982,7 +974,7 @@ Simplificação de geometrias da primitiva polígono por meio da redução de n�
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                             |            Tipo            | Opcional | Descrição                                                                                                                     |
-| ----------------------------------------------------- | :------------------------: | :------: | ----------------------------------------------------------------------------------------------------------------------------- |
+| ----------------------------------------------------- | :------------------------: | :-----------------------: | ----------------------------------------------------------------------------------------------------------------------------- |
 | Camadas do tipo polígono                              | Lista de camadas vetoriais |   Não    | Camada ou camadas do tipo polígono a serem simplificadas.                                                                     |
 | Processar apenas feições selecionadas                 |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                            |
 | Limiar de Douglas Peucker                             |            Real            |   Não    | Distância usada como tolerância para o algoritmo de Douglas Peucker: distância entre um nó a corda que une os nós adjacentes. |
@@ -990,7 +982,7 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 | Área mínima                                           |            Real            |   Não    | Área mínima para que o polígono seja considerado como válido, de modo a não ser "colapsado".                                  |
 | Topological Douglas Peucker Area Simplification Flags |      Camada vetorial       |   Sim    | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.                                                             |
 
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/douglas_peucker_area.gif)
+
 
 ### Simplificação topológica de Douglas Peucker para linhas
 
@@ -999,14 +991,14 @@ Simplificação de geometrias da primitiva linha por meio da redução de nós u
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                             |            Tipo            | Opcional | Descrição                                                                                                                     |
-| ----------------------------------------------------- | :------------------------: | :------: | ----------------------------------------------------------------------------------------------------------------------------- |
+| ----------------------------------------------------- | :------------------------: | :----------------------: | ----------------------------------------------------------------------------------------------------------------------------- |
 | Camadas do tipo linha                                 | Lista de camadas vetoriais |   Não    | Camadas do tipo polígono a serem simplificadas.                                                                               |
 | Processar apenas feições selecionadas                 |          Booleano          |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.                            |
 | Limiar de Douglas Peucker                             |            Real            |   Não    | Distância usada como tolerância para o algoritmo de Douglas Peucker: distância entre um nó a corda que une os nós adjacentes. |
 | Raio de atração (_snap_)                              |            Real            |   Não    | Raio de atração entre feições distintas.                                                                                      |
 | Topological Douglas Peucker Line Simplification Flags |      Camada vetorial       |   Sim    | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.                                                             |
 
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/douglas_peucker_line.gif)
+
 
 ## Outros Algoritmos
 
@@ -1015,7 +1007,7 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 Processo usado internamente para converter _string_ de texto contendo nomes de camadas em uma única lista.
 
 | Parâmetro                              | Tipo  | Opcional | Descrição                 |
-| -------------------------------------- | :---: | :------: | ------------------------- |
+| -------------------------------------- | :---: | :----------------: | ------------------------- |
 | Nome das camadas separados por vírgula | Texto |   Não    | _String_ a ser convertida |
 
 ### Atualizar camada
@@ -1023,7 +1015,7 @@ Processo usado internamente para converter _string_ de texto contendo nomes de c
 Processo base para todos os processos de validação do DSGTools, é responsável pela atualização das feições de uma camada. Compara os dados da camada de entrada com outra que serve de controle/referência, de modo a atualizar tanto geometrias quanto atributos.
 
 | Parâmetro                                                  |        Tipo        | Opcional | Descrição                                                                                                                                                                                  |
-| ---------------------------------------------------------- | :----------------: | :------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ---------------------------------------------------------- | :----------------: | :----------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Camadas original                                           |  Camadas vetorial  |   Não    | Camada a ter suas feições atualizadas.                                                                                                                                                     |
 | ID de controle                                             | Lista de atributos |   Não    | Atributo da camada original a ser utilizado como condição de comparação com a camada de controle.                                                                                          |
 | Camada de controle                                         |  Camadas vetorial  |   Não    | Camada a ser comparada com a original e ter as suas feições utilizadas como referência para a atualização das geometrias e valores de atributos em comum com feições da camada de entrada. |
@@ -1036,7 +1028,7 @@ Processo desenvolvido para realizar as operações da ferramenta de Conversão d
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                      |       Tipo       | Opcional | Descrição                                                                                                                                |
-| ------------------------------ | :--------------: | :------: | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------------ | :--------------: | :-------------------------: | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | Camadas de entrada             | Camadas vetorial |   Não    | Camada a ser convertida.                                                                                                                 |
 | Expressão da camada de entrada |      Texto       |   Sim    | Expressão a ser aplicada na camada de entrada de modo a filtrar suas feições.                                                            |
 | Camadas filtrante              | Camadas vetorial |   Sim    | Camada a ser utilizada como referência de filtro espacial.                                                                               |
@@ -1052,7 +1044,7 @@ Processo que testa as camadas selecionadas, seguindo as regras/expressões defin
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                 |            Tipo            | Opcional | Descrição                                                      |
-| ------------------------- | :------------------------: | :------: | -------------------------------------------------------------- |
+| ------------------------- | :------------------------: | :----------------: | -------------------------------------------------------------- |
 | Camadas de entrada        | Lista de camadas vetoriais |   Não    | Camadas que serão avaliadas                                    |
 | Arquivo ".json" com regas |  Arquivo em formato .json  |   Não    | Arquivo com regras que serão aplicadas                         |
 | Regras no formato ".json" |           Texto            |   Sim    | Editor de texto para entrada manual das regras, caso desejado. |
@@ -1064,7 +1056,7 @@ Processo que permite execução de algoritmos, seja do DSGTools ou do QGIS/GRASS
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                              |       Tipo       | Opcional | Descrição                                                                                          |
-| -------------------------------------- | :--------------: | :------: | -------------------------------------------------------------------------------------------------- |
+| -------------------------------------- | :--------------: | :----------------: | -------------------------------------------------------------------------------------------------- |
 | Nome das camadas separados por vírgula |      Texto       |   Não    | Camadas que serão processadas em lote.                                                             |
 | Nome do algoritmo com seu provedor     |      Texto       |   Não    | Algoritmo que fará o processamento, juntamente de seu provedor.                                    |
 | Nome da chave de entrada               |      Texto       |   Não    | Nome do parâmetro, no algoritmo definido, que usa como entrada as camadas definidas anteriormente. |
@@ -1079,7 +1071,7 @@ Processo desenvolvido para conectar rotinas do `FME Workspace Runner` com o QGIS
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro            |          Tipo          | Opcional | Descrição                                                                                                                                                                                  |
-| -------------------- | :--------------------: | :------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| -------------------- | :--------------------: | :---------------------: | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | Endereço do servidor |         Texto          |   Não    | Endereço (usualmente o IP e porta, no formato padrão) do `FME Server` do qual deseja-se executar uma tabela.                                                                               |
 | _Workspace_          |    Lista de opções     |   Sim    | Lista de tabelas disponíveis no servidor inserido (após clicar no ícone ao lado da barra de `Endereço do servidor`), de onde será escolhida a tabela do FME a ser executada pelo processo. |
 | Parâmetros           | Parâmetros do processo |   Não    | Parte da interface que será automaticamente populada de acordo com os parâmetros da tabela do `FME` escolhida.                                                                             |
@@ -1090,8 +1082,8 @@ Processo que procura por arquivos em um determinado diretório, que pode ser uti
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-| Parâmetro                  |           Tipo            | Opcional | Descrição                                                                                                                                                                                                                                                   |
-| -------------------------- | :-----------------------: | :------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Parâmetro                  |           Tipo            | Opcional | Descrição                                                                                              |
+| -------------------------- | :-----------------------: | :-------------------------------:| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Diretório de entrada       |         Diretório         |   Não    | Diretório em que os arquivos serão procurados.                                                                                                                                                                                                              |
 | Tipo de busca              |      Lista de opções      |   Não    | Indicam as duas opções de procura: procurar somente pelos arquivos com as extensões indicadas ou todos os arquivos **exceto** pelos que possuem as extensões indicadas.                                                                                     |
 | Extensões                  | Lista de opções múltiplas |   Não    | Lista de extensões a serem consideradas pelo algoritmo.                                                                                                                                                                                                     |
@@ -1106,7 +1098,7 @@ Processo que exporta a camada definida para a memória, que será excluído post
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                 |       Tipo       | Opcional | Descrição                                                         |
-| ------------------------- | :--------------: | :------: | ----------------------------------------------------------------- |
+| ------------------------- | :--------------: | :----------------: | ----------------------------------------------------------------- |
 | Camadas de entrada        | Camadas vetorial |   Não    | Camada a exportada.                                               |
 | Nome da camada de saída   |      Texto       |   Sim    | Nome da camada exportada.                                         |
 | Estilo da camada de saída |      Texto       |   Sim    | Espaço para definir o estilo da camada exportada, em formato QML. |
@@ -1118,7 +1110,7 @@ Processo base para todos os processos de validação do DSGTools, é responsáve
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                |        Tipo        | Opcional | Descrição                                                                                                                               |
-| ------------------------ | :----------------: | :------: | --------------------------------------------------------------------------------------------------------------------------------------- |
+| ------------------------ | :----------------: | :----------------: | --------------------------------------------------------------------------------------------------------------------------------------- |
 | Camadas de entrada       |  Camadas vetorial  |   Não    | Camada a ter as _flags_ exibidas.                                                                                                       |
 | Campo do texto da _flag_ | Lista de atributos |   Não    | Definição de atributo a se.                                                                                                             |
 | Camadas filtrante        |  Camadas vetorial  |   Não    | Atributo a ser utilizado como representativo da _flag_ de modo a identificar qual feição está com o aviso indicado na mensagem de erro. |
@@ -1135,7 +1127,7 @@ Processo base para todos os processos de validação do DSGTools, é responsáve
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro         |      Tipo       | Opcional | Descrição                                                                      |
-| ----------------- | :-------------: | :------: | ------------------------------------------------------------------------------ |
+| ----------------- | :-------------: | :----------------: | ------------------------------------------------------------------------------ |
 | Escala base       | Lista de opções |   Não    | Escala do moldura externa, usado para pesquisar o índice indicado futuramente. |
 | Escala desejada   | Lista de opções |   Não    | Escala da subdivisão interna desejada da área.                                 |
 | Tipo de índice    | Lista de opções |   Não    | Indica se a busca será feita usando MI/MIR ou índice de nomenclatura (INOM).   |
@@ -1150,7 +1142,7 @@ Processo que gera as molduras sistemáticas englobando todas as feições da cam
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                       |       Tipo       | Opcional | Descrição                                                                  |
-| ------------------------------- | :--------------: | :------: | -------------------------------------------------------------------------- |
+| ------------------------------- | :--------------: | :----------------: | -------------------------------------------------------------------------- |
 | Camadas de polígonos de entrada | Camadas vetorial |   Não    | Camada contendo os polígonos a serem englobados.                           |
 | Escala desejada                 | Lista de opções  |   Não    | Escala da moldura de saída.                                                |
 | Criar Molduras                  | Camada vetorial  |   Sim    | Camada de saída contendo as molduras sistemáticas da região com polígonos. |
@@ -1162,7 +1154,7 @@ Processo que gera as molduras sistemáticas englobando todas as feições da cam
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                                       |        Tipo         | Opcional | Descrição                               |
-| --------------------------------------------------------------- | :-----------------: | :------: | --------------------------------------- |
+| --------------------------------------------------------------- | :-----------------: | :----------------: | --------------------------------------- |
 | Algoritmos a serem testados                                     | Lista de Algoritmos |   Não    | Seleção de algoritmos a serem testados. |
 | Unidade de Teste de Algoritmos com Múltiplas Saídas do DSGTools |   Camada vetorial   |   Sim    | Escala da moldura de saída.             |
 
@@ -1186,7 +1178,7 @@ Processo usado para calcular o RMS e percentil 90 de uma camada de entrada em re
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro             |       Tipo       | Opcional | Descrição                                                                                                                         |
-| --------------------- | :--------------: | :------: | --------------------------------------------------------------------------------------------------------------------------------- |
+| --------------------- | :--------------: | :---------------------: | --------------------------------------------------------------------------------------------------------------------------------- |
 | Camadas de entrada    | Camadas vetorial |   Não    | Camada com geometrias de primitiva ponto com os dados a serem analisados.                                                         |
 | Camadas de referência | Camadas vetorial |   Não    | Camada com geometrias de primitiva ponto com os dados de referência que serão usados na análise.                                  |
 | Distância máxima      |       Real       |   Não    | Distância máxima de pontos na camada de entrada a pontos na camada de referência, apenas pontos dentro da distância serão usados. |
