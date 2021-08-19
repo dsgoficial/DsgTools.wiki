@@ -7,14 +7,6 @@ O DSGTools 4.2 é desenvolvido para a versão LTR atual do QGIS, a QGIS 3.16.9 -
 
 ## Lançamentos 
 
-### Ferramentas de Produção
-
-#### Caixa de Ferramentas de Classificação
-
-Também redesenhada, a `Caixa de Ferramentas de Classificação` agora pode ser usada genericamente para quaisquer camadas vetoriais suportadas e carregadas no QGIS. Caso a camada possua mapa de valor atribuído a seus atributos, estes serão refletidos pelas interfaces da ferramenta.
-
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/reclassification_toolbox.gif)
-
 ### Provedor de Algoritmos do DSGTools no QGIS
 
 Além da manutenção de algoritmos já existentes, foram adicionados alguns outros, conforme apresentados a seguir.
