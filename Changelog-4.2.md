@@ -11,15 +11,10 @@ O DSGTools 4.2 é desenvolvido para a versão LTR atual do QGIS, a QGIS 3.16.9 -
 
 Além da manutenção de algoritmos já existentes, foram adicionados alguns outros, conforme apresentados a seguir.
 
-Obs.: o algoritmo `Identify Contour Line Out of Threshold` foi removido, uma vez que será englobado por outro processo, o `Identify Terrain Model Errors (Identificar erros de modelagem do terreno)`.
-
-Obs. 2: o algoritmo `Topological Douglas Peucker Simplification` foi renomeado para `Topological Douglas Peucker Area Simplification` uma vez que era exclusivo para camadas de polígonos.
 
 #### Algoritmos de validação
 
-**1. Enforce attribute rules**
-
-Nome traduzido proposto: `Aplicar regras de atributos`
+**1. Aplicar regras de atributos**
 
 Este algoritmo provê uma interface de modo que o usuário consiga verificar se uma camada respeita um conjunto de regras para o preenchimento correto de atributos ou conjunto de atributos.
 
@@ -35,18 +30,17 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 | Parâmetro                      |              Tipo               | Opcional | Descrição                                                                                                    |
 | ------------------------------ | :-----------------------------: | :------: | ------------------------------------------------------------------------------------------------------------ |
-| Description                    |              Text               |   Não    | Descrição da regra a ser aplicada ao atributo.                                                               |
-| Layer and field                |         Camada vetorial         |   Não    | Camada referência sob a qual será aplicada a regra de atributo.                                              |
-| Expression                     |              Text               |   Não    | Expressão no formato QgsExpression que será aplicada ao atributo em questão.                                 |
-| Error type                     |         Lista de opções         |   Não    | Tipo do erro a ser atribuído à feição no arquivo de flags.                                                   |
-| Color                          | Named color/HTML color notation |   Não    | Cor que será aplicada ao atributo na tabela de atributos da camada em questão.                               |
-| Process only selected features |             Bolean              |   Sim    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.           |
-| Point Flags                    |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo ponto observada por quaisquer das regras preenchidas.    |
-| Linestring Flags               |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.    |
-| Polygon Flags                  |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas. |
+| Descrição                    |              Texto               |   Não    | Descrição da regra a ser aplicada ao atributo.                                                               |
+| Camada e atributo                |         Camada vetorial/atributo         |   Não    | Camada referência sob a qual será aplicada a regra de atributo.                                              |
+| Expressão                     |              Texto               |   Não    | Expressão no formato QgsExpression que será aplicada ao atributo em questão.                                 |
+| Tipo de erro                     |         Lista de opções         |   Não    | Tipo do erro a ser atribuído à feição no arquivo de flags.                                                   |
+| Cor                          | Nome de cor/Notação HTML |   Não    | Cor que será aplicada ao atributo na tabela de atributos da camada em questão.                               |
+| Camada de flag tipo ponto                    |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo ponto observada por quaisquer das regras preenchidas.    |
+| Camada de flag tipo linha               |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.    |
+| Camada de flag tipo polígono                  |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas. |
 
 
-**1. Identify polygon slivers**
+**1. Identificar polígonos alongados**
 
 Processo que busca por polígonos cuja proporção entre área e perímetro sejam menores que uma determinada proporção, de modo a identificar polígonos cuja feição é muito alongada.
 

@@ -49,9 +49,7 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 | Polygon Flags    |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas. |
 
 
-**2. Identify polygon slivers**
-
-Nome traduzido proposto: `Identificar polígonos alongados`
+**2. Identificar polígonos alongados**
 
 Processo que busca por polígonos cuja proporção entre área e perímetro sejam menores que uma determinada proporção, de modo a identificar polígonos cuja feição é muito alongada.
 
