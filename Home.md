@@ -4,7 +4,7 @@
 
 [Manual do DSGTools em PDF (v3.2)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DsgTools_3.2.pdf)
 
-[Manual do DSGTools em PDF (v4.2)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/scripts_conversao_pdf/Manual_DSGTools_v4.2.pdf)
+[Manual do DSGTools em PDF (v4.2)](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/manuais/Manual_DSGTools_v4.2.pdf)
 
 [API do DSGTools (para desenvolvedores)](https://dsgoficial.github.io/DSGTools-api/doc/index.html)
 
