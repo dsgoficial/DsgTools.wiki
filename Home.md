@@ -40,20 +40,19 @@ Importando as regras
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-| Parâmetro                      |              Tipo               | Opcional | Descrição                                                                                                    |
-| ------------------------------ | :-----------------------------: | :------: | ------------------------------------------------------------------------------------------------------------ |
-| Description                    |              Text               |   Não    | Descrição da regra a ser aplicada ao atributo.                                                               |
-| Layer and field                |         Camada vetorial         |   Não    | Camada referência sob a qual será aplicada a regra de atributo.                                              |
-| Expression                     |              Text               |   Não    | Expressão no formato QgsExpression que será aplicada ao atributo em questão.                                 |
-| Error type                     |         Lista de opções         |   Não    | Tipo do erro a ser atribuído à feição no arquivo de flags.                                                   |
-| Color                          | Named color/HTML color notation |   Não    | Cor que será aplicada ao atributo na tabela de atributos da camada em questão.                               |
-| Process only selected features |             Bolean              |   Sim    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.           |
-| Point Flags                    |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo ponto observada por quaisquer das regras preenchidas.    |
-| Linestring Flags               |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.    |
-| Polygon Flags                  |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas. |
+| Parâmetro | Tipo | Opcional | Descrição
+------------|:-------:|:-------:|------------------------------------
+| Description | Text | Não | Descrição da regra a ser aplicada ao atributo.
+| Layer and field  | Camada vetorial/atributo | Não | Camada referência sob a qual será aplicada a regra de atributo.
+| Expression | Text | Não | Expressão no formato QgsExpression que será aplicada ao atributo em questão.
+| Error type | Lista de opções | Não | Tipo do erro a ser atribuído à feição no arquivo de flags.|
+| Color  | Named color/HTML color notation |   Não    | Cor que será aplicada ao atributo na tabela de atributos da camada em questão.
+| Point Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo ponto observada por quaisquer das regras preenchidas.
+| Linestring Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.
+| Polygon Flags | Camada Vetorial | Sim | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas.
 
 
-**1. Identify polygon slivers**
+**2. Identify polygon slivers**
 
 Nome traduzido proposto: `Aplicar regras de atributos`
 
