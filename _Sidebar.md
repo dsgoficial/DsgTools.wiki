@@ -54,7 +54,7 @@
 ## Apêndices
 [(DEV) Usando `Git Hooks`](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Git-Hooks))  
 [(DEV) Suite de Testes de Algoritmos de Validação](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Testes-de-Algoritmos))  
-[(DEV) Criando links simbólicos](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Criando-links-simb%C3%B3licos))
+[(DEV) Criando links simbólicos](https://github.com/dsgoficial/DsgTools/wiki/Orienta%C3%A7%C3%B5es-para-Desenvolvedores-(Criando-links-simb%C3%B3licos))   
 [Changelogs](https://github.com/dsgoficial/DsgTools/wiki/Changelogs)  
 
 # Licença
