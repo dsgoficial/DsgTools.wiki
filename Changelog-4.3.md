@@ -30,14 +30,18 @@ Carrega em um novo grupo todos os shapefiles da pasta selecionada
 
 ## Melhorias e correção de bugs
 
-### Adequação dos processings de camadas para ser compatível com o SAP
+### Melhorias
 
-### Compatibilidade com QGIS 3.22
+Adequação dos processings de camadas para ser compatível com o SAP
 
-### Ferramenta de inspeção de feições, agora mostra a aproximação correta quando utilizado em linha ou áreas em latlong com porcentagem inferior a 100%
+Compatibilidade com QGIS 3.22
 
-### O problema onde a Ferramenta de Aquisição com Ângulos Retos e a Ferramenta de Aquisição à Mão Livre não atribuíam os valores padrões nos formulários da feição foi corrigido
+### Correção de _bugs_
 
-### Correção nos processings de geração de MI (Gerar Grid Sistematicamente e Gerar moldura sistemática à camada selecionada): remover MI que não existem
+Ferramenta de inspeção de feições, agora mostra a aproximação correta quando utilizado em linha ou áreas em latlong com porcentagem inferior a 100%
+
+O problema onde a Ferramenta de Aquisição com Ângulos Retos e a Ferramenta de Aquisição à Mão Livre não atribuíam os valores padrões nos formulários da feição foi corrigido
+
+Correção nos processings de geração de MI (Gerar Grid Sistematicamente e Gerar moldura sistemática à camada selecionada): remover MI que não existem
 
 
