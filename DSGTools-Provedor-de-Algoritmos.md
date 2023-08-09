@@ -307,6 +307,8 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Identifica erros nas curvas de nível da região, como cotas incorretas, curvas de nível faltando, interseção de curvas, entre outros.
 
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifyTerrainModelErrorsAlgorithm.gif)
+
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
@@ -367,6 +369,59 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 | Linestring Flags               |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo linha observada por quaisquer das regras preenchidas.    |
 | Polygon Flags                  |         Camada Vetorial         |   Sim    | Camada que receberá as _flags_ de primitiva do tipo polígono observada por quaisquer das regras preenchidas. |
 
+### Identifica ângulos Z entre feições
+
+Este algoritmo permite identificar feições com a primitiva geométrica tipo linha e polígono que possuem ângulos consecutivos (Z) menores que um valor mínimo especificado pelo usuário.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Lista de camadas vetoriais | Não | Camada de geometria tipo linha ou polígono a ser processada em busca de ângulos Z minimo.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Ângulo mínimo | Camada vetorial | Sim | Indica a o Ângulo mínimo consecutivo considerado para ser identificado.
+Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
+
+### Identifica interseções entre curvas de nível e linhas de drenagem
+
+Este algoritmo permite identificar os pontos onde o trecho de drenagem intersecta uma mesma curva de nível, subindo e descendo a cota.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Layer de trecho drenagem | Lista de camadas vetoriais | Não |  Camada vetorial de linhas representando uma rede de drenagem.
+Layer de curva de nível | Lista de camadas vetoriais | Não |   Camada vetorial de linhas representando as curvas de nível.
+Process is running inside model | Booleano | Não |  Indica se o algoritmo está sendo executado dentro de um model do QGIS.
+Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
+
+### Identifica pequenos buracos
+
+Este algoritmo permite identifica buracos (anéis interiores) nos polígonos, cuja área é menor que o tamanho máximo especificado pelo usuário.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifysmallholes.gif)
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada(s) de entrada | Camada vetorial | Não | Uma ou mais camadas do tipo polígono a serem utilizadas.
+Tolerância | Real | Não |  Tamanho máximo da feição a ser considerada burraco especificado pelo usuário.
+Flags do tipo área | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo e seu local.
+
+### Identificar Ângulos de Construção Incorretos
+
+Este algoritmo permite identificar vértices de linhas ou polígonos cujos ângulos estão próximos (dentro da tolerância) de 90º, porém, não foram construídos como tal, apontando erro na construção.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de ângulos incorretos.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Tolerância angular em graus decimais | Real | Não | Indica a diferença máxima, em relação a 90º, que um ângulo pode ter para ser considerado incorreto.
+Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
+
 ### Identificar Ângulos de Construção Incorretos
 
 Identifica vértices de linhas ou polígonos cujos ângulos estão próximos (dentro da tolerância) de 90º, porém, não foram construídos como tal, apontando erro na construção.
@@ -378,7 +433,21 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 | Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de ângulos incorretos.                                             |
 | Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.  |
 | Tolerância angular em graus decimais  |      Real       |   Não    | Indica a diferença máxima, em relação a 90º, que um ângulo pode ter para ser considerado incorreto. |
-| Flags                                 | Camada vetorial |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                                    |
+| Flags                                 | Camada vetorial |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.                        |
+
+### Identificar ângulos em um intervalo inválido
+
+Similar ao Identificar ângulos fora de limites, este processo identifica feições (polígonos ou linhas) que possuem vértices consecutivos que formam ângulos no intervalo especificado.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de ângulos pequenos(polígonos ou linhas).
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Ângulo mínimo | Real | Não | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para que seja identificado.
+Ângulo máximo | Real | Não | Indica o ângulo máximo que pode ser formado por vértices consecutivos de uma feição para que seja identificado.
+Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
 
 ### Identificar ângulos fora de limites
 
@@ -482,6 +551,8 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Processo que busca por linhas de mesma geometria. Não é considerado a tupla de atributos das feições, de modo a considerar todas as camadas selecionadas como uma única (ex. **geometrias** iguais de camadas diferentes também são identificadas como _flag_).
 
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifyduplicatedlinesbetweenlayers.gif)
+
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                                    |            Tipo            | Opcional | Descrição                                                                                                                                     |
@@ -524,6 +595,8 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 ### Identificar polígonos duplicados intercamadas
 
 Processo que busca por polígonos de mesma geometria. Não é considerado a tupla de atributos das feições, de modo a considerar todas as camadas selecionadas como uma única (ex. **geometrias** iguais de camadas diferentes também são identificadas como _flag_).
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifyduplicatedpolygonsbetweenlayers.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -568,6 +641,8 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 ### Identificar pontos duplicados intercamadas
 
 Processo que busca por pontos de mesma geometria. Não é considerado a tupla de atributos das feições, de modo a considerar todas as camadas selecionadas como uma única (ex. **geometrias** iguais de camadas diferentes também são identificadas como _flag_).
+
+
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
