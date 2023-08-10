@@ -727,7 +727,18 @@ Parâmetro | Tipo | Opcional | Descrição
 Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
 Identify Drainage Angle Issues Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifydrainageangleissues.gif)
+
+## Identify Drainage Flow Issues
+
+Este algoritmo tem como objetivo identificar pontos que possam ter problemas de fluxo de drenagem, como sentidos diferentes.
+
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifydrainageflowissues.gif)
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
+Identify Drainage Flow Issues Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
 
 ### Identify Drainage Loops
 
