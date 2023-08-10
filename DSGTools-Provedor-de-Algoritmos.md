@@ -437,17 +437,17 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 ### Identificar ângulos em um intervalo inválido
 
-Similar ao Identificar ângulos fora de limites, este processo identifica feições (polígonos ou linhas) que possuem vértices consecutivos que formam ângulos no intervalo especificado.
+Similar ao `Identificar ângulos fora de limites`, este processo identifica feições (polígonos ou linhas) que possuem vértices consecutivos que formam ângulos no intervalo especificado.
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
-Parâmetro | Tipo | Opcional | Descrição
--- | -- | -- | --
-Camada de entrada | Camada vetorial | Não | Camada a ser processada em busca de ângulos pequenos(polígonos ou linhas).
-Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
-Ângulo mínimo | Real | Não | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para que seja identificado.
-Ângulo máximo | Real | Não | Indica o ângulo máximo que pode ser formado por vértices consecutivos de uma feição para que seja identificado.
-Flags do tipo ponto | Camada vetorial | Sim | Camada na qual serão exibidos os flags do algoritmo do tipo ponto e seu local.
+| Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                                       |
+| ------------------------------------- | :-------------: | :------: | --------------------------------------------------------------------------------------------------------------- |
+| Camada de entrada                     | Camada vetorial |   Não    | Camada a ser processada em busca de ângulos pequenos.                                                           |
+| Processar apenas feições selecionadas |    Booleano     |   Não    | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.              |
+| Ângulo mínimo                         |      Real       |   Não    | Indica o ângulo mínimo que pode ser formado por vértices consecutivos de uma feição para que seja identificado. |
+| Ângulo máximo                         |      Real       |   Não    | Indica o ângulo máximo que pode ser formado por vértices consecutivos de uma feição para que seja identificado. |
+| Flags                                 | Camada vetorial |   Sim    | Camada na qual serão exibidos os flags do algoritmo e seu local.            
 
 ### Identificar ângulos fora de limites
 
@@ -565,6 +565,8 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Processo que identifica feições de primitiva do tipo linha com comprimentos menores que a tolerância.
 
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifysmalllines.gif)
+
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
@@ -610,6 +612,8 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Processo que identifica feições de primitiva do tipo polígono com áreas menores que a tolerância.
 
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifysmallpolygons.gif)
+
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
 | Parâmetro                             |      Tipo       | Opcional | Descrição                                                                                          |
@@ -622,6 +626,8 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 ### Identificar pontas soltas
 
 Processo que identifica extremidades de feições de primitiva do tipo linha que estão a uma distância menor de outra feição à qual devesse ser atraída/estar conectada.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifydangles.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -642,7 +648,7 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 
 Processo que busca por pontos de mesma geometria. Não é considerado a tupla de atributos das feições, de modo a considerar todas as camadas selecionadas como uma única (ex. **geometrias** iguais de camadas diferentes também são identificadas como _flag_).
 
-
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifyduplicatedpointsbetweenlayers.gif)
 
 Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
 
@@ -709,6 +715,164 @@ Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em 
 | Identify Vertex Near Edges Flags |      Real       |   Não    | Camada vetorial que receberá as _flags_ apontadas pelo algoritmo.                                        |
 
 ![exemplo de vértice próximo a borda identificado.](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/imagens/7-provedor_de_algoritmos/alg13.png)
+
+### Identify Drainage Angle Issues
+
+Este algoritmo tem como objetivo identificar possíveis problemas nos ângulos de drenagem em pontos de confluência, sendo capaz de detectar pontos onde o ângulo de drenagem está incorreto.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
+Identify Drainage Angle Issues Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifydrainageflowissues.gif)
+
+### Identify Drainage Loops
+
+Este algoritmo tem como objetivo identificar loops em uma camada vetorial, onde um loop é definido como um vetor que se conecta novamente em si mesmo após algum percurso.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
+Build local cache of the input layer | Booleano | Não | Permite que a camada de entrada seja armazenada localmente.
+Identify Drainage Loops Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+### Identify Duplicated Vertexes
+
+Este algoritmo tem como objetivo identificar vértices duplicados em camadas vetoriais do tipo polígono ou linha.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer| Camada vetorial | Não | Camada vetorial do tipo linha ou polígono a ser processada.
+Identify Duplicated Vertexes Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+### Identify Geometries With Large Vertex Density
+
+Este algoritmo tem como objetivo identificar geometrias com alta densidade de vértices.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer| Camada vetorial | Não | Camadas a serem processadas em busca de vértices próximos.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Search Radius| Real | Não | Distância utilizada para determinar a densidade dos vértices.
+Identify Geometries With Large Vertex Density Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+### Identify Multipart Geometries
+
+Este algoritmo tem como objetivo identificar geometrias multipartes(agregações ou composições de várias partes geométricas menores) em uma camada vetorial.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer| Camada vetorial | Não | CCamada de entrada que contém as geometrias a serem verificadas.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Identify Multipart Geometries Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+### Identify Network's Geometry Construction Issues
+
+Este algoritmo tem como objetivo identificar seguimentos de linhas em uma rede que possuem pontas soltas, linhas nao segmentadas e linhas desconectadas da rede.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+arâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input layer | Camada vetorial | Não | Camadas do tipo linha a serem processadas em busca de identificar os erros em comparação com os filtros.
+Input is a boundary layer | Booleano | Sim | Cria os limites da camada de entrada quando forem usados os filtros opcionais e o parâmetro Geographic Boundary.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Search radius | Real | Não | Define a distância que os segmentos de linhas devem estar conectados. Se a camada estiver no sistema de coordenadas geográficas, a unidade de medida será em graus decimais, onde 0.00001 graus decimais ≅ 1 metro.
+Linestring Filter Layer | Camada vetorial | Sim | Camada opcional do tipo linha para filtragem em comparação com a camada de entrada.
+Polygon Filter Layer | Camada vetorial | Sim | Camada opcional do tipo polígono para filtragem em comparação com a camada de entrada.
+Ignore dangle on unsegmented lines | Booleano | Sim | Define se as linhas não segmentadas devem ser ignoradas.
+Geographic Boundary | Camada vetorial | Sim | Fronteira geográfica da região (moldura) que servirá como limite.
+Identify Network's Geometry Construction Issues Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+### Identify Polygon Undershoots
+
+Este algoritmo tem como objetivo identificar os vértices dos polígonos que estão próximos à camada de referência.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input | Camada vetorial | Não | Camada de geometria do tipo polígono a ser processada em busca de vértices próximos à camada de referência.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Reference Polygons | Camada vetorial | Não | Camada do tipo polígono que será usada como referência.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de reference polygons.
+Search radius | Real | Não | Raio de busca para considerar vértices próximo a camada de referência.
+Identify Polygon Undershoots Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+### Identify Small First Order Dangles
+
+Este algoritmo tem como objetivo identificar seguimentos de linhas em uma rede, onde o seguimento é um trecho de linha que não está conectado a nenhum outro trecho.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer | Camada vetorial | Não | Camadas do tipo linha a serem processadas em busca de identificar segmentos de linhas não conectados a nenhum outro trecho.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Minimum size | Real | Sim | Parâmetro onde se define o tamanho mínimo dos segmentos de linhas que serão identificados.
+Search radius | Real | Não | Parâmetro onde se define a distância que os segmentos de linhas estão em relação a onde deveriam estar conectados. Onde 0.00001 graus decimais ≅ 1 metro.
+Linestring Filter Layers | Camada vetorial | Sim | Camada opcional do tipo linha para filtragem em comparação com a camada de entrada.
+Polygon Filter Layers | Camada vetorial | Sim | Camada opcional do tipo polígono para filtragem em comparação com a camada de entrada.
+Geographic Boundary | Camada vetorial | Sim | Fronteira geográfica da região (moldura) que servirá como limite.
+Identify Small First Order Dangles Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+### Identify Unmerged Lines With Same Attribute Set
+
+Este algoritmo tem como objetivo Identificar linhas que possuam os mesmos atributos em comum, permitindo que elas sejam mescladas em uma única linha.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Input Layer | Camada vetorial | Não | Camada a ser processada em busca de polígonos pequenos.
+Processar apenas feições selecionadas | Booleano | Não | Indica se o algoritmo deve ser executado apenas para as feições selecionadas da camada de entrada.
+Fields to ignore | Lista de campos | Sim | Parâmetro onde podem ser selecionados atributos a serem ignorados no processamento.
+Ignore virtual fields | Booleano | Sim | Ignora campos dinamicamente existentes na tabela de atributos.
+Ignore primary key fields | Booleano | Sim | Ignorar campos de chave primária.
+Point Filter Layers | Camada vetorial | Sim | Filtra camadas do tipo ponto que estão conectados às feições selecionadas para evitar a identificação.
+Line Filter Layers | Camada vetorial | Sim | Filtra camadas do tipo linha que estão conectados às feições selecionadas para evitar a identificação.
+Identify Unmerged Lines With Same Attribute Set Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+### Verifica a sobreposição de curvas de nível
+
+Este algoritmo tem como objetivo identificar curvas de nível que estão sobrepostas.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Selecionar | Camada vetorial | Não | Camada de curva de nível a ser processada.
+Layer com curva de nível | String | Não | Atributo da camada que contém os valores das cotas das curvas de nível.
+Atributo que informa a depressão | String | Não | Atributo da camada que indica o tipo de curva de nível (se é uma depressão).
+Equidistância | Real | Não | Equidistância entre as curvas de nível em metros.
+Process is running inside model | Booleano | Sim | Um parâmetro que indica se o algoritmo está sendo executado dentro de um modelo do QGIS.
+Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
+### Verifica o UUID das feições
+
+Este algoritmo tem como objetivo identificar e consertar atributos das camadas que contém uuid inválido.
+
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
+Parâmetro | Tipo | Opcional | Descrição
+-- | -- | -- | --
+Camada(s) de entrada | Camada vetorial | Não | Camada(s) a ser(em) processada(s) em busca de UUID inválido.
+Nome do atributo | String | Não | Nome do atributo a ser verificado.
+Consertar? | Booleano | Sim | Conserta automaticamente o atributo da camada.
+Compare only within same layer | Booleano | Sim | Compara o atributo apenas dentro da mesma camada.
+Flags | Camada vetorial | Não | A camada na qual as flags do algoritmo e sua localização serão exibidas.
+
 
 ### Identificar ângulos em intervalo inválido
 
