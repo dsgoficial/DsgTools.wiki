@@ -735,6 +735,8 @@ Este algoritmo tem como objetivo identificar pontos que possam ter problemas de 
 
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/identifydrainageflowissues.gif)
 
+Os parâmetros do processo são descritos na tabela abaixo, seguindo a ordem em que são apresentados na interface:
+
 Parâmetro | Tipo | Opcional | Descrição
 -- | -- | -- | --
 Input | Camada vetorial | Não | Camada vetorial dos segmentos de drenagem a serem processados.
